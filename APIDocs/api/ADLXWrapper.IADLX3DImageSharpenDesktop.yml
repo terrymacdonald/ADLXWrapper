@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLX3DImageSharpenDesktop.Acquire
   - ADLXWrapper.IADLX3DImageSharpenDesktop.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DImageSharpenDesktop.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DImageSharpenDesktop.lpVtbl
   - ADLXWrapper.IADLX3DImageSharpenDesktop.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DImageSharpenDesktop.Release
   - ADLXWrapper.IADLX3DImageSharpenDesktop.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLX3DImageSharpenDesktop.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

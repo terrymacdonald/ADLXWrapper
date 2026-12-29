@@ -21,6 +21,7 @@ items:
   - ADLXWrapper.IADLXDisplayVariBright1.IsSupported(System.Boolean*)
   - ADLXWrapper.IADLXDisplayVariBright1.IsWindowsPowerModeEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayVariBright1.IsWindowsPowerModeSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayVariBright1.lpVtbl
   - ADLXWrapper.IADLXDisplayVariBright1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayVariBright1.Release
   - ADLXWrapper.IADLXDisplayVariBright1.SetBacklightAdaptiveEnabled(System.Byte)
@@ -33,7 +34,6 @@ items:
   - ADLXWrapper.IADLXDisplayVariBright1.SetOptimizeBattery
   - ADLXWrapper.IADLXDisplayVariBright1.SetOptimizeBrightness
   - ADLXWrapper.IADLXDisplayVariBright1.SetWindowsPowerModeEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayVariBright1.lpVtbl
   langs:
   - csharp
   - vb
@@ -1033,7 +1033,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

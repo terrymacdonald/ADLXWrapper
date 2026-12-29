@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayHDCP.Acquire
   - ADLXWrapper.IADLXDisplayHDCP.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayHDCP.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayHDCP.lpVtbl
   - ADLXWrapper.IADLXDisplayHDCP.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayHDCP.Release
   - ADLXWrapper.IADLXDisplayHDCP.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayHDCP.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -20,10 +20,10 @@ items:
   - ADLXWrapper.IADLXGPUTuningServices.IsSupportedManualPowerTuning(ADLXWrapper.IADLXGPU*,System.Boolean*)
   - ADLXWrapper.IADLXGPUTuningServices.IsSupportedManualVRAMTuning(ADLXWrapper.IADLXGPU*,System.Boolean*)
   - ADLXWrapper.IADLXGPUTuningServices.IsSupportedPresetTuning(ADLXWrapper.IADLXGPU*,System.Boolean*)
+  - ADLXWrapper.IADLXGPUTuningServices.lpVtbl
   - ADLXWrapper.IADLXGPUTuningServices.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUTuningServices.Release
   - ADLXWrapper.IADLXGPUTuningServices.ResetToFactory(ADLXWrapper.IADLXGPU*)
-  - ADLXWrapper.IADLXGPUTuningServices.lpVtbl
   langs:
   - csharp
   - vb
@@ -705,7 +705,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

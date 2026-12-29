@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.Clear
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.Empty
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.End
+  - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.lpVtbl
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.Release
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.Remove_Back
   - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.Size
-  - ADLXWrapper.IADLXVariableGraphicsMemoryOptionList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

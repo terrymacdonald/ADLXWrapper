@@ -22,11 +22,11 @@ items:
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsIntegerScalingChanged
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsPixelFormatChanged
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsScalingModeChanged
-  - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsVSRChanged
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsVariBrightChanged
+  - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.IsVSRChanged
+  - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.lpVtbl
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.Release
-  - ADLXWrapper.IADLXDisplaySettingsChangedEvent1.lpVtbl
   langs:
   - csharp
   - vb
@@ -706,7 +706,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

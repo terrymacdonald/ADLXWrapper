@@ -9,11 +9,11 @@ items:
   - ADLXWrapper.IADLX3DAntiLag1.GetLevel(ADLXWrapper.ADLX_ANTILAG_STATE*)
   - ADLXWrapper.IADLX3DAntiLag1.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DAntiLag1.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DAntiLag1.lpVtbl
   - ADLXWrapper.IADLX3DAntiLag1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DAntiLag1.Release
   - ADLXWrapper.IADLX3DAntiLag1.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DAntiLag1.SetLevel(ADLXWrapper.ADLX_ANTILAG_STATE)
-  - ADLXWrapper.IADLX3DAntiLag1.lpVtbl
   langs:
   - csharp
   - vb
@@ -337,7 +337,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

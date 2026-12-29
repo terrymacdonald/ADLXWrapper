@@ -7,10 +7,10 @@ items:
   children:
   - ADLXWrapper.IADLXMultimediaChangedHandling.Acquire
   - ADLXWrapper.IADLXMultimediaChangedHandling.AddMultimediaEventListener(ADLXWrapper.IADLXMultimediaChangedEventListener*)
+  - ADLXWrapper.IADLXMultimediaChangedHandling.lpVtbl
   - ADLXWrapper.IADLXMultimediaChangedHandling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXMultimediaChangedHandling.Release
   - ADLXWrapper.IADLXMultimediaChangedHandling.RemoveMultimediaEventListener(ADLXWrapper.IADLXMultimediaChangedEventListener*)
-  - ADLXWrapper.IADLXMultimediaChangedHandling.lpVtbl
   langs:
   - csharp
   - vb
@@ -229,7 +229,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

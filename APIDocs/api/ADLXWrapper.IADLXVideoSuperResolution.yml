@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXVideoSuperResolution.Acquire
   - ADLXWrapper.IADLXVideoSuperResolution.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXVideoSuperResolution.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXVideoSuperResolution.lpVtbl
   - ADLXWrapper.IADLXVideoSuperResolution.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXVideoSuperResolution.Release
   - ADLXWrapper.IADLXVideoSuperResolution.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXVideoSuperResolution.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

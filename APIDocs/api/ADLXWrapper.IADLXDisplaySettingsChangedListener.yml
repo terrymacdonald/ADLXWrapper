@@ -5,8 +5,8 @@ items:
   id: IADLXDisplaySettingsChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXDisplaySettingsChangedListener.OnDisplaySettingsChanged(ADLXWrapper.IADLXDisplaySettingsChangedEvent*)
   - ADLXWrapper.IADLXDisplaySettingsChangedListener.lpVtbl
+  - ADLXWrapper.IADLXDisplaySettingsChangedListener.OnDisplaySettingsChanged(ADLXWrapper.IADLXDisplaySettingsChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

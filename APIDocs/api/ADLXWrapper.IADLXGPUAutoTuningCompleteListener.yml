@@ -5,8 +5,8 @@ items:
   id: IADLXGPUAutoTuningCompleteListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXGPUAutoTuningCompleteListener.OnGPUAutoTuningComplete(ADLXWrapper.IADLXGPUAutoTuningCompleteEvent*)
   - ADLXWrapper.IADLXGPUAutoTuningCompleteListener.lpVtbl
+  - ADLXWrapper.IADLXGPUAutoTuningCompleteListener.OnGPUAutoTuningComplete(ADLXWrapper.IADLXGPUAutoTuningCompleteEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

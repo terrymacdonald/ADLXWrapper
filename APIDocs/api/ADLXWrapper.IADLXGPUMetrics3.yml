@@ -17,15 +17,15 @@ items:
   - ADLXWrapper.IADLXGPUMetrics3.GPUTemperature(System.Double*)
   - ADLXWrapper.IADLXGPUMetrics3.GPUTotalBoardPower(System.Double*)
   - ADLXWrapper.IADLXGPUMetrics3.GPUUsage(System.Double*)
+  - ADLXWrapper.IADLXGPUMetrics3.GPUVoltage(System.Int32*)
   - ADLXWrapper.IADLXGPUMetrics3.GPUVRAM(System.Int32*)
   - ADLXWrapper.IADLXGPUMetrics3.GPUVRAMClockSpeed(System.Int32*)
-  - ADLXWrapper.IADLXGPUMetrics3.GPUVoltage(System.Int32*)
+  - ADLXWrapper.IADLXGPUMetrics3.lpVtbl
   - ADLXWrapper.IADLXGPUMetrics3.NPUActivityLevel(System.Int32*)
   - ADLXWrapper.IADLXGPUMetrics3.NPUFrequency(System.Int32*)
   - ADLXWrapper.IADLXGPUMetrics3.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUMetrics3.Release
   - ADLXWrapper.IADLXGPUMetrics3.TimeStamp(System.Int64*)
-  - ADLXWrapper.IADLXGPUMetrics3.lpVtbl
   langs:
   - csharp
   - vb
@@ -775,7 +775,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

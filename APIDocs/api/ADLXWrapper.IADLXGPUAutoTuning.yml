@@ -12,12 +12,12 @@ items:
   - ADLXWrapper.IADLXGPUAutoTuning.IsSupportedOverclockGPU(System.Boolean*)
   - ADLXWrapper.IADLXGPUAutoTuning.IsSupportedOverclockVRAM(System.Boolean*)
   - ADLXWrapper.IADLXGPUAutoTuning.IsSupportedUndervoltGPU(System.Boolean*)
+  - ADLXWrapper.IADLXGPUAutoTuning.lpVtbl
   - ADLXWrapper.IADLXGPUAutoTuning.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUAutoTuning.Release
   - ADLXWrapper.IADLXGPUAutoTuning.StartOverclockGPU(ADLXWrapper.IADLXGPUAutoTuningCompleteListener*)
   - ADLXWrapper.IADLXGPUAutoTuning.StartOverclockVRAM(ADLXWrapper.IADLXGPUAutoTuningCompleteListener*)
   - ADLXWrapper.IADLXGPUAutoTuning.StartUndervoltGPU(ADLXWrapper.IADLXGPUAutoTuningCompleteListener*)
-  - ADLXWrapper.IADLXGPUAutoTuning.lpVtbl
   langs:
   - csharp
   - vb
@@ -478,7 +478,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

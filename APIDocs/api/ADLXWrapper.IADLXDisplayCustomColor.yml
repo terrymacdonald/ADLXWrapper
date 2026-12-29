@@ -21,6 +21,7 @@ items:
   - ADLXWrapper.IADLXDisplayCustomColor.IsHueSupported(System.Boolean*)
   - ADLXWrapper.IADLXDisplayCustomColor.IsSaturationSupported(System.Boolean*)
   - ADLXWrapper.IADLXDisplayCustomColor.IsTemperatureSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayCustomColor.lpVtbl
   - ADLXWrapper.IADLXDisplayCustomColor.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayCustomColor.Release
   - ADLXWrapper.IADLXDisplayCustomColor.SetBrightness(System.Int32)
@@ -28,7 +29,6 @@ items:
   - ADLXWrapper.IADLXDisplayCustomColor.SetHue(System.Int32)
   - ADLXWrapper.IADLXDisplayCustomColor.SetSaturation(System.Int32)
   - ADLXWrapper.IADLXDisplayCustomColor.SetTemperature(System.Int32)
-  - ADLXWrapper.IADLXDisplayCustomColor.lpVtbl
   langs:
   - csharp
   - vb
@@ -868,7 +868,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

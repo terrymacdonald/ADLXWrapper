@@ -8,11 +8,11 @@ items:
   - ADLXWrapper.IADLXApplication.Acquire
   - ADLXWrapper.IADLXApplication.FullPath(System.UInt16**)
   - ADLXWrapper.IADLXApplication.GPUDependencyType(ADLXWrapper.ADLX_APP_GPU_DEPENDENCY*)
+  - ADLXWrapper.IADLXApplication.lpVtbl
   - ADLXWrapper.IADLXApplication.Name(System.UInt16**)
   - ADLXWrapper.IADLXApplication.ProcessID(System.UInt32*)
   - ADLXWrapper.IADLXApplication.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXApplication.Release
-  - ADLXWrapper.IADLXApplication.lpVtbl
   langs:
   - csharp
   - vb
@@ -304,7 +304,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXSimpleEyefinity.Destroy(ADLXWrapper.IADLXEyefinityDesktop*)
   - ADLXWrapper.IADLXSimpleEyefinity.DestroyAll
   - ADLXWrapper.IADLXSimpleEyefinity.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXSimpleEyefinity.lpVtbl
   - ADLXWrapper.IADLXSimpleEyefinity.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSimpleEyefinity.Release
-  - ADLXWrapper.IADLXSimpleEyefinity.lpVtbl
   langs:
   - csharp
   - vb
@@ -295,7 +295,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

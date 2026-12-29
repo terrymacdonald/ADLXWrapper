@@ -5,8 +5,8 @@ items:
   id: IADLXGPUStressTestFinishedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXGPUStressTestFinishedListener.OnGPUStressTestFinished(ADLXWrapper.IADLXGPU3*,System.Byte)
   - ADLXWrapper.IADLXGPUStressTestFinishedListener.lpVtbl
+  - ADLXWrapper.IADLXGPUStressTestFinishedListener.OnGPUStressTestFinished(ADLXWrapper.IADLXGPU3*,System.Byte)
   langs:
   - csharp
   - vb
@@ -103,7 +103,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -5,31 +5,6 @@ items:
   id: ADLXWrapper
   children:
   - ADLXWrapper.ADLX
-  - ADLXWrapper.ADLX3DSettingsServicesHelper
-  - ADLXWrapper.ADLXApiHelper
-  - ADLXWrapper.ADLXDesktop
-  - ADLXWrapper.ADLXDesktopServicesHelper
-  - ADLXWrapper.ADLXDisplay
-  - ADLXWrapper.ADLXDisplayServicesHelper
-  - ADLXWrapper.ADLXException
-  - ADLXWrapper.ADLXGPU
-  - ADLXWrapper.ADLXGPUTuningServicesHelper
-  - ADLXWrapper.ADLXGpuStressTest
-  - ADLXWrapper.ADLXHardwareDetection
-  - ADLXWrapper.ADLXInterfaceHandle
-  - ADLXWrapper.ADLXListHelpers
-  - ADLXWrapper.ADLXMultimediaServicesHelper
-  - ADLXWrapper.ADLXNative
-  - ADLXWrapper.ADLXNative.ADLXInitializeWithCallerAdl_Fn
-  - ADLXWrapper.ADLXNative.ADLXInitialize_Fn
-  - ADLXWrapper.ADLXNative.ADLXQueryFullVersion_Fn
-  - ADLXWrapper.ADLXNative.ADLXQueryVersion_Fn
-  - ADLXWrapper.ADLXNative.ADLXTerminate_Fn
-  - ADLXWrapper.ADLXPerformanceMonitoringServicesHelper
-  - ADLXWrapper.ADLXPowerTuningServicesHelper
-  - ADLXWrapper.ADLXSystemServicesHelper
-  - ADLXWrapper.ADLXUtils
-  - ADLXWrapper.ADLXVariableGraphicsMemoryHelper
   - ADLXWrapper.ADLX_3DLUT_COLORSPACE
   - ADLXWrapper.ADLX_3DLUT_Data
   - ADLXWrapper.ADLX_3DLUT_Data._data_e__FixedBuffer
@@ -39,10 +14,10 @@ items:
   - ADLXWrapper.ADLX_AFMF_PERFORMANCE_MODE_TYPE
   - ADLXWrapper.ADLX_AFMF_SEARCH_MODE_TYPE
   - ADLXWrapper.ADLX_ANISOTROPIC_FILTERING_LEVEL
-  - ADLXWrapper.ADLX_ANTILAG_STATE
   - ADLXWrapper.ADLX_ANTI_ALIASING_LEVEL
   - ADLXWrapper.ADLX_ANTI_ALIASING_METHOD
   - ADLXWrapper.ADLX_ANTI_ALIASING_MODE
+  - ADLXWrapper.ADLX_ANTILAG_STATE
   - ADLXWrapper.ADLX_APP_GPU_DEPENDENCY
   - ADLXWrapper.ADLX_ASIC_FAMILY_TYPE
   - ADLXWrapper.ADLX_COLOR_DEPTH
@@ -56,12 +31,12 @@ items:
   - ADLXWrapper.ADLX_DP_LINK_RATE
   - ADLXWrapper.ADLX_FFX_FRAME_GEN_RATIO
   - ADLXWrapper.ADLX_GAMMA_TYPE
-  - ADLXWrapper.ADLX_GAMUT_SPACE
-  - ADLXWrapper.ADLX_GFX_IP_VERSION
-  - ADLXWrapper.ADLX_GPU_TYPE
   - ADLXWrapper.ADLX_GammaRamp
   - ADLXWrapper.ADLX_GammaRamp._gamma_e__FixedBuffer
+  - ADLXWrapper.ADLX_GAMUT_SPACE
   - ADLXWrapper.ADLX_GamutColorSpace
+  - ADLXWrapper.ADLX_GFX_IP_VERSION
+  - ADLXWrapper.ADLX_GPU_TYPE
   - ADLXWrapper.ADLX_HG_TYPE
   - ADLXWrapper.ADLX_I2C_LINE
   - ADLXWrapper.ADLX_IntRange
@@ -74,9 +49,9 @@ items:
   - ADLXWrapper.ADLX_PCI_BUS_TYPE
   - ADLXWrapper.ADLX_PIXEL_FORMAT
   - ADLXWrapper.ADLX_Point
+  - ADLXWrapper.ADLX_RegammaCoeff
   - ADLXWrapper.ADLX_RESULT
   - ADLXWrapper.ADLX_RGB
-  - ADLXWrapper.ADLX_RegammaCoeff
   - ADLXWrapper.ADLX_SCALE_MODE
   - ADLXWrapper.ADLX_SMARTSHIFT_ECO_INACTIVE_REASON
   - ADLXWrapper.ADLX_SSM_BIAS_MODE
@@ -89,6 +64,31 @@ items:
   - ADLXWrapper.ADLX_VARIABLE_GRAPHICS_MEMORY_MODE
   - ADLXWrapper.ADLX_WAIT_FOR_VERTICAL_REFRESH_MODE
   - ADLXWrapper.ADLX_WHITE_POINT
+  - ADLXWrapper.ADLX3DSettingsServicesHelper
+  - ADLXWrapper.ADLXApiHelper
+  - ADLXWrapper.ADLXDesktop
+  - ADLXWrapper.ADLXDesktopServicesHelper
+  - ADLXWrapper.ADLXDisplay
+  - ADLXWrapper.ADLXDisplayServicesHelper
+  - ADLXWrapper.ADLXException
+  - ADLXWrapper.ADLXGPU
+  - ADLXWrapper.ADLXGpuStressTest
+  - ADLXWrapper.ADLXGPUTuningServicesHelper
+  - ADLXWrapper.ADLXHardwareDetection
+  - ADLXWrapper.ADLXInterfaceHandle
+  - ADLXWrapper.ADLXListHelpers
+  - ADLXWrapper.ADLXMultimediaServicesHelper
+  - ADLXWrapper.ADLXNative
+  - ADLXWrapper.ADLXNative.ADLXInitialize_Fn
+  - ADLXWrapper.ADLXNative.ADLXInitializeWithCallerAdl_Fn
+  - ADLXWrapper.ADLXNative.ADLXQueryFullVersion_Fn
+  - ADLXWrapper.ADLXNative.ADLXQueryVersion_Fn
+  - ADLXWrapper.ADLXNative.ADLXTerminate_Fn
+  - ADLXWrapper.ADLXPerformanceMonitoringServicesHelper
+  - ADLXWrapper.ADLXPowerTuningServicesHelper
+  - ADLXWrapper.ADLXSystemServicesHelper
+  - ADLXWrapper.ADLXUtils
+  - ADLXWrapper.ADLXVariableGraphicsMemoryHelper
   - ADLXWrapper.All3DSettingsDto
   - ADLXWrapper.AllMetricsSnapshotDto
   - ADLXWrapper.AnisotropicFilteringDto
@@ -193,13 +193,13 @@ items:
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl
   - ADLXWrapper.IADLXDisplayFreeSync
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy
-  - ADLXWrapper.IADLXDisplayGPUScaling
   - ADLXWrapper.IADLXDisplayGamma
   - ADLXWrapper.IADLXDisplayGammaChangedEvent
   - ADLXWrapper.IADLXDisplayGammaChangedListener
   - ADLXWrapper.IADLXDisplayGamut
   - ADLXWrapper.IADLXDisplayGamutChangedEvent
   - ADLXWrapper.IADLXDisplayGamutChangedListener
+  - ADLXWrapper.IADLXDisplayGPUScaling
   - ADLXWrapper.IADLXDisplayHDCP
   - ADLXWrapper.IADLXDisplayIntegerScaling
   - ADLXWrapper.IADLXDisplayList
@@ -217,9 +217,9 @@ items:
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent2
   - ADLXWrapper.IADLXDisplaySettingsChangedEvent3
   - ADLXWrapper.IADLXDisplaySettingsChangedListener
-  - ADLXWrapper.IADLXDisplayVSR
   - ADLXWrapper.IADLXDisplayVariBright
   - ADLXWrapper.IADLXDisplayVariBright1
+  - ADLXWrapper.IADLXDisplayVSR
   - ADLXWrapper.IADLXEyefinityDesktop
   - ADLXWrapper.IADLXFPS
   - ADLXWrapper.IADLXFPSList
@@ -246,6 +246,8 @@ items:
   - ADLXWrapper.IADLXGPUMetricsSupport2
   - ADLXWrapper.IADLXGPUMetricsSupport3
   - ADLXWrapper.IADLXGPUPresetTuning
+  - ADLXWrapper.IADLXGPUsChangedHandling
+  - ADLXWrapper.IADLXGPUsEventListener
   - ADLXWrapper.IADLXGPUStressTestFinishedListener
   - ADLXWrapper.IADLXGPUTuningChangedEvent
   - ADLXWrapper.IADLXGPUTuningChangedEvent1
@@ -253,8 +255,6 @@ items:
   - ADLXWrapper.IADLXGPUTuningChangedListener
   - ADLXWrapper.IADLXGPUTuningServices
   - ADLXWrapper.IADLXGPUTuningServices1
-  - ADLXWrapper.IADLXGPUsChangedHandling
-  - ADLXWrapper.IADLXGPUsEventListener
   - ADLXWrapper.IADLXI2C
   - ADLXWrapper.IADLXInterface
   - ADLXWrapper.IADLXList
@@ -333,8 +333,8 @@ items:
   - ADLXWrapper.ThreeDLUTDto
   - ADLXWrapper.ThreeDSettingsListenerHandle
   - ADLXWrapper.ThreeDSettingsListenerHandle.ThreeDSettingsChangedCallback
-  - ADLXWrapper.VariBrightMode
   - ADLXWrapper.VariableGraphicsMemoryOptionDto
+  - ADLXWrapper.VariBrightMode
   - ADLXWrapper.VideoSuperResolutionDto
   - ADLXWrapper.VideoUpscaleDto
   - ADLXWrapper.VramState
@@ -2798,7 +2798,6 @@ references:
   fullName: ADLXWrapper.IADLXVideoUpscale
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

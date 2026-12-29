@@ -8,11 +8,11 @@ items:
   - ADLXWrapper.IADLXManualTuningState.Acquire
   - ADLXWrapper.IADLXManualTuningState.GetFrequency(System.Int32*)
   - ADLXWrapper.IADLXManualTuningState.GetVoltage(System.Int32*)
+  - ADLXWrapper.IADLXManualTuningState.lpVtbl
   - ADLXWrapper.IADLXManualTuningState.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualTuningState.Release
   - ADLXWrapper.IADLXManualTuningState.SetFrequency(System.Int32)
   - ADLXWrapper.IADLXManualTuningState.SetVoltage(System.Int32)
-  - ADLXWrapper.IADLXManualTuningState.lpVtbl
   langs:
   - csharp
   - vb
@@ -307,7 +307,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

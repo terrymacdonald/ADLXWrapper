@@ -9,6 +9,7 @@ items:
   - ADLXWrapper.DisplayDto.ConnectorType
   - ADLXWrapper.DisplayDto.Edid
   - ADLXWrapper.DisplayDto.GpuUniqueId
+  - ADLXWrapper.DisplayDto.IsRefreshRateAvailable
   - ADLXWrapper.DisplayDto.ManufacturerID
   - ADLXWrapper.DisplayDto.Name
   - ADLXWrapper.DisplayDto.NativeResolutionHeight
@@ -153,10 +154,12 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: RefreshRate
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2436
+    startLine: 2439
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  summary: Raw ADLX refresh-rate readback. Check <xref href="ADLXWrapper.DisplayDto.IsRefreshRateAvailable" data-throw-if-not-resolved="false"></xref> before using it as a rate.
+  example: []
   syntax:
     content: public double RefreshRate { get; init; }
     parameters: []
@@ -164,6 +167,47 @@ items:
       type: System.Double
     content.vb: Public Property RefreshRate As Double
   overload: ADLXWrapper.DisplayDto.RefreshRate*
+- uid: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  commentId: P:ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  id: IsRefreshRateAvailable
+  parent: ADLXWrapper.DisplayDto
+  langs:
+  - csharp
+  - vb
+  name: IsRefreshRateAvailable
+  nameWithType: DisplayDto.IsRefreshRateAvailable
+  fullName: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  type: Property
+  source:
+    remote:
+      path: ADLXWrapper/ADLXDisplayServicesHelper.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/ADLXWrapper.git
+    id: IsRefreshRateAvailable
+    path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
+    startLine: 2443
+  assemblies:
+  - ADLXWrapper
+  namespace: ADLXWrapper
+  summary: Whether the readback is a finite, positive refresh rate. Unavailable timing does not invalidate display identity.
+  example: []
+  syntax:
+    content: >-
+      [JsonIgnore]
+
+      public bool IsRefreshRateAvailable { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <JsonIgnore>
+
+      Public ReadOnly Property IsRefreshRateAvailable As Boolean
+  overload: ADLXWrapper.DisplayDto.IsRefreshRateAvailable*
+  attributes:
+  - type: Newtonsoft.Json.JsonIgnoreAttribute
+    ctor: Newtonsoft.Json.JsonIgnoreAttribute.#ctor
+    arguments: []
 - uid: ADLXWrapper.DisplayDto.ManufacturerID
   commentId: P:ADLXWrapper.DisplayDto.ManufacturerID
   id: ManufacturerID
@@ -182,7 +226,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ManufacturerID
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2437
+    startLine: 2445
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -211,7 +255,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: PixelClock
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2438
+    startLine: 2446
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -240,7 +284,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Type
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2439
+    startLine: 2447
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -269,7 +313,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ConnectorType
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2440
+    startLine: 2448
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -298,7 +342,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ScanType
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2441
+    startLine: 2449
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -327,7 +371,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: UniqueId
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2442
+    startLine: 2450
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -356,7 +400,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Edid
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2443
+    startLine: 2451
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -385,7 +429,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GpuUniqueId
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2444
+    startLine: 2452
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -414,7 +458,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: .ctor
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2446
+    startLine: 2454
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -463,7 +507,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper
@@ -724,6 +767,12 @@ references:
   name: NativeResolutionHeight
   nameWithType: DisplayDto.NativeResolutionHeight
   fullName: ADLXWrapper.DisplayDto.NativeResolutionHeight
+- uid: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  commentId: P:ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  href: ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_IsRefreshRateAvailable
+  name: IsRefreshRateAvailable
+  nameWithType: DisplayDto.IsRefreshRateAvailable
+  fullName: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
 - uid: ADLXWrapper.DisplayDto.RefreshRate*
   commentId: Overload:ADLXWrapper.DisplayDto.RefreshRate
   href: ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_RefreshRate
@@ -741,6 +790,23 @@ references:
   nameWithType.vb: Double
   fullName.vb: Double
   name.vb: Double
+- uid: ADLXWrapper.DisplayDto.IsRefreshRateAvailable*
+  commentId: Overload:ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  href: ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_IsRefreshRateAvailable
+  name: IsRefreshRateAvailable
+  nameWithType: DisplayDto.IsRefreshRateAvailable
+  fullName: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
 - uid: ADLXWrapper.DisplayDto.ManufacturerID*
   commentId: Overload:ADLXWrapper.DisplayDto.ManufacturerID
   href: ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_ManufacturerID

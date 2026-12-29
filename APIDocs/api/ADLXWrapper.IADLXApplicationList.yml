@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXApplicationList.Clear
   - ADLXWrapper.IADLXApplicationList.Empty
   - ADLXWrapper.IADLXApplicationList.End
+  - ADLXWrapper.IADLXApplicationList.lpVtbl
   - ADLXWrapper.IADLXApplicationList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXApplicationList.Release
   - ADLXWrapper.IADLXApplicationList.Remove_Back
   - ADLXWrapper.IADLXApplicationList.Size
-  - ADLXWrapper.IADLXApplicationList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

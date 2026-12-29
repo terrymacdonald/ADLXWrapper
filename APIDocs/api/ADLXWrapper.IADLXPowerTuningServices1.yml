@@ -11,9 +11,9 @@ items:
   - ADLXWrapper.IADLXPowerTuningServices1.GetSmartShiftEco(ADLXWrapper.IADLXSmartShiftEco**)
   - ADLXWrapper.IADLXPowerTuningServices1.GetSmartShiftMax(ADLXWrapper.IADLXSmartShiftMax**)
   - ADLXWrapper.IADLXPowerTuningServices1.IsGPUConnectSupported(System.Boolean*)
+  - ADLXWrapper.IADLXPowerTuningServices1.lpVtbl
   - ADLXWrapper.IADLXPowerTuningServices1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXPowerTuningServices1.Release
-  - ADLXWrapper.IADLXPowerTuningServices1.lpVtbl
   langs:
   - csharp
   - vb
@@ -331,7 +331,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

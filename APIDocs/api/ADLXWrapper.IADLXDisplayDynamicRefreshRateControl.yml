@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.Acquire
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.lpVtbl
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.Release
   - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayDynamicRefreshRateControl.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

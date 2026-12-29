@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.GetOrigin
   - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.IsCustom3DLUTChanged
   - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.IsSCEChanged
+  - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.lpVtbl
   - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.Release
-  - ADLXWrapper.IADLXDisplay3DLUTChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -286,7 +286,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayScalingMode.Acquire
   - ADLXWrapper.IADLXDisplayScalingMode.GetMode(ADLXWrapper.ADLX_SCALE_MODE*)
   - ADLXWrapper.IADLXDisplayScalingMode.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayScalingMode.lpVtbl
   - ADLXWrapper.IADLXDisplayScalingMode.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayScalingMode.Release
   - ADLXWrapper.IADLXDisplayScalingMode.SetMode(ADLXWrapper.ADLX_SCALE_MODE)
-  - ADLXWrapper.IADLXDisplayScalingMode.lpVtbl
   langs:
   - csharp
   - vb
@@ -265,7 +265,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

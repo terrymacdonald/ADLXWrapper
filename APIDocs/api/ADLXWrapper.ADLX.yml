@@ -5,32 +5,32 @@ items:
   id: ADLX
   parent: ADLXWrapper
   children:
+  - ADLXWrapper.ADLX.adlx_atomic_dec(System.Int32*)
+  - ADLXWrapper.ADLX.adlx_atomic_inc(System.Int32*)
   - ADLXWrapper.ADLX.ADLX_DLL_NAME
   - ADLXWrapper.ADLX.ADLX_DLL_NAMEA
   - ADLXWrapper.ADLX.ADLX_DLL_NAMEW
   - ADLXWrapper.ADLX.ADLX_FAILED(ADLXWrapper.ADLX_RESULT)
+  - ADLXWrapper.ADLX.adlx_free_library(System.Void*)
   - ADLXWrapper.ADLX.ADLX_FULL_VERSION
-  - ADLXWrapper.ADLX.ADLX_INIT2_FUNCTION_NAME
-  - ADLXWrapper.ADLX.ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME
+  - ADLXWrapper.ADLX.adlx_get_proc_address(System.Void*,System.SByte*)
   - ADLXWrapper.ADLX.ADLX_INIT_FUNCTION_NAME
   - ADLXWrapper.ADLX.ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME
   - ADLXWrapper.ADLX.ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME
+  - ADLXWrapper.ADLX.ADLX_INIT2_FUNCTION_NAME
+  - ADLXWrapper.ADLX.ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME
+  - ADLXWrapper.ADLX.adlx_load_library(System.SByte*)
   - ADLXWrapper.ADLX.ADLX_MAKE_FULL_VER(System.UInt32,System.UInt32,System.UInt32,System.UInt32)
   - ADLXWrapper.ADLX.ADLX_QUERY_FULL_VERSION_FUNCTION_NAME
   - ADLXWrapper.ADLX.ADLX_QUERY_VERSION_FUNCTION_NAME
   - ADLXWrapper.ADLX.ADLX_SUCCEEDED(ADLXWrapper.ADLX_RESULT)
   - ADLXWrapper.ADLX.ADLX_TERMINATE_FUNCTION_NAME
-  - ADLXWrapper.ADLX.ADLX_VERSION_STR
   - ADLXWrapper.ADLX.ADLX_VER_BUILD_NUM
   - ADLXWrapper.ADLX.ADLX_VER_MAJOR
   - ADLXWrapper.ADLX.ADLX_VER_MINOR
   - ADLXWrapper.ADLX.ADLX_VER_RELEASE
+  - ADLXWrapper.ADLX.ADLX_VERSION_STR
   - ADLXWrapper.ADLX.MAX_USER_3DLUT_NUM_POINTS
-  - ADLXWrapper.ADLX.adlx_atomic_dec(System.Int32*)
-  - ADLXWrapper.ADLX.adlx_atomic_inc(System.Int32*)
-  - ADLXWrapper.ADLX.adlx_free_library(System.Void*)
-  - ADLXWrapper.ADLX.adlx_get_proc_address(System.Void*,System.SByte*)
-  - ADLXWrapper.ADLX.adlx_load_library(System.SByte*)
   langs:
   - csharp
   - vb
@@ -319,15 +319,16 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_VER_MAJOR
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 31
+    startLine: 32
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
-    content: public const int ADLX_VER_MAJOR = 1
+    content: public const int ADLX_VER_MAJOR = 2
     return:
       type: System.Int32
-    content.vb: Public Const ADLX_VER_MAJOR As Integer = 1
+    content.vb: Public Const ADLX_VER_MAJOR As Integer = 2
 - uid: ADLXWrapper.ADLX.ADLX_VER_MINOR
   commentId: F:ADLXWrapper.ADLX.ADLX_VER_MINOR
   id: ADLX_VER_MINOR
@@ -346,15 +347,16 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_VER_MINOR
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 34
+    startLine: 36
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
-    content: public const int ADLX_VER_MINOR = 5
+    content: public const int ADLX_VER_MINOR = 0
     return:
       type: System.Int32
-    content.vb: Public Const ADLX_VER_MINOR As Integer = 5
+    content.vb: Public Const ADLX_VER_MINOR As Integer = 0
 - uid: ADLXWrapper.ADLX.ADLX_VER_RELEASE
   commentId: F:ADLXWrapper.ADLX.ADLX_VER_RELEASE
   id: ADLX_VER_RELEASE
@@ -373,10 +375,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_VER_RELEASE
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 37
+    startLine: 40
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public const int ADLX_VER_RELEASE = 0
     return:
@@ -400,15 +403,16 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_VER_BUILD_NUM
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 40
+    startLine: 44
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
-    content: public const int ADLX_VER_BUILD_NUM = 124
+    content: public const int ADLX_VER_BUILD_NUM = 125
     return:
       type: System.Int32
-    content.vb: Public Const ADLX_VER_BUILD_NUM As Integer = 124
+    content.vb: Public Const ADLX_VER_BUILD_NUM As Integer = 125
 - uid: ADLXWrapper.ADLX.ADLX_FULL_VERSION
   commentId: F:ADLXWrapper.ADLX.ADLX_FULL_VERSION
   id: ADLX_FULL_VERSION
@@ -427,15 +431,16 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_FULL_VERSION
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 43
+    startLine: 48
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
-    content: public const ulong ADLX_FULL_VERSION = 281496451547260
+    content: public const ulong ADLX_FULL_VERSION = 562949953421437
     return:
       type: System.UInt64
-    content.vb: Public Const ADLX_FULL_VERSION As ULong = 281496451547260
+    content.vb: Public Const ADLX_FULL_VERSION As ULong = 562949953421437
 - uid: ADLXWrapper.ADLX.ADLX_VERSION_STR
   commentId: F:ADLXWrapper.ADLX.ADLX_VERSION_STR
   id: ADLX_VERSION_STR
@@ -454,15 +459,16 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_VERSION_STR
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 46
+    startLine: 52
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
-    content: public const int ADLX_VERSION_STR = 1
+    content: public const int ADLX_VERSION_STR = 2
     return:
       type: System.Int32
-    content.vb: Public Const ADLX_VERSION_STR As Integer = 1
+    content.vb: Public Const ADLX_VERSION_STR As Integer = 2
 - uid: ADLXWrapper.ADLX.MAX_USER_3DLUT_NUM_POINTS
   commentId: F:ADLXWrapper.ADLX.MAX_USER_3DLUT_NUM_POINTS
   id: MAX_USER_3DLUT_NUM_POINTS
@@ -481,10 +487,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: MAX_USER_3DLUT_NUM_POINTS
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 49
+    startLine: 56
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public const int MAX_USER_3DLUT_NUM_POINTS = 17
     return:
@@ -508,10 +515,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_DLL_NAMEW
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 52
+    startLine: 60
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public const string ADLX_DLL_NAMEW = "amdadlx64.dll"
     return:
@@ -535,10 +543,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_DLL_NAMEA
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 54
+    startLine: 63
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_DLL_NAMEA { get; }
     parameters: []
@@ -564,10 +573,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_DLL_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 57
+    startLine: 67
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_DLL_NAME { get; }
     parameters: []
@@ -593,10 +603,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_QUERY_FULL_VERSION_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 60
+    startLine: 71
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_QUERY_FULL_VERSION_FUNCTION_NAME { get; }
     parameters: []
@@ -622,10 +633,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_QUERY_VERSION_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 63
+    startLine: 75
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_QUERY_VERSION_FUNCTION_NAME { get; }
     parameters: []
@@ -651,10 +663,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_INIT_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 66
+    startLine: 79
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_INIT_FUNCTION_NAME { get; }
     parameters: []
@@ -680,10 +693,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 69
+    startLine: 83
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME { get; }
     parameters: []
@@ -709,10 +723,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_INIT2_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 72
+    startLine: 87
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_INIT2_FUNCTION_NAME { get; }
     parameters: []
@@ -738,10 +753,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 75
+    startLine: 91
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME { get; }
     parameters: []
@@ -767,10 +783,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 78
+    startLine: 95
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME { get; }
     parameters: []
@@ -796,10 +813,11 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLX_TERMINATE_FUNCTION_NAME
     path: ../ADLXWrapper/cs_generated/ADLX.cs
-    startLine: 81
+    startLine: 99
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
+  example: []
   syntax:
     content: public static ReadOnlySpan<byte> ADLX_TERMINATE_FUNCTION_NAME { get; }
     parameters: []
@@ -810,7 +828,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

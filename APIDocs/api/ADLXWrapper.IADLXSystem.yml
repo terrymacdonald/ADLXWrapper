@@ -9,15 +9,15 @@ items:
   - ADLXWrapper.IADLXSystem.Get3DSettingsServices(ADLXWrapper.IADLX3DSettingsServices**)
   - ADLXWrapper.IADLXSystem.GetDesktopsServices(ADLXWrapper.IADLXDesktopServices**)
   - ADLXWrapper.IADLXSystem.GetDisplaysServices(ADLXWrapper.IADLXDisplayServices**)
-  - ADLXWrapper.IADLXSystem.GetGPUTuningServices(ADLXWrapper.IADLXGPUTuningServices**)
   - ADLXWrapper.IADLXSystem.GetGPUs(ADLXWrapper.IADLXGPUList**)
   - ADLXWrapper.IADLXSystem.GetGPUsChangedHandling(ADLXWrapper.IADLXGPUsChangedHandling**)
+  - ADLXWrapper.IADLXSystem.GetGPUTuningServices(ADLXWrapper.IADLXGPUTuningServices**)
   - ADLXWrapper.IADLXSystem.GetI2C(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXI2C**)
   - ADLXWrapper.IADLXSystem.GetPerformanceMonitoringServices(ADLXWrapper.IADLXPerformanceMonitoringServices**)
   - ADLXWrapper.IADLXSystem.HybridGraphicsType(ADLXWrapper.ADLX_HG_TYPE*)
+  - ADLXWrapper.IADLXSystem.lpVtbl
   - ADLXWrapper.IADLXSystem.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystem.TotalSystemRAM(System.UInt32*)
-  - ADLXWrapper.IADLXSystem.lpVtbl
   langs:
   - csharp
   - vb
@@ -480,7 +480,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

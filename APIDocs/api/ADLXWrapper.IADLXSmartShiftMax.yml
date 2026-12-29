@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLXSmartShiftMax.GetBiasMode(ADLXWrapper.ADLX_SSM_BIAS_MODE*)
   - ADLXWrapper.IADLXSmartShiftMax.GetBiasRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLXSmartShiftMax.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXSmartShiftMax.lpVtbl
   - ADLXWrapper.IADLXSmartShiftMax.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSmartShiftMax.Release
   - ADLXWrapper.IADLXSmartShiftMax.SetBias(System.Int32)
   - ADLXWrapper.IADLXSmartShiftMax.SetBiasMode(ADLXWrapper.ADLX_SSM_BIAS_MODE)
-  - ADLXWrapper.IADLXSmartShiftMax.lpVtbl
   langs:
   - csharp
   - vb
@@ -370,7 +370,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -11,9 +11,9 @@ items:
   - ADLXWrapper.IADLXDisplayCustomResolution.GetCurrentAppliedResolution(ADLXWrapper.IADLXDisplayResolution**)
   - ADLXWrapper.IADLXDisplayCustomResolution.GetResolutionList(ADLXWrapper.IADLXDisplayResolutionList**)
   - ADLXWrapper.IADLXDisplayCustomResolution.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayCustomResolution.lpVtbl
   - ADLXWrapper.IADLXDisplayCustomResolution.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayCustomResolution.Release
-  - ADLXWrapper.IADLXDisplayCustomResolution.lpVtbl
   langs:
   - csharp
   - vb
@@ -331,7 +331,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

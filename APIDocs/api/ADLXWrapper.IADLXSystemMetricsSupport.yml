@@ -12,9 +12,9 @@ items:
   - ADLXWrapper.IADLXSystemMetricsSupport.IsSupportedCPUUsage(System.Boolean*)
   - ADLXWrapper.IADLXSystemMetricsSupport.IsSupportedSmartShift(System.Boolean*)
   - ADLXWrapper.IADLXSystemMetricsSupport.IsSupportedSystemRAM(System.Boolean*)
+  - ADLXWrapper.IADLXSystemMetricsSupport.lpVtbl
   - ADLXWrapper.IADLXSystemMetricsSupport.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystemMetricsSupport.Release
-  - ADLXWrapper.IADLXSystemMetricsSupport.lpVtbl
   langs:
   - csharp
   - vb
@@ -385,7 +385,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLX3DRadeonSuperResolution.GetSharpnessRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLX3DRadeonSuperResolution.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DRadeonSuperResolution.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DRadeonSuperResolution.lpVtbl
   - ADLXWrapper.IADLX3DRadeonSuperResolution.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DRadeonSuperResolution.Release
   - ADLXWrapper.IADLX3DRadeonSuperResolution.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DRadeonSuperResolution.SetSharpness(System.Int32)
-  - ADLXWrapper.IADLX3DRadeonSuperResolution.lpVtbl
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

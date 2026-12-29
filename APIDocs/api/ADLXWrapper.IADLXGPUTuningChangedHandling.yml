@@ -7,10 +7,10 @@ items:
   children:
   - ADLXWrapper.IADLXGPUTuningChangedHandling.Acquire
   - ADLXWrapper.IADLXGPUTuningChangedHandling.AddGPUTuningEventListener(ADLXWrapper.IADLXGPUTuningChangedListener*)
+  - ADLXWrapper.IADLXGPUTuningChangedHandling.lpVtbl
   - ADLXWrapper.IADLXGPUTuningChangedHandling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUTuningChangedHandling.Release
   - ADLXWrapper.IADLXGPUTuningChangedHandling.RemoveGPUTuningEventListener(ADLXWrapper.IADLXGPUTuningChangedListener*)
-  - ADLXWrapper.IADLXGPUTuningChangedHandling.lpVtbl
   langs:
   - csharp
   - vb
@@ -229,7 +229,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

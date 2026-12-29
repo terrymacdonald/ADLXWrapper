@@ -5,8 +5,8 @@ items:
   id: IADLXLog
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXLog.WriteLog(System.UInt16*)
   - ADLXWrapper.IADLXLog.lpVtbl
+  - ADLXWrapper.IADLXLog.WriteLog(System.UInt16*)
   langs:
   - csharp
   - vb
@@ -101,7 +101,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

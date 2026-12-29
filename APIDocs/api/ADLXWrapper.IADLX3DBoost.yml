@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLX3DBoost.GetResolutionRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLX3DBoost.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DBoost.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DBoost.lpVtbl
   - ADLXWrapper.IADLX3DBoost.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DBoost.Release
   - ADLXWrapper.IADLX3DBoost.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DBoost.SetResolution(System.Int32)
-  - ADLXWrapper.IADLX3DBoost.lpVtbl
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

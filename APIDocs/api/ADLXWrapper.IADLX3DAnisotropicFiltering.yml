@@ -9,11 +9,11 @@ items:
   - ADLXWrapper.IADLX3DAnisotropicFiltering.GetLevel(ADLXWrapper.ADLX_ANISOTROPIC_FILTERING_LEVEL*)
   - ADLXWrapper.IADLX3DAnisotropicFiltering.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DAnisotropicFiltering.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DAnisotropicFiltering.lpVtbl
   - ADLXWrapper.IADLX3DAnisotropicFiltering.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DAnisotropicFiltering.Release
   - ADLXWrapper.IADLX3DAnisotropicFiltering.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DAnisotropicFiltering.SetLevel(ADLXWrapper.ADLX_ANISOTROPIC_FILTERING_LEVEL)
-  - ADLXWrapper.IADLX3DAnisotropicFiltering.lpVtbl
   langs:
   - csharp
   - vb
@@ -337,7 +337,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

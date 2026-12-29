@@ -20,6 +20,7 @@ items:
   - ADLXWrapper.IADLXDisplay3DLUT.IsSupportedSCEDynamicContrast(System.Boolean*)
   - ADLXWrapper.IADLXDisplay3DLUT.IsSupportedSCEVividGaming(System.Boolean*)
   - ADLXWrapper.IADLXDisplay3DLUT.IsSupportedUser3DLUT(System.Boolean*)
+  - ADLXWrapper.IADLXDisplay3DLUT.lpVtbl
   - ADLXWrapper.IADLXDisplay3DLUT.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplay3DLUT.Release
   - ADLXWrapper.IADLXDisplay3DLUT.SetAllUser3DLUT(ADLXWrapper.ADLX_3DLUT_TRANSFER_FUNCTION,ADLXWrapper.ADLX_3DLUT_COLORSPACE,System.Int32,ADLXWrapper.ADLX_3DLUT_Data*)
@@ -28,7 +29,6 @@ items:
   - ADLXWrapper.IADLXDisplay3DLUT.SetSCEDynamicContrast(System.Int32)
   - ADLXWrapper.IADLXDisplay3DLUT.SetSCEVividGaming
   - ADLXWrapper.IADLXDisplay3DLUT.SetSDRUser3DLUT(ADLXWrapper.ADLX_3DLUT_TRANSFER_FUNCTION,ADLXWrapper.ADLX_3DLUT_COLORSPACE,System.Int32,ADLXWrapper.ADLX_3DLUT_Data*)
-  - ADLXWrapper.IADLXDisplay3DLUT.lpVtbl
   langs:
   - csharp
   - vb
@@ -902,7 +902,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

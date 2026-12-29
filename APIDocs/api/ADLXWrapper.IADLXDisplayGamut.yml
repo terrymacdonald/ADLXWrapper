@@ -30,13 +30,13 @@ items:
   - ADLXWrapper.IADLXDisplayGamut.IsSupportedCIERgbColorSpace(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamut.IsSupportedCustomColorSpace(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamut.IsSupportedCustomWhitePoint(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayGamut.lpVtbl
   - ADLXWrapper.IADLXDisplayGamut.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayGamut.Release
   - ADLXWrapper.IADLXDisplayGamut.SetGamut(ADLXWrapper.ADLX_RGB,ADLXWrapper.ADLX_GAMUT_SPACE)
   - ADLXWrapper.IADLXDisplayGamut.SetGamut(ADLXWrapper.ADLX_RGB,ADLXWrapper.ADLX_GamutColorSpace)
   - ADLXWrapper.IADLXDisplayGamut.SetGamut(ADLXWrapper.ADLX_WHITE_POINT,ADLXWrapper.ADLX_GAMUT_SPACE)
   - ADLXWrapper.IADLXDisplayGamut.SetGamut(ADLXWrapper.ADLX_WHITE_POINT,ADLXWrapper.ADLX_GamutColorSpace)
-  - ADLXWrapper.IADLXDisplayGamut.lpVtbl
   langs:
   - csharp
   - vb
@@ -1161,7 +1161,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

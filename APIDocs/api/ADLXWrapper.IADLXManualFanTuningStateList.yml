@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXManualFanTuningStateList.Clear
   - ADLXWrapper.IADLXManualFanTuningStateList.Empty
   - ADLXWrapper.IADLXManualFanTuningStateList.End
+  - ADLXWrapper.IADLXManualFanTuningStateList.lpVtbl
   - ADLXWrapper.IADLXManualFanTuningStateList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualFanTuningStateList.Release
   - ADLXWrapper.IADLXManualFanTuningStateList.Remove_Back
   - ADLXWrapper.IADLXManualFanTuningStateList.Size
-  - ADLXWrapper.IADLXManualFanTuningStateList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLX3DImageSharpening.GetSharpnessRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLX3DImageSharpening.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DImageSharpening.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DImageSharpening.lpVtbl
   - ADLXWrapper.IADLX3DImageSharpening.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DImageSharpening.Release
   - ADLXWrapper.IADLX3DImageSharpening.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DImageSharpening.SetSharpness(System.Int32)
-  - ADLXWrapper.IADLX3DImageSharpening.lpVtbl
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

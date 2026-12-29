@@ -10,10 +10,10 @@ items:
   - ADLXWrapper.IADLXManualGraphicsTuning1.GetGPUTuningRanges(ADLXWrapper.ADLX_IntRange*,ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLXManualGraphicsTuning1.GetGPUTuningStates(ADLXWrapper.IADLXManualTuningStateList**)
   - ADLXWrapper.IADLXManualGraphicsTuning1.IsValidGPUTuningStates(ADLXWrapper.IADLXManualTuningStateList*,System.Int32*)
+  - ADLXWrapper.IADLXManualGraphicsTuning1.lpVtbl
   - ADLXWrapper.IADLXManualGraphicsTuning1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualGraphicsTuning1.Release
   - ADLXWrapper.IADLXManualGraphicsTuning1.SetGPUTuningStates(ADLXWrapper.IADLXManualTuningStateList*)
-  - ADLXWrapper.IADLXManualGraphicsTuning1.lpVtbl
   langs:
   - csharp
   - vb
@@ -335,7 +335,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

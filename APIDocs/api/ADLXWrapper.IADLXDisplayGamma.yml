@@ -11,16 +11,17 @@ items:
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentDeGammaRamp(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGamma36(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGammaBT709(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayGamma.IsCurrentRegammaCoefficient(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGammaPQ(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGammaPQ2084Interim(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGammaRamp(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsCurrentReGammaSRGB(System.Boolean*)
-  - ADLXWrapper.IADLXDisplayGamma.IsCurrentRegammaCoefficient(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsSupportedReGamma36(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsSupportedReGammaBT709(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsSupportedReGammaPQ(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsSupportedReGammaPQ2084Interim(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGamma.IsSupportedReGammaSRGB(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayGamma.lpVtbl
   - ADLXWrapper.IADLXDisplayGamma.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayGamma.Release
   - ADLXWrapper.IADLXDisplayGamma.ResetGammaRamp
@@ -34,7 +35,6 @@ items:
   - ADLXWrapper.IADLXDisplayGamma.SetReGammaRamp(ADLXWrapper.ADLX_GammaRamp)
   - ADLXWrapper.IADLXDisplayGamma.SetReGammaRamp(System.SByte*)
   - ADLXWrapper.IADLXDisplayGamma.SetReGammaSRGB
-  - ADLXWrapper.IADLXDisplayGamma.lpVtbl
   langs:
   - csharp
   - vb
@@ -1048,7 +1048,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

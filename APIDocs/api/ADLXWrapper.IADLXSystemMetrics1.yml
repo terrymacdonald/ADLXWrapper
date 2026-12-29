@@ -7,13 +7,13 @@ items:
   children:
   - ADLXWrapper.IADLXSystemMetrics1.Acquire
   - ADLXWrapper.IADLXSystemMetrics1.CPUUsage(System.Double*)
+  - ADLXWrapper.IADLXSystemMetrics1.lpVtbl
   - ADLXWrapper.IADLXSystemMetrics1.PowerDistribution(System.Int32*,System.Int32*,System.Int32*,System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXSystemMetrics1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystemMetrics1.Release
   - ADLXWrapper.IADLXSystemMetrics1.SmartShift(System.Int32*)
   - ADLXWrapper.IADLXSystemMetrics1.SystemRAM(System.Int32*)
   - ADLXWrapper.IADLXSystemMetrics1.TimeStamp(System.Int64*)
-  - ADLXWrapper.IADLXSystemMetrics1.lpVtbl
   langs:
   - csharp
   - vb
@@ -351,7 +351,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -5,13 +5,13 @@ items:
   id: IADLXGPU2
   parent: ADLXWrapper
   children:
+  - ADLXWrapper.IADLXGPU2.AbortPowerOff
+  - ADLXWrapper.IADLXGPU2.Acquire
   - ADLXWrapper.IADLXGPU2.AMDSoftwareEdition(System.SByte**)
   - ADLXWrapper.IADLXGPU2.AMDSoftwareReleaseDate(System.UInt32*,System.UInt32*,System.UInt32*)
   - ADLXWrapper.IADLXGPU2.AMDSoftwareVersion(System.SByte**)
   - ADLXWrapper.IADLXGPU2.AMDWindowsDriverVersion(System.SByte**)
   - ADLXWrapper.IADLXGPU2.ASICFamilyType(ADLXWrapper.ADLX_ASIC_FAMILY_TYPE*)
-  - ADLXWrapper.IADLXGPU2.AbortPowerOff
-  - ADLXWrapper.IADLXGPU2.Acquire
   - ADLXWrapper.IADLXGPU2.BIOSInfo(System.SByte**,System.SByte**,System.SByte**)
   - ADLXWrapper.IADLXGPU2.DeviceId(System.SByte**)
   - ADLXWrapper.IADLXGPU2.DriverPath(System.SByte**)
@@ -21,6 +21,7 @@ items:
   - ADLXWrapper.IADLXGPU2.IsExternal(System.Boolean*)
   - ADLXWrapper.IADLXGPU2.IsPowerOff(System.Boolean*)
   - ADLXWrapper.IADLXGPU2.IsSupportedApplicationList(System.Boolean*)
+  - ADLXWrapper.IADLXGPU2.lpVtbl
   - ADLXWrapper.IADLXGPU2.LUID(ADLXWrapper.ADLX_LUID*)
   - ADLXWrapper.IADLXGPU2.MultiGPUMode(ADLXWrapper.ADLX_MGPU_MODE*)
   - ADLXWrapper.IADLXGPU2.Name(System.SByte**)
@@ -38,9 +39,8 @@ items:
   - ADLXWrapper.IADLXGPU2.TotalVRAM(System.UInt32*)
   - ADLXWrapper.IADLXGPU2.Type(ADLXWrapper.ADLX_GPU_TYPE*)
   - ADLXWrapper.IADLXGPU2.UniqueId(System.Int32*)
-  - ADLXWrapper.IADLXGPU2.VRAMType(System.SByte**)
   - ADLXWrapper.IADLXGPU2.VendorId(System.SByte**)
-  - ADLXWrapper.IADLXGPU2.lpVtbl
+  - ADLXWrapper.IADLXGPU2.VRAMType(System.SByte**)
   langs:
   - csharp
   - vb
@@ -1295,7 +1295,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

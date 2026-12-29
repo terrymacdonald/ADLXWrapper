@@ -12,9 +12,9 @@ items:
   - ADLXWrapper.IADLXDisplayGammaChangedEvent.IsGammaCoefficientChanged
   - ADLXWrapper.IADLXDisplayGammaChangedEvent.IsGammaRampChanged
   - ADLXWrapper.IADLXDisplayGammaChangedEvent.IsReGammaChanged
+  - ADLXWrapper.IADLXDisplayGammaChangedEvent.lpVtbl
   - ADLXWrapper.IADLXDisplayGammaChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayGammaChangedEvent.Release
-  - ADLXWrapper.IADLXDisplayGammaChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -346,7 +346,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

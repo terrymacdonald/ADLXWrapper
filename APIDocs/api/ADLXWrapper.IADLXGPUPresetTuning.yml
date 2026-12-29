@@ -16,6 +16,7 @@ items:
   - ADLXWrapper.IADLXGPUPresetTuning.IsSupportedQuiet(System.Boolean*)
   - ADLXWrapper.IADLXGPUPresetTuning.IsSupportedRage(System.Boolean*)
   - ADLXWrapper.IADLXGPUPresetTuning.IsSupportedTurbo(System.Boolean*)
+  - ADLXWrapper.IADLXGPUPresetTuning.lpVtbl
   - ADLXWrapper.IADLXGPUPresetTuning.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUPresetTuning.Release
   - ADLXWrapper.IADLXGPUPresetTuning.SetBalanced
@@ -23,7 +24,6 @@ items:
   - ADLXWrapper.IADLXGPUPresetTuning.SetQuiet
   - ADLXWrapper.IADLXGPUPresetTuning.SetRage
   - ADLXWrapper.IADLXGPUPresetTuning.SetTurbo
-  - ADLXWrapper.IADLXGPUPresetTuning.lpVtbl
   langs:
   - csharp
   - vb
@@ -673,7 +673,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

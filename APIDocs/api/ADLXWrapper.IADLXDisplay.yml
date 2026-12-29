@@ -10,6 +10,7 @@ items:
   - ADLXWrapper.IADLXDisplay.DisplayType(ADLXWrapper.ADLX_DISPLAY_TYPE*)
   - ADLXWrapper.IADLXDisplay.EDID(System.SByte**)
   - ADLXWrapper.IADLXDisplay.GetGPU(ADLXWrapper.IADLXGPU**)
+  - ADLXWrapper.IADLXDisplay.lpVtbl
   - ADLXWrapper.IADLXDisplay.ManufacturerID(System.UInt32*)
   - ADLXWrapper.IADLXDisplay.Name(System.SByte**)
   - ADLXWrapper.IADLXDisplay.NativeResolution(System.Int32*,System.Int32*)
@@ -19,7 +20,6 @@ items:
   - ADLXWrapper.IADLXDisplay.Release
   - ADLXWrapper.IADLXDisplay.ScanType(ADLXWrapper.ADLX_DISPLAY_SCAN_TYPE*)
   - ADLXWrapper.IADLXDisplay.UniqueId(System.UIntPtr*)
-  - ADLXWrapper.IADLXDisplay.lpVtbl
   langs:
   - csharp
   - vb
@@ -549,7 +549,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

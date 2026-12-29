@@ -14,9 +14,9 @@ items:
   - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUTemperatureRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUTotalBoardPowerRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUUsageRange(System.Int32*,System.Int32*)
+  - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUVoltageRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUVRAMClockSpeedRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUVRAMRange(System.Int32*,System.Int32*)
-  - ADLXWrapper.IADLXGPUMetricsSupport.GetGPUVoltageRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUClockSpeed(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUFanSpeed(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUHotspotTemperature(System.Boolean*)
@@ -25,12 +25,12 @@ items:
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUTemperature(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUTotalBoardPower(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUUsage(System.Boolean*)
+  - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUVoltage(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUVRAM(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUVRAMClockSpeed(System.Boolean*)
-  - ADLXWrapper.IADLXGPUMetricsSupport.IsSupportedGPUVoltage(System.Boolean*)
+  - ADLXWrapper.IADLXGPUMetricsSupport.lpVtbl
   - ADLXWrapper.IADLXGPUMetricsSupport.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUMetricsSupport.Release
-  - ADLXWrapper.IADLXGPUMetricsSupport.lpVtbl
   langs:
   - csharp
   - vb
@@ -977,7 +977,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

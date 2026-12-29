@@ -13,6 +13,7 @@ items:
   - ADLXWrapper.IADLXDisplayVariBright.IsCurrentOptimizeBrightness(System.Boolean*)
   - ADLXWrapper.IADLXDisplayVariBright.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayVariBright.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayVariBright.lpVtbl
   - ADLXWrapper.IADLXDisplayVariBright.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayVariBright.Release
   - ADLXWrapper.IADLXDisplayVariBright.SetBalanced
@@ -21,7 +22,6 @@ items:
   - ADLXWrapper.IADLXDisplayVariBright.SetMaximizeBrightness
   - ADLXWrapper.IADLXDisplayVariBright.SetOptimizeBattery
   - ADLXWrapper.IADLXDisplayVariBright.SetOptimizeBrightness
-  - ADLXWrapper.IADLXDisplayVariBright.lpVtbl
   langs:
   - csharp
   - vb
@@ -601,7 +601,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

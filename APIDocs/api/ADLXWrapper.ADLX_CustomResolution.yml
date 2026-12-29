@@ -5,8 +5,8 @@ items:
   id: ADLX_CustomResolution
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.ADLX_CustomResolution.GPixelClock
   - ADLXWrapper.ADLX_CustomResolution.detailedTiming
+  - ADLXWrapper.ADLX_CustomResolution.GPixelClock
   - ADLXWrapper.ADLX_CustomResolution.presentation
   - ADLXWrapper.ADLX_CustomResolution.refreshRate
   - ADLXWrapper.ADLX_CustomResolution.resHeight
@@ -240,7 +240,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

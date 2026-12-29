@@ -5,8 +5,8 @@ items:
   id: IADLXPowerTuningChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXPowerTuningChangedListener.OnPowerTuningChanged(ADLXWrapper.IADLXPowerTuningChangedEvent*)
   - ADLXWrapper.IADLXPowerTuningChangedListener.lpVtbl
+  - ADLXWrapper.IADLXPowerTuningChangedListener.OnPowerTuningChanged(ADLXWrapper.IADLXPowerTuningChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -14,9 +14,9 @@ items:
   - ADLXWrapper.IADLXGPUTuningChangedEvent.IsManualPowerTuningChanged
   - ADLXWrapper.IADLXGPUTuningChangedEvent.IsManualVRAMTuningChanged
   - ADLXWrapper.IADLXGPUTuningChangedEvent.IsPresetTuningChanged
+  - ADLXWrapper.IADLXGPUTuningChangedEvent.lpVtbl
   - ADLXWrapper.IADLXGPUTuningChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUTuningChangedEvent.Release
-  - ADLXWrapper.IADLXGPUTuningChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -406,7 +406,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

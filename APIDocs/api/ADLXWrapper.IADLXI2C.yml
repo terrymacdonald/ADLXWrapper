@@ -7,13 +7,13 @@ items:
   children:
   - ADLXWrapper.IADLXI2C.Acquire
   - ADLXWrapper.IADLXI2C.IsSupported(ADLXWrapper.ADLX_I2C_LINE,System.Int32,System.Boolean*)
+  - ADLXWrapper.IADLXI2C.lpVtbl
   - ADLXWrapper.IADLXI2C.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXI2C.Read(ADLXWrapper.ADLX_I2C_LINE,System.Int32,System.Int32,System.Int32,System.Int32,System.Byte*)
   - ADLXWrapper.IADLXI2C.Release
   - ADLXWrapper.IADLXI2C.RepeatedStartRead(ADLXWrapper.ADLX_I2C_LINE,System.Int32,System.Int32,System.Int32,System.Int32,System.Byte*)
   - ADLXWrapper.IADLXI2C.Version(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXI2C.Write(ADLXWrapper.ADLX_I2C_LINE,System.Int32,System.Int32,System.Int32,System.Int32,System.Byte*)
-  - ADLXWrapper.IADLXI2C.lpVtbl
   langs:
   - csharp
   - vb
@@ -379,7 +379,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

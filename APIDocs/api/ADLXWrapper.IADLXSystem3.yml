@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXSystem3.GetMultimediaServices(ADLXWrapper.IADLXMultimediaServices**)
   - ADLXWrapper.IADLXSystem3.GetPowerTuningServices(ADLXWrapper.IADLXPowerTuningServices**)
   - ADLXWrapper.IADLXSystem3.GetVariableGraphicsMemory(ADLXWrapper.IADLXVariableGraphicsMemory**)
+  - ADLXWrapper.IADLXSystem3.lpVtbl
   - ADLXWrapper.IADLXSystem3.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystem3.Release
-  - ADLXWrapper.IADLXSystem3.lpVtbl
   langs:
   - csharp
   - vb
@@ -295,7 +295,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

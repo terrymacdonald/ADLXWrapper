@@ -14,10 +14,10 @@ items:
   - ADLXWrapper.IADLXDisplayPixelFormat.IsSupportedYCbCr420(System.Boolean*)
   - ADLXWrapper.IADLXDisplayPixelFormat.IsSupportedYCbCr422(System.Boolean*)
   - ADLXWrapper.IADLXDisplayPixelFormat.IsSupportedYCbCr444(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayPixelFormat.lpVtbl
   - ADLXWrapper.IADLXDisplayPixelFormat.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayPixelFormat.Release
   - ADLXWrapper.IADLXDisplayPixelFormat.SetValue(ADLXWrapper.ADLX_PIXEL_FORMAT)
-  - ADLXWrapper.IADLXDisplayPixelFormat.lpVtbl
   langs:
   - csharp
   - vb
@@ -483,7 +483,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

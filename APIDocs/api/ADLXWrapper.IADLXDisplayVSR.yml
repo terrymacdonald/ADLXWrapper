@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayVSR.Acquire
   - ADLXWrapper.IADLXDisplayVSR.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayVSR.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayVSR.lpVtbl
   - ADLXWrapper.IADLXDisplayVSR.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayVSR.Release
   - ADLXWrapper.IADLXDisplayVSR.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayVSR.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

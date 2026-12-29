@@ -10,8 +10,8 @@ items:
   - ADLXWrapper.ADLX_RESULT.ADLX_ALREADY_INITIALIZED
   - ADLXWrapper.ADLX_RESULT.ADLX_BAD_VER
   - ADLXWrapper.ADLX_RESULT.ADLX_FAIL
-  - ADLXWrapper.ADLX_RESULT.ADLX_GPU_INACTIVE
   - ADLXWrapper.ADLX_RESULT.ADLX_GPU_IN_USE
+  - ADLXWrapper.ADLX_RESULT.ADLX_GPU_INACTIVE
   - ADLXWrapper.ADLX_RESULT.ADLX_INVALID_ARGS
   - ADLXWrapper.ADLX_RESULT.ADLX_INVALID_OBJECT
   - ADLXWrapper.ADLX_RESULT.ADLX_NOT_ACTIVE
@@ -562,7 +562,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

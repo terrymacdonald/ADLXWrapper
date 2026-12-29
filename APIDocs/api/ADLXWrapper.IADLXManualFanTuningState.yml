@@ -8,11 +8,11 @@ items:
   - ADLXWrapper.IADLXManualFanTuningState.Acquire
   - ADLXWrapper.IADLXManualFanTuningState.GetFanSpeed(System.Int32*)
   - ADLXWrapper.IADLXManualFanTuningState.GetTemperature(System.Int32*)
+  - ADLXWrapper.IADLXManualFanTuningState.lpVtbl
   - ADLXWrapper.IADLXManualFanTuningState.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualFanTuningState.Release
   - ADLXWrapper.IADLXManualFanTuningState.SetFanSpeed(System.Int32)
   - ADLXWrapper.IADLXManualFanTuningState.SetTemperature(System.Int32)
-  - ADLXWrapper.IADLXManualFanTuningState.lpVtbl
   langs:
   - csharp
   - vb
@@ -307,7 +307,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -9,9 +9,9 @@ items:
   - ADLXWrapper.IADLXSystem2.GetGPUAppsListChangedHandling(ADLXWrapper.IADLXGPUAppsListChangedHandling**)
   - ADLXWrapper.IADLXSystem2.GetMultimediaServices(ADLXWrapper.IADLXMultimediaServices**)
   - ADLXWrapper.IADLXSystem2.GetPowerTuningServices(ADLXWrapper.IADLXPowerTuningServices**)
+  - ADLXWrapper.IADLXSystem2.lpVtbl
   - ADLXWrapper.IADLXSystem2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystem2.Release
-  - ADLXWrapper.IADLXSystem2.lpVtbl
   langs:
   - csharp
   - vb
@@ -262,7 +262,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -5,9 +5,9 @@ items:
   id: IADLMapping
   parent: ADLXWrapper
   children:
+  - ADLXWrapper.IADLMapping.AdlAdapterIndexFromADLXGPU(ADLXWrapper.IADLXGPU*,System.Int32*)
   - ADLXWrapper.IADLMapping.ADLIdsFromADLXDesktop(ADLXWrapper.IADLXDesktop*,System.Int32*,System.Int32*,System.Int32*,System.Int32*,System.Int32*)
   - ADLXWrapper.IADLMapping.ADLIdsFromADLXDisplay(ADLXWrapper.IADLXDisplay*,System.Int32*,System.Int32*,System.Int32*,System.Int32*,System.Int32*)
-  - ADLXWrapper.IADLMapping.AdlAdapterIndexFromADLXGPU(ADLXWrapper.IADLXGPU*,System.Int32*)
   - ADLXWrapper.IADLMapping.BdfFromADLXGPU(ADLXWrapper.IADLXGPU*,System.Int32*,System.Int32*,System.Int32*)
   - ADLXWrapper.IADLMapping.GetADLXDesktopFromADLIds(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,ADLXWrapper.IADLXDesktop**)
   - ADLXWrapper.IADLMapping.GetADLXDisplayFromADLIds(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,ADLXWrapper.IADLXDisplay**)
@@ -409,7 +409,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -9,11 +9,11 @@ items:
   - ADLXWrapper.IADLXGPUConnectChangedEvent.GetGPU(ADLXWrapper.IADLXGPU2**)
   - ADLXWrapper.IADLXGPUConnectChangedEvent.GetOrigin
   - ADLXWrapper.IADLXGPUConnectChangedEvent.IsGPUAppsListChanged
-  - ADLXWrapper.IADLXGPUConnectChangedEvent.IsGPUPowerChangeError(ADLXWrapper.ADLX_RESULT*)
   - ADLXWrapper.IADLXGPUConnectChangedEvent.IsGPUPowerChanged
+  - ADLXWrapper.IADLXGPUConnectChangedEvent.IsGPUPowerChangeError(ADLXWrapper.ADLX_RESULT*)
+  - ADLXWrapper.IADLXGPUConnectChangedEvent.lpVtbl
   - ADLXWrapper.IADLXGPUConnectChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUConnectChangedEvent.Release
-  - ADLXWrapper.IADLXGPUConnectChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -319,7 +319,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

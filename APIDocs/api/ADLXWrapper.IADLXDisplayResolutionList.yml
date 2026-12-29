@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXDisplayResolutionList.Clear
   - ADLXWrapper.IADLXDisplayResolutionList.Empty
   - ADLXWrapper.IADLXDisplayResolutionList.End
+  - ADLXWrapper.IADLXDisplayResolutionList.lpVtbl
   - ADLXWrapper.IADLXDisplayResolutionList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayResolutionList.Release
   - ADLXWrapper.IADLXDisplayResolutionList.Remove_Back
   - ADLXWrapper.IADLXDisplayResolutionList.Size
-  - ADLXWrapper.IADLXDisplayResolutionList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

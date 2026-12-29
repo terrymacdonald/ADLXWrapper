@@ -7,9 +7,9 @@ items:
   children:
   - ADLXWrapper.IADLXChangedEvent.Acquire
   - ADLXWrapper.IADLXChangedEvent.GetOrigin
+  - ADLXWrapper.IADLXChangedEvent.lpVtbl
   - ADLXWrapper.IADLXChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXChangedEvent.Release
-  - ADLXWrapper.IADLXChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -193,7 +193,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -9,11 +9,11 @@ items:
   - ADLXWrapper.IADLXDisplayBlanking.IsCurrentBlanked(System.Boolean*)
   - ADLXWrapper.IADLXDisplayBlanking.IsCurrentUnblanked(System.Boolean*)
   - ADLXWrapper.IADLXDisplayBlanking.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayBlanking.lpVtbl
   - ADLXWrapper.IADLXDisplayBlanking.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayBlanking.Release
   - ADLXWrapper.IADLXDisplayBlanking.SetBlanked
   - ADLXWrapper.IADLXDisplayBlanking.SetUnblanked
-  - ADLXWrapper.IADLXDisplayBlanking.lpVtbl
   langs:
   - csharp
   - vb
@@ -331,7 +331,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

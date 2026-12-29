@@ -15,12 +15,12 @@ items:
   - ADLXWrapper.IADLXDisplayConnectivityExperience.IsEnabledLinkProtection(System.Boolean*)
   - ADLXWrapper.IADLXDisplayConnectivityExperience.IsSupportedDPLink(System.Boolean*)
   - ADLXWrapper.IADLXDisplayConnectivityExperience.IsSupportedHDMIQualityDetection(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayConnectivityExperience.lpVtbl
   - ADLXWrapper.IADLXDisplayConnectivityExperience.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayConnectivityExperience.Release
   - ADLXWrapper.IADLXDisplayConnectivityExperience.SetEnabledHDMIQualityDetection(System.Byte)
   - ADLXWrapper.IADLXDisplayConnectivityExperience.SetRelativePreEmphasis(System.Int32)
   - ADLXWrapper.IADLXDisplayConnectivityExperience.SetRelativeVoltageSwing(System.Int32)
-  - ADLXWrapper.IADLXDisplayConnectivityExperience.lpVtbl
   langs:
   - csharp
   - vb
@@ -592,7 +592,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

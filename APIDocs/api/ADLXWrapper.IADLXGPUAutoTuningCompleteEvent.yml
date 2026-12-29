@@ -9,9 +9,9 @@ items:
   - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.IsOverclockGPUCompleted
   - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.IsOverclockVRAMCompleted
   - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.IsUndervoltGPUCompleted
+  - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.lpVtbl
   - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.Release
-  - ADLXWrapper.IADLXGPUAutoTuningCompleteEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -253,7 +253,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -5,8 +5,8 @@ items:
   id: IADLXGPUConnectChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXGPUConnectChangedListener.OnGPUConnectChanged(ADLXWrapper.IADLXGPUConnectChangedEvent*)
   - ADLXWrapper.IADLXGPUConnectChangedListener.lpVtbl
+  - ADLXWrapper.IADLXGPUConnectChangedListener.OnGPUConnectChanged(ADLXWrapper.IADLXGPUConnectChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -8,16 +8,16 @@ items:
   - ADLXWrapper.GammaDto.#ctor(System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Boolean,ADLXWrapper.RegammaCoeffDto,System.Boolean,ADLXWrapper.GammaRampDto,System.Boolean,ADLXWrapper.GammaRampDto)
   - ADLXWrapper.GammaDto.DeGammaRamp
   - ADLXWrapper.GammaDto.HasDeGammaRamp
-  - ADLXWrapper.GammaDto.HasReGammaRamp
   - ADLXWrapper.GammaDto.HasRegammaCoefficient
+  - ADLXWrapper.GammaDto.HasReGammaRamp
   - ADLXWrapper.GammaDto.IsCurrentReGamma36
   - ADLXWrapper.GammaDto.IsCurrentReGammaBT709
   - ADLXWrapper.GammaDto.IsCurrentReGammaPQ
   - ADLXWrapper.GammaDto.IsCurrentReGammaPQ2084
   - ADLXWrapper.GammaDto.IsCurrentReGammaSRGB
   - ADLXWrapper.GammaDto.IsSupported
-  - ADLXWrapper.GammaDto.ReGammaRamp
   - ADLXWrapper.GammaDto.RegammaCoefficient
+  - ADLXWrapper.GammaDto.ReGammaRamp
   langs:
   - csharp
   - vb
@@ -32,7 +32,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GammaDto
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2521
+    startLine: 2531
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -64,7 +64,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsSupported
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2523
+    startLine: 2533
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -93,7 +93,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsCurrentReGammaSRGB
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2524
+    startLine: 2534
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -122,7 +122,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsCurrentReGammaBT709
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2525
+    startLine: 2535
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -151,7 +151,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsCurrentReGammaPQ
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2526
+    startLine: 2536
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -180,7 +180,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsCurrentReGammaPQ2084
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2527
+    startLine: 2537
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -209,7 +209,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsCurrentReGamma36
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2528
+    startLine: 2538
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -238,7 +238,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: HasRegammaCoefficient
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2529
+    startLine: 2539
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -267,7 +267,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: RegammaCoefficient
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2530
+    startLine: 2540
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -296,7 +296,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: HasReGammaRamp
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2531
+    startLine: 2541
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -325,7 +325,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ReGammaRamp
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2532
+    startLine: 2542
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -354,7 +354,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: HasDeGammaRamp
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2533
+    startLine: 2543
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -383,7 +383,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: DeGammaRamp
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2534
+    startLine: 2544
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -412,7 +412,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: .ctor
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2536
+    startLine: 2546
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -461,7 +461,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -6,9 +6,9 @@ items:
   parent: ADLXWrapper
   children:
   - ADLXWrapper.IADLXInterface.Acquire
+  - ADLXWrapper.IADLXInterface.lpVtbl
   - ADLXWrapper.IADLXInterface.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXInterface.Release
-  - ADLXWrapper.IADLXInterface.lpVtbl
   langs:
   - csharp
   - vb
@@ -163,7 +163,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

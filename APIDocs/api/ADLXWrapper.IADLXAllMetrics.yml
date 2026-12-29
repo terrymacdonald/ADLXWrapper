@@ -9,10 +9,10 @@ items:
   - ADLXWrapper.IADLXAllMetrics.GetFPS(ADLXWrapper.IADLXFPS**)
   - ADLXWrapper.IADLXAllMetrics.GetGPUMetrics(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXGPUMetrics**)
   - ADLXWrapper.IADLXAllMetrics.GetSystemMetrics(ADLXWrapper.IADLXSystemMetrics**)
+  - ADLXWrapper.IADLXAllMetrics.lpVtbl
   - ADLXWrapper.IADLXAllMetrics.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXAllMetrics.Release
   - ADLXWrapper.IADLXAllMetrics.TimeStamp(System.Int64*)
-  - ADLXWrapper.IADLXAllMetrics.lpVtbl
   langs:
   - csharp
   - vb
@@ -300,7 +300,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

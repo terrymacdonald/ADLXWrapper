@@ -13,6 +13,7 @@ items:
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.IsSupported(System.Boolean*)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.IsSupportedAlgorithm(System.Boolean*)
+  - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.lpVtbl
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.Release
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.SetAlgorithm(ADLXWrapper.ADLX_AFMF_ALGORITHM)
@@ -20,7 +21,6 @@ items:
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.SetFastMotionResponse(ADLXWrapper.ADLX_AFMF_FAST_MOTION_RESP)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.SetPerformanceMode(ADLXWrapper.ADLX_AFMF_PERFORMANCE_MODE_TYPE)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.SetSearchMode(ADLXWrapper.ADLX_AFMF_SEARCH_MODE_TYPE)
-  - ADLXWrapper.IADLX3DAMDFluidMotionFrames1.lpVtbl
   langs:
   - csharp
   - vb
@@ -571,7 +571,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

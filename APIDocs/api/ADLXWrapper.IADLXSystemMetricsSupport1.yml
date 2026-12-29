@@ -13,9 +13,9 @@ items:
   - ADLXWrapper.IADLXSystemMetricsSupport1.IsSupportedPowerDistribution(System.Boolean*)
   - ADLXWrapper.IADLXSystemMetricsSupport1.IsSupportedSmartShift(System.Boolean*)
   - ADLXWrapper.IADLXSystemMetricsSupport1.IsSupportedSystemRAM(System.Boolean*)
+  - ADLXWrapper.IADLXSystemMetricsSupport1.lpVtbl
   - ADLXWrapper.IADLXSystemMetricsSupport1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystemMetricsSupport1.Release
-  - ADLXWrapper.IADLXSystemMetricsSupport1.lpVtbl
   langs:
   - csharp
   - vb
@@ -421,7 +421,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,12 +10,12 @@ items:
   - ADLXWrapper.IADLX3DAntiAliasing.GetMethod(ADLXWrapper.ADLX_ANTI_ALIASING_METHOD*)
   - ADLXWrapper.IADLX3DAntiAliasing.GetMode(ADLXWrapper.ADLX_ANTI_ALIASING_MODE*)
   - ADLXWrapper.IADLX3DAntiAliasing.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DAntiAliasing.lpVtbl
   - ADLXWrapper.IADLX3DAntiAliasing.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DAntiAliasing.Release
   - ADLXWrapper.IADLX3DAntiAliasing.SetLevel(ADLXWrapper.ADLX_ANTI_ALIASING_LEVEL)
   - ADLXWrapper.IADLX3DAntiAliasing.SetMethod(ADLXWrapper.ADLX_ANTI_ALIASING_METHOD)
   - ADLXWrapper.IADLX3DAntiAliasing.SetMode(ADLXWrapper.ADLX_ANTI_ALIASING_MODE)
-  - ADLXWrapper.IADLX3DAntiAliasing.lpVtbl
   langs:
   - csharp
   - vb
@@ -397,7 +397,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

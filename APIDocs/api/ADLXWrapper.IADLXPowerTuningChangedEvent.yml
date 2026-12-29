@@ -8,9 +8,9 @@ items:
   - ADLXWrapper.IADLXPowerTuningChangedEvent.Acquire
   - ADLXWrapper.IADLXPowerTuningChangedEvent.GetOrigin
   - ADLXWrapper.IADLXPowerTuningChangedEvent.IsSmartShiftMaxChanged
+  - ADLXWrapper.IADLXPowerTuningChangedEvent.lpVtbl
   - ADLXWrapper.IADLXPowerTuningChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXPowerTuningChangedEvent.Release
-  - ADLXWrapper.IADLXPowerTuningChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -223,7 +223,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

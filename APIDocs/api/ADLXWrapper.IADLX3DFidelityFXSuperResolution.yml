@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.Acquire
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DFidelityFXSuperResolution.lpVtbl
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.Release
   - ADLXWrapper.IADLX3DFidelityFXSuperResolution.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLX3DFidelityFXSuperResolution.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

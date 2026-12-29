@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.Acquire
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.lpVtbl
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.Release
   - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayFreeSyncColorAccuracy.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

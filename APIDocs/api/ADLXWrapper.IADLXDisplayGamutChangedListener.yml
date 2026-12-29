@@ -5,8 +5,8 @@ items:
   id: IADLXDisplayGamutChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXDisplayGamutChangedListener.OnDisplayGamutChanged(ADLXWrapper.IADLXDisplayGamutChangedEvent*)
   - ADLXWrapper.IADLXDisplayGamutChangedListener.lpVtbl
+  - ADLXWrapper.IADLXDisplayGamutChangedListener.OnDisplayGamutChanged(ADLXWrapper.IADLXDisplayGamutChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

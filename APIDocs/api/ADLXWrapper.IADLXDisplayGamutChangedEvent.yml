@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXDisplayGamutChangedEvent.GetOrigin
   - ADLXWrapper.IADLXDisplayGamutChangedEvent.IsColorSpaceChanged
   - ADLXWrapper.IADLXDisplayGamutChangedEvent.IsWhitePointChanged
+  - ADLXWrapper.IADLXDisplayGamutChangedEvent.lpVtbl
   - ADLXWrapper.IADLXDisplayGamutChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayGamutChangedEvent.Release
-  - ADLXWrapper.IADLXDisplayGamutChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -286,7 +286,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

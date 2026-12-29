@@ -11,6 +11,7 @@ items:
   - ADLXWrapper.IADLXDisplayChangedHandling.AddDisplayGamutEventListener(ADLXWrapper.IADLXDisplayGamutChangedListener*)
   - ADLXWrapper.IADLXDisplayChangedHandling.AddDisplayListEventListener(ADLXWrapper.IADLXDisplayListChangedListener*)
   - ADLXWrapper.IADLXDisplayChangedHandling.AddDisplaySettingsEventListener(ADLXWrapper.IADLXDisplaySettingsChangedListener*)
+  - ADLXWrapper.IADLXDisplayChangedHandling.lpVtbl
   - ADLXWrapper.IADLXDisplayChangedHandling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayChangedHandling.Release
   - ADLXWrapper.IADLXDisplayChangedHandling.RemoveDisplay3DLUTEventListener(ADLXWrapper.IADLXDisplay3DLUTChangedListener*)
@@ -18,7 +19,6 @@ items:
   - ADLXWrapper.IADLXDisplayChangedHandling.RemoveDisplayGamutEventListener(ADLXWrapper.IADLXDisplayGamutChangedListener*)
   - ADLXWrapper.IADLXDisplayChangedHandling.RemoveDisplayListEventListener(ADLXWrapper.IADLXDisplayListChangedListener*)
   - ADLXWrapper.IADLXDisplayChangedHandling.RemoveDisplaySettingsEventListener(ADLXWrapper.IADLXDisplaySettingsChangedListener*)
-  - ADLXWrapper.IADLXDisplayChangedHandling.lpVtbl
   langs:
   - csharp
   - vb
@@ -493,7 +493,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

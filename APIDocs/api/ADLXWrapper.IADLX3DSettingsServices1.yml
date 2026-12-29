@@ -21,9 +21,9 @@ items:
   - ADLXWrapper.IADLX3DSettingsServices1.GetResetShaderCache(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLX3DResetShaderCache**)
   - ADLXWrapper.IADLX3DSettingsServices1.GetTessellation(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLX3DTessellation**)
   - ADLXWrapper.IADLX3DSettingsServices1.GetWaitForVerticalRefresh(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLX3DWaitForVerticalRefresh**)
+  - ADLXWrapper.IADLX3DSettingsServices1.lpVtbl
   - ADLXWrapper.IADLX3DSettingsServices1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DSettingsServices1.Release
-  - ADLXWrapper.IADLX3DSettingsServices1.lpVtbl
   langs:
   - csharp
   - vb
@@ -682,7 +682,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

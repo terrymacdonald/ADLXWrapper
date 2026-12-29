@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayIntegerScaling.Acquire
   - ADLXWrapper.IADLXDisplayIntegerScaling.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayIntegerScaling.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayIntegerScaling.lpVtbl
   - ADLXWrapper.IADLXDisplayIntegerScaling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayIntegerScaling.Release
   - ADLXWrapper.IADLXDisplayIntegerScaling.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayIntegerScaling.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

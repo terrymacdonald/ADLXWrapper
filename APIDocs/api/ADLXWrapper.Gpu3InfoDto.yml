@@ -9,10 +9,10 @@ items:
   - ADLXWrapper.Gpu3InfoDto.HighestVRAMBandwidth
   - ADLXWrapper.Gpu3InfoDto.InvisibleVRAM
   - ADLXWrapper.Gpu3InfoDto.MicroArchitecture
+  - ADLXWrapper.Gpu3InfoDto.VisibleVRAM
   - ADLXWrapper.Gpu3InfoDto.VRAMBandwidth
   - ADLXWrapper.Gpu3InfoDto.VRAMBitRate
   - ADLXWrapper.Gpu3InfoDto.VRAMVendorRevId
-  - ADLXWrapper.Gpu3InfoDto.VisibleVRAM
   langs:
   - csharp
   - vb
@@ -293,7 +293,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

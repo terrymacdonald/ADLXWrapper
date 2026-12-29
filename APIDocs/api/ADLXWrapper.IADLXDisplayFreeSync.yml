@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayFreeSync.Acquire
   - ADLXWrapper.IADLXDisplayFreeSync.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayFreeSync.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayFreeSync.lpVtbl
   - ADLXWrapper.IADLXDisplayFreeSync.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayFreeSync.Release
   - ADLXWrapper.IADLXDisplayFreeSync.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayFreeSync.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

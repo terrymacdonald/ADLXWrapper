@@ -11,11 +11,11 @@ items:
   - ADLXWrapper.IADLXManualVRAMTuning2.GetMemoryTimingDescription(ADLXWrapper.ADLX_MEMORYTIMING_DESCRIPTION*)
   - ADLXWrapper.IADLXManualVRAMTuning2.GetSupportedMemoryTimingDescriptionList(ADLXWrapper.IADLXMemoryTimingDescriptionList**)
   - ADLXWrapper.IADLXManualVRAMTuning2.IsSupportedMemoryTiming(System.Boolean*)
+  - ADLXWrapper.IADLXManualVRAMTuning2.lpVtbl
   - ADLXWrapper.IADLXManualVRAMTuning2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualVRAMTuning2.Release
   - ADLXWrapper.IADLXManualVRAMTuning2.SetMaxVRAMFrequency(System.Int32)
   - ADLXWrapper.IADLXManualVRAMTuning2.SetMemoryTimingDescription(ADLXWrapper.ADLX_MEMORYTIMING_DESCRIPTION)
-  - ADLXWrapper.IADLXManualVRAMTuning2.lpVtbl
   langs:
   - csharp
   - vb
@@ -403,7 +403,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -15,10 +15,10 @@ items:
   - ADLXWrapper.IADLXDisplayColorDepth.IsSupportedBPC_6(System.Boolean*)
   - ADLXWrapper.IADLXDisplayColorDepth.IsSupportedBPC_8(System.Boolean*)
   - ADLXWrapper.IADLXDisplayColorDepth.IsSupportedColorDepth(ADLXWrapper.ADLX_COLOR_DEPTH,System.Boolean*)
+  - ADLXWrapper.IADLXDisplayColorDepth.lpVtbl
   - ADLXWrapper.IADLXDisplayColorDepth.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayColorDepth.Release
   - ADLXWrapper.IADLXDisplayColorDepth.SetValue(ADLXWrapper.ADLX_COLOR_DEPTH)
-  - ADLXWrapper.IADLXDisplayColorDepth.lpVtbl
   langs:
   - csharp
   - vb
@@ -519,7 +519,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

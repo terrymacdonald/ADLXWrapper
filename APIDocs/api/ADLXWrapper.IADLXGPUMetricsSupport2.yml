@@ -16,9 +16,9 @@ items:
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUTemperatureRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUTotalBoardPowerRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUUsageRange(System.Int32*,System.Int32*)
+  - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUVoltageRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUVRAMClockSpeedRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUVRAMRange(System.Int32*,System.Int32*)
-  - ADLXWrapper.IADLXGPUMetricsSupport2.GetGPUVoltageRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetNPUActivityLevelRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.GetNPUFrequencyRange(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUClockSpeed(System.Boolean*)
@@ -31,14 +31,14 @@ items:
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUTemperature(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUTotalBoardPower(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUUsage(System.Boolean*)
+  - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUVoltage(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUVRAM(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUVRAMClockSpeed(System.Boolean*)
-  - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedGPUVoltage(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedNPUActivityLevel(System.Boolean*)
   - ADLXWrapper.IADLXGPUMetricsSupport2.IsSupportedNPUFrequency(System.Boolean*)
+  - ADLXWrapper.IADLXGPUMetricsSupport2.lpVtbl
   - ADLXWrapper.IADLXGPUMetricsSupport2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPUMetricsSupport2.Release
-  - ADLXWrapper.IADLXGPUMetricsSupport2.lpVtbl
   langs:
   - csharp
   - vb
@@ -1273,7 +1273,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

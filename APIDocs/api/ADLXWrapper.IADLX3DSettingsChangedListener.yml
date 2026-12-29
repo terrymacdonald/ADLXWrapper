@@ -5,8 +5,8 @@ items:
   id: IADLX3DSettingsChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLX3DSettingsChangedListener.On3DSettingsChanged(ADLXWrapper.IADLX3DSettingsChangedEvent*)
   - ADLXWrapper.IADLX3DSettingsChangedListener.lpVtbl
+  - ADLXWrapper.IADLX3DSettingsChangedListener.On3DSettingsChanged(ADLXWrapper.IADLX3DSettingsChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLXVideoUpscale.GetSharpnessRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLXVideoUpscale.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXVideoUpscale.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXVideoUpscale.lpVtbl
   - ADLXWrapper.IADLXVideoUpscale.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXVideoUpscale.Release
   - ADLXWrapper.IADLXVideoUpscale.SetEnabled(System.Byte)
   - ADLXWrapper.IADLXVideoUpscale.SetSharpness(System.Int32)
-  - ADLXWrapper.IADLXVideoUpscale.lpVtbl
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

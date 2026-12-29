@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.Clear
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.Empty
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.End
+  - ADLXWrapper.IADLXMemoryTimingDescriptionList.lpVtbl
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.Release
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.Remove_Back
   - ADLXWrapper.IADLXMemoryTimingDescriptionList.Size
-  - ADLXWrapper.IADLXMemoryTimingDescriptionList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

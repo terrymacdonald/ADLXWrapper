@@ -23,9 +23,9 @@ items:
   - ADLXWrapper.IADLX3DSettingsChangedEvent2.IsResetShaderCache
   - ADLXWrapper.IADLX3DSettingsChangedEvent2.IsTessellationModeChanged
   - ADLXWrapper.IADLX3DSettingsChangedEvent2.IsWaitForVerticalRefreshChanged
+  - ADLXWrapper.IADLX3DSettingsChangedEvent2.lpVtbl
   - ADLXWrapper.IADLX3DSettingsChangedEvent2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DSettingsChangedEvent2.Release
-  - ADLXWrapper.IADLX3DSettingsChangedEvent2.lpVtbl
   langs:
   - csharp
   - vb
@@ -676,7 +676,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

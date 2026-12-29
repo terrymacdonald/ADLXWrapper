@@ -12,12 +12,12 @@ items:
   - ADLXWrapper.IADLXManualGraphicsTuning2.GetGPUMinFrequencyRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLXManualGraphicsTuning2.GetGPUVoltage(System.Int32*)
   - ADLXWrapper.IADLXManualGraphicsTuning2.GetGPUVoltageRange(ADLXWrapper.ADLX_IntRange*)
+  - ADLXWrapper.IADLXManualGraphicsTuning2.lpVtbl
   - ADLXWrapper.IADLXManualGraphicsTuning2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualGraphicsTuning2.Release
   - ADLXWrapper.IADLXManualGraphicsTuning2.SetGPUMaxFrequency(System.Int32)
   - ADLXWrapper.IADLXManualGraphicsTuning2.SetGPUMinFrequency(System.Int32)
   - ADLXWrapper.IADLXManualGraphicsTuning2.SetGPUVoltage(System.Int32)
-  - ADLXWrapper.IADLXManualGraphicsTuning2.lpVtbl
   langs:
   - csharp
   - vb
@@ -478,7 +478,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

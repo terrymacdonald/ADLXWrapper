@@ -5,8 +5,8 @@ items:
   id: IADLXGPUsEventListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXGPUsEventListener.OnGPUListChanged(ADLXWrapper.IADLXGPUList*)
   - ADLXWrapper.IADLXGPUsEventListener.lpVtbl
+  - ADLXWrapper.IADLXGPUsEventListener.OnGPUListChanged(ADLXWrapper.IADLXGPUList*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.Acquire
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DAMDFluidMotionFrames.lpVtbl
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.Release
   - ADLXWrapper.IADLX3DAMDFluidMotionFrames.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLX3DAMDFluidMotionFrames.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

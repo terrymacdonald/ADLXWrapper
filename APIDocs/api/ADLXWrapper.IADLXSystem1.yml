@@ -7,9 +7,9 @@ items:
   children:
   - ADLXWrapper.IADLXSystem1.Acquire
   - ADLXWrapper.IADLXSystem1.GetPowerTuningServices(ADLXWrapper.IADLXPowerTuningServices**)
+  - ADLXWrapper.IADLXSystem1.lpVtbl
   - ADLXWrapper.IADLXSystem1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSystem1.Release
-  - ADLXWrapper.IADLXSystem1.lpVtbl
   langs:
   - csharp
   - vb
@@ -196,7 +196,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -5,8 +5,8 @@ items:
   id: IADLXDisplayGammaChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXDisplayGammaChangedListener.OnDisplayGammaChanged(ADLXWrapper.IADLXDisplayGammaChangedEvent*)
   - ADLXWrapper.IADLXDisplayGammaChangedListener.lpVtbl
+  - ADLXWrapper.IADLXDisplayGammaChangedListener.OnDisplayGammaChanged(ADLXWrapper.IADLXDisplayGammaChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

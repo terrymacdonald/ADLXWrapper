@@ -12,8 +12,8 @@ items:
   - ADLXWrapper.ADLXUtils.GetGPUPNPString(System.IntPtr)
   - ADLXWrapper.ADLXUtils.GetGPUTotalVRAM(System.IntPtr)
   - ADLXWrapper.ADLXUtils.GetGPUUniqueId(System.IntPtr)
-  - ADLXWrapper.ADLXUtils.GetGPUVRAMType(System.IntPtr)
   - ADLXWrapper.ADLXUtils.GetGPUVendorId(System.IntPtr)
+  - ADLXWrapper.ADLXUtils.GetGPUVRAMType(System.IntPtr)
   - ADLXWrapper.ADLXUtils.HasGPUDesktops(System.IntPtr)
   - ADLXWrapper.ADLXUtils.IsGPUExternal(System.IntPtr)
   - ADLXWrapper.ADLXUtils.ReleaseInterface(System.IntPtr)
@@ -506,7 +506,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

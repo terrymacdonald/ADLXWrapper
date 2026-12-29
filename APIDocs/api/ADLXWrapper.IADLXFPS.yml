@@ -7,10 +7,10 @@ items:
   children:
   - ADLXWrapper.IADLXFPS.Acquire
   - ADLXWrapper.IADLXFPS.FPS(System.Int32*)
+  - ADLXWrapper.IADLXFPS.lpVtbl
   - ADLXWrapper.IADLXFPS.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXFPS.Release
   - ADLXWrapper.IADLXFPS.TimeStamp(System.Int64*)
-  - ADLXWrapper.IADLXFPS.lpVtbl
   langs:
   - csharp
   - vb
@@ -235,7 +235,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

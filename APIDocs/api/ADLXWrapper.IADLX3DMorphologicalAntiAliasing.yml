@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.Acquire
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.lpVtbl
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.Release
   - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLX3DMorphologicalAntiAliasing.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

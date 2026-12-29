@@ -22,17 +22,17 @@ items:
   - ADLXWrapper.GpuDto.Luid
   - ADLXWrapper.GpuDto.MultiGpuMode
   - ADLXWrapper.GpuDto.Name
-  - ADLXWrapper.GpuDto.PNPString
   - ADLXWrapper.GpuDto.PciBusLaneWidth
   - ADLXWrapper.GpuDto.PciBusType
+  - ADLXWrapper.GpuDto.PNPString
   - ADLXWrapper.GpuDto.ProductName
   - ADLXWrapper.GpuDto.RevisionId
   - ADLXWrapper.GpuDto.SubSystemId
   - ADLXWrapper.GpuDto.SubSystemVendorId
   - ADLXWrapper.GpuDto.TotalVRAM
   - ADLXWrapper.GpuDto.UniqueId
-  - ADLXWrapper.GpuDto.VRAMType
   - ADLXWrapper.GpuDto.VendorId
+  - ADLXWrapper.GpuDto.VRAMType
   langs:
   - csharp
   - vb
@@ -941,7 +941,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

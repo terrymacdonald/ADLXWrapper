@@ -5,8 +5,8 @@ items:
   id: IADLXDisplay3DLUTChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXDisplay3DLUTChangedListener.OnDisplay3DLUTChanged(ADLXWrapper.IADLXDisplay3DLUTChangedEvent*)
   - ADLXWrapper.IADLXDisplay3DLUTChangedListener.lpVtbl
+  - ADLXWrapper.IADLXDisplay3DLUTChangedListener.OnDisplay3DLUTChanged(ADLXWrapper.IADLXDisplay3DLUTChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

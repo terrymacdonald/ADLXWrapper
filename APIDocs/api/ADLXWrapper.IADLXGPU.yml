@@ -5,13 +5,14 @@ items:
   id: IADLXGPU
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXGPU.ASICFamilyType(ADLXWrapper.ADLX_ASIC_FAMILY_TYPE*)
   - ADLXWrapper.IADLXGPU.Acquire
+  - ADLXWrapper.IADLXGPU.ASICFamilyType(ADLXWrapper.ADLX_ASIC_FAMILY_TYPE*)
   - ADLXWrapper.IADLXGPU.BIOSInfo(System.SByte**,System.SByte**,System.SByte**)
   - ADLXWrapper.IADLXGPU.DeviceId(System.SByte**)
   - ADLXWrapper.IADLXGPU.DriverPath(System.SByte**)
   - ADLXWrapper.IADLXGPU.HasDesktops(System.Boolean*)
   - ADLXWrapper.IADLXGPU.IsExternal(System.Boolean*)
+  - ADLXWrapper.IADLXGPU.lpVtbl
   - ADLXWrapper.IADLXGPU.Name(System.SByte**)
   - ADLXWrapper.IADLXGPU.PNPString(System.SByte**)
   - ADLXWrapper.IADLXGPU.QueryInterface(System.UInt16*,System.Void**)
@@ -22,9 +23,8 @@ items:
   - ADLXWrapper.IADLXGPU.TotalVRAM(System.UInt32*)
   - ADLXWrapper.IADLXGPU.Type(ADLXWrapper.ADLX_GPU_TYPE*)
   - ADLXWrapper.IADLXGPU.UniqueId(System.Int32*)
-  - ADLXWrapper.IADLXGPU.VRAMType(System.SByte**)
   - ADLXWrapper.IADLXGPU.VendorId(System.SByte**)
-  - ADLXWrapper.IADLXGPU.lpVtbl
+  - ADLXWrapper.IADLXGPU.VRAMType(System.SByte**)
   langs:
   - csharp
   - vb
@@ -737,7 +737,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

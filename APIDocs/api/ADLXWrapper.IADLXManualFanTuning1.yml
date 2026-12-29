@@ -26,6 +26,7 @@ items:
   - ADLXWrapper.IADLXManualFanTuning1.IsSupportedTargetFanSpeed(System.Boolean*)
   - ADLXWrapper.IADLXManualFanTuning1.IsSupportedZeroRPM(System.Boolean*)
   - ADLXWrapper.IADLXManualFanTuning1.IsValidFanTuningStates(ADLXWrapper.IADLXManualFanTuningStateList*,System.Int32*)
+  - ADLXWrapper.IADLXManualFanTuning1.lpVtbl
   - ADLXWrapper.IADLXManualFanTuning1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualFanTuning1.Release
   - ADLXWrapper.IADLXManualFanTuning1.SetFanTuningStates(ADLXWrapper.IADLXManualFanTuningStateList*)
@@ -33,7 +34,6 @@ items:
   - ADLXWrapper.IADLXManualFanTuning1.SetMinFanSpeed(System.Int32)
   - ADLXWrapper.IADLXManualFanTuning1.SetTargetFanSpeed(System.Int32)
   - ADLXWrapper.IADLXManualFanTuning1.SetZeroRPMState(System.Byte)
-  - ADLXWrapper.IADLXManualFanTuning1.lpVtbl
   langs:
   - csharp
   - vb
@@ -1043,7 +1043,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

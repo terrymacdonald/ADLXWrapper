@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.Clear
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.Empty
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.End
+  - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.lpVtbl
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.Release
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.Remove_Back
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.Size
-  - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

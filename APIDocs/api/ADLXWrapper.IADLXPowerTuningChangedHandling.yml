@@ -7,10 +7,10 @@ items:
   children:
   - ADLXWrapper.IADLXPowerTuningChangedHandling.Acquire
   - ADLXWrapper.IADLXPowerTuningChangedHandling.AddPowerTuningEventListener(ADLXWrapper.IADLXPowerTuningChangedListener*)
+  - ADLXWrapper.IADLXPowerTuningChangedHandling.lpVtbl
   - ADLXWrapper.IADLXPowerTuningChangedHandling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXPowerTuningChangedHandling.Release
   - ADLXWrapper.IADLXPowerTuningChangedHandling.RemovePowerTuningEventListener(ADLXWrapper.IADLXPowerTuningChangedListener*)
-  - ADLXWrapper.IADLXPowerTuningChangedHandling.lpVtbl
   langs:
   - csharp
   - vb
@@ -229,7 +229,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -9,11 +9,11 @@ items:
   - ADLXWrapper.IADLX3DTessellation.GetLevel(ADLXWrapper.ADLX_TESSELLATION_LEVEL*)
   - ADLXWrapper.IADLX3DTessellation.GetMode(ADLXWrapper.ADLX_TESSELLATION_MODE*)
   - ADLXWrapper.IADLX3DTessellation.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DTessellation.lpVtbl
   - ADLXWrapper.IADLX3DTessellation.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DTessellation.Release
   - ADLXWrapper.IADLX3DTessellation.SetLevel(ADLXWrapper.ADLX_TESSELLATION_LEVEL)
   - ADLXWrapper.IADLX3DTessellation.SetMode(ADLXWrapper.ADLX_TESSELLATION_MODE)
-  - ADLXWrapper.IADLX3DTessellation.lpVtbl
   langs:
   - csharp
   - vb
@@ -331,7 +331,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

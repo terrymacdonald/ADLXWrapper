@@ -11,12 +11,12 @@ items:
   - ADLXWrapper.IADLX3DChill.GetMinFPS(System.Int32*)
   - ADLXWrapper.IADLX3DChill.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DChill.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DChill.lpVtbl
   - ADLXWrapper.IADLX3DChill.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DChill.Release
   - ADLXWrapper.IADLX3DChill.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DChill.SetMaxFPS(System.Int32)
   - ADLXWrapper.IADLX3DChill.SetMinFPS(System.Int32)
-  - ADLXWrapper.IADLX3DChill.lpVtbl
   langs:
   - csharp
   - vb
@@ -448,7 +448,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -9,10 +9,10 @@ items:
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.GetMode(ADLXWrapper.ADLX_WAIT_FOR_VERTICAL_REFRESH_MODE*)
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DWaitForVerticalRefresh.lpVtbl
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.Release
   - ADLXWrapper.IADLX3DWaitForVerticalRefresh.SetMode(ADLXWrapper.ADLX_WAIT_FOR_VERTICAL_REFRESH_MODE)
-  - ADLXWrapper.IADLX3DWaitForVerticalRefresh.lpVtbl
   langs:
   - csharp
   - vb
@@ -301,7 +301,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

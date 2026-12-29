@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXSmartAccessMemory.Acquire
   - ADLXWrapper.IADLXSmartAccessMemory.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXSmartAccessMemory.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXSmartAccessMemory.lpVtbl
   - ADLXWrapper.IADLXSmartAccessMemory.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSmartAccessMemory.Release
   - ADLXWrapper.IADLXSmartAccessMemory.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXSmartAccessMemory.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

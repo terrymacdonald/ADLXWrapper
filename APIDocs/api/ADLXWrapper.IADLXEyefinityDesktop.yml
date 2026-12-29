@@ -11,9 +11,9 @@ items:
   - ADLXWrapper.IADLXEyefinityDesktop.DisplayTopLeft(System.UInt32,System.UInt32,ADLXWrapper.ADLX_Point*)
   - ADLXWrapper.IADLXEyefinityDesktop.GetDisplay(System.UInt32,System.UInt32,ADLXWrapper.IADLXDisplay**)
   - ADLXWrapper.IADLXEyefinityDesktop.GridSize(System.UInt32*,System.UInt32*)
+  - ADLXWrapper.IADLXEyefinityDesktop.lpVtbl
   - ADLXWrapper.IADLXEyefinityDesktop.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXEyefinityDesktop.Release
-  - ADLXWrapper.IADLXEyefinityDesktop.lpVtbl
   langs:
   - csharp
   - vb
@@ -363,7 +363,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,10 +10,10 @@ items:
   - ADLXWrapper.IADLXVariableGraphicsMemory.GetDefaultOption(ADLXWrapper.IADLXVariableGraphicsMemoryOption**)
   - ADLXWrapper.IADLXVariableGraphicsMemory.GetOption(ADLXWrapper.IADLXVariableGraphicsMemoryOption**)
   - ADLXWrapper.IADLXVariableGraphicsMemory.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXVariableGraphicsMemory.lpVtbl
   - ADLXWrapper.IADLXVariableGraphicsMemory.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXVariableGraphicsMemory.Release
   - ADLXWrapper.IADLXVariableGraphicsMemory.SetOption(ADLXWrapper.IADLXVariableGraphicsMemoryOption*)
-  - ADLXWrapper.IADLXVariableGraphicsMemory.lpVtbl
   langs:
   - csharp
   - vb
@@ -331,7 +331,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

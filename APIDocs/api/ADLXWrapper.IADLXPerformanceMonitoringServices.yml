@@ -22,13 +22,13 @@ items:
   - ADLXWrapper.IADLXPerformanceMonitoringServices.GetSupportedGPUMetrics(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXGPUMetricsSupport**)
   - ADLXWrapper.IADLXPerformanceMonitoringServices.GetSupportedSystemMetrics(ADLXWrapper.IADLXSystemMetricsSupport**)
   - ADLXWrapper.IADLXPerformanceMonitoringServices.GetSystemMetricsHistory(System.Int32,System.Int32,ADLXWrapper.IADLXSystemMetricsList**)
+  - ADLXWrapper.IADLXPerformanceMonitoringServices.lpVtbl
   - ADLXWrapper.IADLXPerformanceMonitoringServices.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXPerformanceMonitoringServices.Release
   - ADLXWrapper.IADLXPerformanceMonitoringServices.SetMaxPerformanceMetricsHistorySize(System.Int32)
   - ADLXWrapper.IADLXPerformanceMonitoringServices.SetSamplingInterval(System.Int32)
   - ADLXWrapper.IADLXPerformanceMonitoringServices.StartPerformanceMetricsTracking
   - ADLXWrapper.IADLXPerformanceMonitoringServices.StopPerformanceMetricsTracking
-  - ADLXWrapper.IADLXPerformanceMonitoringServices.lpVtbl
   langs:
   - csharp
   - vb
@@ -863,7 +863,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXDesktopServices.GetDesktops(ADLXWrapper.IADLXDesktopList**)
   - ADLXWrapper.IADLXDesktopServices.GetNumberOfDesktops(System.UInt32*)
   - ADLXWrapper.IADLXDesktopServices.GetSimpleEyefinity(ADLXWrapper.IADLXSimpleEyefinity**)
+  - ADLXWrapper.IADLXDesktopServices.lpVtbl
   - ADLXWrapper.IADLXDesktopServices.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDesktopServices.Release
-  - ADLXWrapper.IADLXDesktopServices.lpVtbl
   langs:
   - csharp
   - vb
@@ -298,7 +298,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

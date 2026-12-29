@@ -9,9 +9,9 @@ items:
   - ADLXWrapper.IADLXMultimediaServices.GetMultimediaChangedHandling(ADLXWrapper.IADLXMultimediaChangedHandling**)
   - ADLXWrapper.IADLXMultimediaServices.GetVideoSuperResolution(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXVideoSuperResolution**)
   - ADLXWrapper.IADLXMultimediaServices.GetVideoUpscale(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXVideoUpscale**)
+  - ADLXWrapper.IADLXMultimediaServices.lpVtbl
   - ADLXWrapper.IADLXMultimediaServices.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXMultimediaServices.Release
-  - ADLXWrapper.IADLXMultimediaServices.lpVtbl
   langs:
   - csharp
   - vb
@@ -266,7 +266,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

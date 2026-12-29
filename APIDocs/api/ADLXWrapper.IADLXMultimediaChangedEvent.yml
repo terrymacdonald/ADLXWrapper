@@ -10,9 +10,9 @@ items:
   - ADLXWrapper.IADLXMultimediaChangedEvent.GetOrigin
   - ADLXWrapper.IADLXMultimediaChangedEvent.IsVideoSuperResolutionChanged
   - ADLXWrapper.IADLXMultimediaChangedEvent.IsVideoUpscaleChanged
+  - ADLXWrapper.IADLXMultimediaChangedEvent.lpVtbl
   - ADLXWrapper.IADLXMultimediaChangedEvent.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXMultimediaChangedEvent.Release
-  - ADLXWrapper.IADLXMultimediaChangedEvent.lpVtbl
   langs:
   - csharp
   - vb
@@ -286,7 +286,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

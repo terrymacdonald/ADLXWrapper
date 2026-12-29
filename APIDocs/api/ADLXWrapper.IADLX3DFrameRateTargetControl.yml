@@ -10,11 +10,11 @@ items:
   - ADLXWrapper.IADLX3DFrameRateTargetControl.GetFPSRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLX3DFrameRateTargetControl.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLX3DFrameRateTargetControl.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLX3DFrameRateTargetControl.lpVtbl
   - ADLXWrapper.IADLX3DFrameRateTargetControl.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DFrameRateTargetControl.Release
   - ADLXWrapper.IADLX3DFrameRateTargetControl.SetEnabled(System.Byte)
   - ADLXWrapper.IADLX3DFrameRateTargetControl.SetFPS(System.Int32)
-  - ADLXWrapper.IADLX3DFrameRateTargetControl.lpVtbl
   langs:
   - csharp
   - vb
@@ -376,7 +376,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

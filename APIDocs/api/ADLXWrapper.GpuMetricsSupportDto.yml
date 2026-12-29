@@ -18,9 +18,9 @@ items:
   - ADLXWrapper.GpuMetricsSupportDto.TemperatureSupported
   - ADLXWrapper.GpuMetricsSupportDto.TotalBoardPowerSupported
   - ADLXWrapper.GpuMetricsSupportDto.UsageSupported
+  - ADLXWrapper.GpuMetricsSupportDto.VoltageSupported
   - ADLXWrapper.GpuMetricsSupportDto.VRAMClockSpeedSupported
   - ADLXWrapper.GpuMetricsSupportDto.VRAMSupported
-  - ADLXWrapper.GpuMetricsSupportDto.VoltageSupported
   langs:
   - csharp
   - vb
@@ -557,7 +557,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

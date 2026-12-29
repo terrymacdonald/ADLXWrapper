@@ -8,10 +8,10 @@ items:
   - ADLXWrapper.IADLXDisplayGPUScaling.Acquire
   - ADLXWrapper.IADLXDisplayGPUScaling.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXDisplayGPUScaling.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXDisplayGPUScaling.lpVtbl
   - ADLXWrapper.IADLXDisplayGPUScaling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayGPUScaling.Release
   - ADLXWrapper.IADLXDisplayGPUScaling.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXDisplayGPUScaling.lpVtbl
   langs:
   - csharp
   - vb
@@ -271,7 +271,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

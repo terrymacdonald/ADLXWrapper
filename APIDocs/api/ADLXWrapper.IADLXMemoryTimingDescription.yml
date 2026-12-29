@@ -7,9 +7,9 @@ items:
   children:
   - ADLXWrapper.IADLXMemoryTimingDescription.Acquire
   - ADLXWrapper.IADLXMemoryTimingDescription.GetDescription(ADLXWrapper.ADLX_MEMORYTIMING_DESCRIPTION*)
+  - ADLXWrapper.IADLXMemoryTimingDescription.lpVtbl
   - ADLXWrapper.IADLXMemoryTimingDescription.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXMemoryTimingDescription.Release
-  - ADLXWrapper.IADLXMemoryTimingDescription.lpVtbl
   langs:
   - csharp
   - vb
@@ -196,7 +196,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

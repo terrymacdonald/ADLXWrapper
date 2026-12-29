@@ -13,11 +13,11 @@ items:
   - ADLXWrapper.IADLXManualPowerTuning1.GetTDCLimitDefault(System.Int32*)
   - ADLXWrapper.IADLXManualPowerTuning1.GetTDCLimitRange(ADLXWrapper.ADLX_IntRange*)
   - ADLXWrapper.IADLXManualPowerTuning1.IsSupportedTDCLimit(System.Boolean*)
+  - ADLXWrapper.IADLXManualPowerTuning1.lpVtbl
   - ADLXWrapper.IADLXManualPowerTuning1.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXManualPowerTuning1.Release
   - ADLXWrapper.IADLXManualPowerTuning1.SetPowerLimit(System.Int32)
   - ADLXWrapper.IADLXManualPowerTuning1.SetTDCLimit(System.Int32)
-  - ADLXWrapper.IADLXManualPowerTuning1.lpVtbl
   langs:
   - csharp
   - vb
@@ -481,7 +481,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -7,10 +7,10 @@ items:
   children:
   - ADLXWrapper.IADLX3DSettingsChangedHandling.Acquire
   - ADLXWrapper.IADLX3DSettingsChangedHandling.Add3DSettingsEventListener(ADLXWrapper.IADLX3DSettingsChangedListener*)
+  - ADLXWrapper.IADLX3DSettingsChangedHandling.lpVtbl
   - ADLXWrapper.IADLX3DSettingsChangedHandling.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DSettingsChangedHandling.Release
   - ADLXWrapper.IADLX3DSettingsChangedHandling.Remove3DSettingsEventListener(ADLXWrapper.IADLX3DSettingsChangedListener*)
-  - ADLXWrapper.IADLX3DSettingsChangedHandling.lpVtbl
   langs:
   - csharp
   - vb
@@ -229,7 +229,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

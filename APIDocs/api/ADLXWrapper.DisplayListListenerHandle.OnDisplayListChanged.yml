@@ -19,7 +19,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: OnDisplayListChanged
     path: ../ADLXWrapper/ADLXDisplayServicesHelper.cs
-    startLine: 2940
+    startLine: 2950
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -34,7 +34,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

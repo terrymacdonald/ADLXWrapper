@@ -5,8 +5,8 @@ items:
   id: IADLXDesktopListChangedListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXDesktopListChangedListener.OnDesktopListChanged(ADLXWrapper.IADLXDesktopList*)
   - ADLXWrapper.IADLXDesktopListChangedListener.lpVtbl
+  - ADLXWrapper.IADLXDesktopListChangedListener.OnDesktopListChanged(ADLXWrapper.IADLXDesktopList*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

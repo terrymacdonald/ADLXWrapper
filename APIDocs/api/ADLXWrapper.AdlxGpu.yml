@@ -6,14 +6,14 @@ items:
   parent: ADLXWrapper
   children:
   - ADLXWrapper.ADLXGPU.#ctor(ADLXWrapper.IADLXGPU*,ADLXWrapper.IADLXDisplayServices*,ADLXWrapper.IADLXDesktopServices*)
+  - ADLXWrapper.ADLXGPU.AddDesktopListEventListener(ADLXWrapper.DesktopListListenerHandle.OnDesktopListChanged)
+  - ADLXWrapper.ADLXGPU.AddDisplayListEventListener(ADLXWrapper.DisplayListListenerHandle.OnDisplayListChanged)
   - ADLXWrapper.ADLXGPU.AMDSoftwareEdition
   - ADLXWrapper.ADLXGPU.AMDSoftwareReleaseDay
   - ADLXWrapper.ADLXGPU.AMDSoftwareReleaseMonth
   - ADLXWrapper.ADLXGPU.AMDSoftwareReleaseYear
   - ADLXWrapper.ADLXGPU.AMDSoftwareVersion
   - ADLXWrapper.ADLXGPU.AMDWindowsDriverVersion
-  - ADLXWrapper.ADLXGPU.AddDesktopListEventListener(ADLXWrapper.DesktopListListenerHandle.OnDesktopListChanged)
-  - ADLXWrapper.ADLXGPU.AddDisplayListEventListener(ADLXWrapper.DisplayListListenerHandle.OnDisplayListChanged)
   - ADLXWrapper.ADLXGPU.AsicFamilyType
   - ADLXWrapper.ADLXGPU.DeviceId
   - ADLXWrapper.ADLXGPU.Dispose
@@ -21,8 +21,8 @@ items:
   - ADLXWrapper.ADLXGPU.DriverVersion
   - ADLXWrapper.ADLXGPU.EnumerateDesktopsForGPU
   - ADLXWrapper.ADLXGPU.EnumerateDisplaysForGPU
-  - ADLXWrapper.ADLXGPU.GPUType
   - ADLXWrapper.ADLXGPU.GetGpu3Info
+  - ADLXWrapper.ADLXGPU.GPUType
   - ADLXWrapper.ADLXGPU.HasDesktops
   - ADLXWrapper.ADLXGPU.Identity
   - ADLXWrapper.ADLXGPU.IsExternal
@@ -30,9 +30,9 @@ items:
   - ADLXWrapper.ADLXGPU.Luid
   - ADLXWrapper.ADLXGPU.MultiGpuMode
   - ADLXWrapper.ADLXGPU.Name
-  - ADLXWrapper.ADLXGPU.PNPString
   - ADLXWrapper.ADLXGPU.PciBusLaneWidth
   - ADLXWrapper.ADLXGPU.PciBusType
+  - ADLXWrapper.ADLXGPU.PNPString
   - ADLXWrapper.ADLXGPU.ProductName
   - ADLXWrapper.ADLXGPU.RemoveDesktopListEventListener(ADLXWrapper.DesktopListListenerHandle,System.Boolean)
   - ADLXWrapper.ADLXGPU.RemoveDisplayListEventListener(ADLXWrapper.DisplayListListenerHandle,System.Boolean)
@@ -43,8 +43,8 @@ items:
   - ADLXWrapper.ADLXGPU.TotalVRAM
   - ADLXWrapper.ADLXGPU.TryStartStressTest(System.UInt32,ADLXWrapper.ADLXGpuStressTest@)
   - ADLXWrapper.ADLXGPU.UniqueId
-  - ADLXWrapper.ADLXGPU.VRAMType
   - ADLXWrapper.ADLXGPU.VendorId
+  - ADLXWrapper.ADLXGPU.VRAMType
   langs:
   - csharp
   - vb
@@ -1315,7 +1315,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

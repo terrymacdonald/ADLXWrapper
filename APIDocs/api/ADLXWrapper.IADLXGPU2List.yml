@@ -14,11 +14,11 @@ items:
   - ADLXWrapper.IADLXGPU2List.Clear
   - ADLXWrapper.IADLXGPU2List.Empty
   - ADLXWrapper.IADLXGPU2List.End
+  - ADLXWrapper.IADLXGPU2List.lpVtbl
   - ADLXWrapper.IADLXGPU2List.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXGPU2List.Release
   - ADLXWrapper.IADLXGPU2List.Remove_Back
   - ADLXWrapper.IADLXGPU2List.Size
-  - ADLXWrapper.IADLXGPU2List.lpVtbl
   langs:
   - csharp
   - vb
@@ -485,7 +485,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

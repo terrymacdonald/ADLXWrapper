@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -140,13 +146,13 @@ Implements IDisposable for proper resource cleanup</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLXGPUTuningServicesHelper.html">ADLXGPUTuningServicesHelper</a></dt>
-      <dd><p>Wrapper over IADLXGPUTuningServices selecting the highest available interface and exposing change handling helpers.</p>
+      <dt><a class="xref" href="ADLXWrapper.ADLXGpuStressTest.html">ADLXGpuStressTest</a></dt>
+      <dd><p>Represents a running ADLX GPU stress test and its one-shot completion callback.</p>
 </dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLXGpuStressTest.html">ADLXGpuStressTest</a></dt>
-      <dd><p>Represents a running ADLX GPU stress test and its one-shot completion callback.</p>
+      <dt><a class="xref" href="ADLXWrapper.ADLXGPUTuningServicesHelper.html">ADLXGPUTuningServicesHelper</a></dt>
+      <dd><p>Wrapper over IADLXGPUTuningServices selecting the highest available interface and exposing change handling helpers.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -245,11 +251,6 @@ Callbacks arrive on ADLX threads; the handle roots the delegate until disposed o
 Structs
 </h3>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.AdlxInterfaceHandle.html">ADLXInterfaceHandle</a></dt>
-      <dd><p>Lightweight lifetime wrapper for raw ADLX interface pointers.</p>
-</dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.ADLX_3DLUT_Data.html">ADLX_3DLUT_Data</a></dt>
       <dd></dd>
     </dl>
@@ -286,11 +287,11 @@ Structs
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLX_RGB.html">ADLX_RGB</a></dt>
+      <dt><a class="xref" href="ADLXWrapper.ADLX_RegammaCoeff.html">ADLX_RegammaCoeff</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLX_RegammaCoeff.html">ADLX_RegammaCoeff</a></dt>
+      <dt><a class="xref" href="ADLXWrapper.ADLX_RGB.html">ADLX_RGB</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -300,6 +301,11 @@ Structs
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.ADLX_UINT16_RGB.html">ADLX_UINT16_RGB</a></dt>
       <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.AdlxInterfaceHandle.html">ADLXInterfaceHandle</a></dt>
+      <dd><p>Lightweight lifetime wrapper for raw ADLX interface pointers.</p>
+</dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.All3DSettingsDto.html">All3DSettingsDto</a></dt>
@@ -672,10 +678,6 @@ It automatically calls Release() when disposed.</p>
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.IADLXDisplayGPUScaling.html">IADLXDisplayGPUScaling</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXDisplayGamma.html">IADLXDisplayGamma</a></dt>
       <dd></dd>
     </dl>
@@ -697,6 +699,10 @@ It automatically calls Release() when disposed.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXDisplayGamutChangedListener.html">IADLXDisplayGamutChangedListener</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.IADLXDisplayGPUScaling.html">IADLXDisplayGPUScaling</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -768,15 +774,15 @@ It automatically calls Release() when disposed.</p>
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.IADLXDisplayVSR.html">IADLXDisplayVSR</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXDisplayVariBright.html">IADLXDisplayVariBright</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXDisplayVariBright1.html">IADLXDisplayVariBright1</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.IADLXDisplayVSR.html">IADLXDisplayVSR</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -884,6 +890,14 @@ It automatically calls Release() when disposed.</p>
       <dd></dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.IADLXGPUsChangedHandling.html">IADLXGPUsChangedHandling</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.IADLXGPUsEventListener.html">IADLXGPUsEventListener</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXGPUStressTestFinishedListener.html">IADLXGPUStressTestFinishedListener</a></dt>
       <dd></dd>
     </dl>
@@ -909,14 +923,6 @@ It automatically calls Release() when disposed.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.IADLXGPUTuningServices1.html">IADLXGPUTuningServices1</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.IADLXGPUsChangedHandling.html">IADLXGPUsChangedHandling</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.IADLXGPUsEventListener.html">IADLXGPUsEventListener</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -1262,10 +1268,6 @@ Enums
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLX_ANTILAG_STATE.html">ADLX_ANTILAG_STATE</a></dt>
-      <dd></dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.ADLX_ANTI_ALIASING_LEVEL.html">ADLX_ANTI_ALIASING_LEVEL</a></dt>
       <dd></dd>
     </dl>
@@ -1275,6 +1277,10 @@ Enums
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="ADLXWrapper.ADLX_ANTI_ALIASING_MODE.html">ADLX_ANTI_ALIASING_MODE</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="ADLXWrapper.ADLX_ANTILAG_STATE.html">ADLX_ANTILAG_STATE</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
@@ -1429,11 +1435,11 @@ Enums
 Delegates
 </h3>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLXNative.ADLXInitializeWithCallerAdl_Fn.html">ADLXNative.ADLXInitializeWithCallerAdl_Fn</a></dt>
+      <dt><a class="xref" href="ADLXWrapper.ADLXNative.ADLXInitialize_Fn.html">ADLXNative.ADLXInitialize_Fn</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">
-      <dt><a class="xref" href="ADLXWrapper.ADLXNative.ADLXInitialize_Fn.html">ADLXNative.ADLXInitialize_Fn</a></dt>
+      <dt><a class="xref" href="ADLXWrapper.ADLXNative.ADLXInitializeWithCallerAdl_Fn.html">ADLXNative.ADLXInitializeWithCallerAdl_Fn</a></dt>
       <dd></dd>
     </dl>
     <dl class="jumplist">

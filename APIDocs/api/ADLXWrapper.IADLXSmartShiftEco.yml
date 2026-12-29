@@ -10,10 +10,10 @@ items:
   - ADLXWrapper.IADLXSmartShiftEco.IsEnabled(System.Boolean*)
   - ADLXWrapper.IADLXSmartShiftEco.IsInactive(System.Boolean*)
   - ADLXWrapper.IADLXSmartShiftEco.IsSupported(System.Boolean*)
+  - ADLXWrapper.IADLXSmartShiftEco.lpVtbl
   - ADLXWrapper.IADLXSmartShiftEco.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXSmartShiftEco.Release
   - ADLXWrapper.IADLXSmartShiftEco.SetEnabled(System.Byte)
-  - ADLXWrapper.IADLXSmartShiftEco.lpVtbl
   langs:
   - csharp
   - vb
@@ -340,7 +340,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

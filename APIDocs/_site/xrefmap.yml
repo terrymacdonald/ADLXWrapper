@@ -1896,6 +1896,19 @@ references:
   isSpec: "True"
   fullName: ADLXWrapper.ADLXDisplay.GpuUniqueId
   nameWithType: ADLXDisplay.GpuUniqueId
+- uid: ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable
+  name: IsRefreshRateAvailable
+  href: api/ADLXWrapper.AdlxDisplay.html#ADLXWrapper_ADLXDisplay_IsRefreshRateAvailable
+  commentId: P:ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable
+  fullName: ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable
+  nameWithType: ADLXDisplay.IsRefreshRateAvailable
+- uid: ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable*
+  name: IsRefreshRateAvailable
+  href: api/ADLXWrapper.AdlxDisplay.html#ADLXWrapper_ADLXDisplay_IsRefreshRateAvailable_
+  commentId: Overload:ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable
+  isSpec: "True"
+  fullName: ADLXWrapper.ADLXDisplay.IsRefreshRateAvailable
+  nameWithType: ADLXDisplay.IsRefreshRateAvailable
 - uid: ADLXWrapper.ADLXDisplay.ManufacturerId
   name: ManufacturerId
   href: api/ADLXWrapper.AdlxDisplay.html#ADLXWrapper_ADLXDisplay_ManufacturerId
@@ -10811,6 +10824,19 @@ references:
   isSpec: "True"
   fullName: ADLXWrapper.DisplayDto.GpuUniqueId
   nameWithType: DisplayDto.GpuUniqueId
+- uid: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  name: IsRefreshRateAvailable
+  href: api/ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_IsRefreshRateAvailable
+  commentId: P:ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  fullName: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  nameWithType: DisplayDto.IsRefreshRateAvailable
+- uid: ADLXWrapper.DisplayDto.IsRefreshRateAvailable*
+  name: IsRefreshRateAvailable
+  href: api/ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_IsRefreshRateAvailable_
+  commentId: Overload:ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  isSpec: "True"
+  fullName: ADLXWrapper.DisplayDto.IsRefreshRateAvailable
+  nameWithType: DisplayDto.IsRefreshRateAvailable
 - uid: ADLXWrapper.DisplayDto.ManufacturerID
   name: ManufacturerID
   href: api/ADLXWrapper.DisplayDto.html#ADLXWrapper_DisplayDto_ManufacturerID

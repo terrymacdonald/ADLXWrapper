@@ -8,13 +8,13 @@ items:
   - ADLXWrapper.IADLXDesktop.Acquire
   - ADLXWrapper.IADLXDesktop.GetDisplays(ADLXWrapper.IADLXDisplayList**)
   - ADLXWrapper.IADLXDesktop.GetNumberOfDisplays(System.UInt32*)
+  - ADLXWrapper.IADLXDesktop.lpVtbl
   - ADLXWrapper.IADLXDesktop.Orientation(ADLXWrapper.ADLX_ORIENTATION*)
   - ADLXWrapper.IADLXDesktop.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDesktop.Release
   - ADLXWrapper.IADLXDesktop.Size(System.Int32*,System.Int32*)
   - ADLXWrapper.IADLXDesktop.TopLeft(ADLXWrapper.ADLX_Point*)
   - ADLXWrapper.IADLXDesktop.Type(ADLXWrapper.ADLX_DESKTOP_TYPE*)
-  - ADLXWrapper.IADLXDesktop.lpVtbl
   langs:
   - csharp
   - vb
@@ -369,7 +369,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

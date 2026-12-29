@@ -5,8 +5,8 @@ items:
   id: IADLXMultimediaChangedEventListener
   parent: ADLXWrapper
   children:
-  - ADLXWrapper.IADLXMultimediaChangedEventListener.OnMultimediaChanged(ADLXWrapper.IADLXMultimediaChangedEvent*)
   - ADLXWrapper.IADLXMultimediaChangedEventListener.lpVtbl
+  - ADLXWrapper.IADLXMultimediaChangedEventListener.OnMultimediaChanged(ADLXWrapper.IADLXMultimediaChangedEvent*)
   langs:
   - csharp
   - vb
@@ -98,7 +98,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

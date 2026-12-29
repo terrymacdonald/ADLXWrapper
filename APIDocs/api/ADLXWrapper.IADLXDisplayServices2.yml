@@ -15,9 +15,9 @@ items:
   - ADLXWrapper.IADLXDisplayServices2.GetDisplayConnectivityExperience(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayConnectivityExperience**)
   - ADLXWrapper.IADLXDisplayServices2.GetDisplays(ADLXWrapper.IADLXDisplayList**)
   - ADLXWrapper.IADLXDisplayServices2.GetFreeSync(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayFreeSync**)
-  - ADLXWrapper.IADLXDisplayServices2.GetGPUScaling(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayGPUScaling**)
   - ADLXWrapper.IADLXDisplayServices2.GetGamma(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayGamma**)
   - ADLXWrapper.IADLXDisplayServices2.GetGamut(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayGamut**)
+  - ADLXWrapper.IADLXDisplayServices2.GetGPUScaling(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayGPUScaling**)
   - ADLXWrapper.IADLXDisplayServices2.GetHDCP(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayHDCP**)
   - ADLXWrapper.IADLXDisplayServices2.GetIntegerScaling(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayIntegerScaling**)
   - ADLXWrapper.IADLXDisplayServices2.GetNumberOfDisplays(System.UInt32*)
@@ -25,9 +25,9 @@ items:
   - ADLXWrapper.IADLXDisplayServices2.GetScalingMode(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayScalingMode**)
   - ADLXWrapper.IADLXDisplayServices2.GetVariBright(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayVariBright**)
   - ADLXWrapper.IADLXDisplayServices2.GetVirtualSuperResolution(ADLXWrapper.IADLXDisplay*,ADLXWrapper.IADLXDisplayVSR**)
+  - ADLXWrapper.IADLXDisplayServices2.lpVtbl
   - ADLXWrapper.IADLXDisplayServices2.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLXDisplayServices2.Release
-  - ADLXWrapper.IADLXDisplayServices2.lpVtbl
   langs:
   - csharp
   - vb
@@ -825,7 +825,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

@@ -6,10 +6,10 @@ items:
   parent: ADLXWrapper
   children:
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.Acquire
+  - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.lpVtbl
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.QueryInterface(System.UInt16*,System.Void**)
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.Ratio(ADLXWrapper.ADLX_FFX_FRAME_GEN_RATIO*)
   - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.Release
-  - ADLXWrapper.IADLX3DFidelityFXFrameGenUpgradeRatioOption.lpVtbl
   langs:
   - csharp
   - vb
@@ -196,7 +196,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper

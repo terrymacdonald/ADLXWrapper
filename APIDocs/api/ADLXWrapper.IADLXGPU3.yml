@@ -5,13 +5,13 @@ items:
   id: IADLXGPU3
   parent: ADLXWrapper
   children:
+  - ADLXWrapper.IADLXGPU3.AbortPowerOff
+  - ADLXWrapper.IADLXGPU3.Acquire
   - ADLXWrapper.IADLXGPU3.AMDSoftwareEdition(System.SByte**)
   - ADLXWrapper.IADLXGPU3.AMDSoftwareReleaseDate(System.UInt32*,System.UInt32*,System.UInt32*)
   - ADLXWrapper.IADLXGPU3.AMDSoftwareVersion(System.SByte**)
   - ADLXWrapper.IADLXGPU3.AMDWindowsDriverVersion(System.SByte**)
   - ADLXWrapper.IADLXGPU3.ASICFamilyType(ADLXWrapper.ADLX_ASIC_FAMILY_TYPE*)
-  - ADLXWrapper.IADLXGPU3.AbortPowerOff
-  - ADLXWrapper.IADLXGPU3.Acquire
   - ADLXWrapper.IADLXGPU3.BIOSInfo(System.SByte**,System.SByte**,System.SByte**)
   - ADLXWrapper.IADLXGPU3.DeviceId(System.SByte**)
   - ADLXWrapper.IADLXGPU3.DriverPath(System.SByte**)
@@ -24,6 +24,7 @@ items:
   - ADLXWrapper.IADLXGPU3.IsPowerOff(System.Boolean*)
   - ADLXWrapper.IADLXGPU3.IsSupportedApplicationList(System.Boolean*)
   - ADLXWrapper.IADLXGPU3.IsSupportedStressTest(System.Boolean*)
+  - ADLXWrapper.IADLXGPU3.lpVtbl
   - ADLXWrapper.IADLXGPU3.LUID(ADLXWrapper.ADLX_LUID*)
   - ADLXWrapper.IADLXGPU3.MicroArchitecture(System.SByte**)
   - ADLXWrapper.IADLXGPU3.MultiGPUMode(ADLXWrapper.ADLX_MGPU_MODE*)
@@ -43,13 +44,12 @@ items:
   - ADLXWrapper.IADLXGPU3.TotalVRAM(System.UInt32*)
   - ADLXWrapper.IADLXGPU3.Type(ADLXWrapper.ADLX_GPU_TYPE*)
   - ADLXWrapper.IADLXGPU3.UniqueId(System.Int32*)
+  - ADLXWrapper.IADLXGPU3.VendorId(System.SByte**)
+  - ADLXWrapper.IADLXGPU3.VisibleVRAM(System.UInt32*)
   - ADLXWrapper.IADLXGPU3.VRAMBandwidth(System.UInt32*)
   - ADLXWrapper.IADLXGPU3.VRAMBitRate(System.UInt32*)
   - ADLXWrapper.IADLXGPU3.VRAMType(System.SByte**)
   - ADLXWrapper.IADLXGPU3.VRAMVendorRevId(System.UInt32*)
-  - ADLXWrapper.IADLXGPU3.VendorId(System.SByte**)
-  - ADLXWrapper.IADLXGPU3.VisibleVRAM(System.UInt32*)
-  - ADLXWrapper.IADLXGPU3.lpVtbl
   langs:
   - csharp
   - vb
@@ -1621,7 +1621,6 @@ items:
 references:
 - uid: ADLXWrapper
   commentId: N:ADLXWrapper
-  href: ADLXWrapper.html
   name: ADLXWrapper
   nameWithType: ADLXWrapper
   fullName: ADLXWrapper
