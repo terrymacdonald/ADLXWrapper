@@ -14,10 +14,11 @@ Facade-first C# access to the AMD ADLX SDK, with native bindings available for l
 Facades remove all pointer and memory management and expose strongly-typed helpers (`ADLXSystemServicesHelper`, `ADLXDisplayServicesHelper`, etc.) that wrap the highest supported ADLX interface version, handle AddRef/Release, and return `*Dto` objects for easy serialization (e.g. to JSON). No `unsafe` code is required. Use the native layer only when you need direct vtable access or to mirror ADLX SDK samples verbatim.
 
 ## Getting started
-1) Prepare ADLX headers (once):
+1) Prepare ADLX headers:
 ```powershell
 ./prepare_adlx.ps1
 ```
+The script checks the latest published ADLX release, installs newer SDK versions in `ADLX/`, and retains the previous SDK in a backup folder. It does not downgrade a newer installed SDK. Rebuild after an update to regenerate the bindings; a new SDK release may require wrapper changes.
 2) Build everything:
 ```powershell
 ./build_adlx.ps1
