@@ -36,7 +36,7 @@ public unsafe partial struct IADLXGPUTuningChangedEvent
     }
 
     /// <include file='IADLXGPUTuningChangedEvent.xml' path='doc/member[@name="IADLXGPUTuningChangedEvent.GetGPU"]/*' />
-    public ADLX_RESULT GetGPU(IADLXGPU** ppGPU)
+    public ADLX_RESULT GetGPU([NativeTypeName("adlx::IADLXGPU **")] IADLXGPU** ppGPU)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningChangedEvent*, IADLXGPU**, ADLX_RESULT>)(lpVtbl[4]))((IADLXGPUTuningChangedEvent*)Unsafe.AsPointer(ref this), ppGPU);
     }

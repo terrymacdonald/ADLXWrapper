@@ -179,7 +179,7 @@ public unsafe partial struct IADLXGPU3
     }
 
     /// <inheritdoc cref="IADLXGPU2.GetApplications" />
-    public ADLX_RESULT GetApplications(IADLXApplicationList** ppApplications)
+    public ADLX_RESULT GetApplications([NativeTypeName("adlx::IADLXApplicationList **")] IADLXApplicationList** ppApplications)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPU3*, IADLXApplicationList**, ADLX_RESULT>)(lpVtbl[28]))((IADLXGPU3*)Unsafe.AsPointer(ref this), ppApplications);
     }

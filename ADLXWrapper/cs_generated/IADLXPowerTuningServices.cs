@@ -29,13 +29,13 @@ public unsafe partial struct IADLXPowerTuningServices
     }
 
     /// <include file='IADLXPowerTuningServices.xml' path='doc/member[@name="IADLXPowerTuningServices.GetPowerTuningChangedHandling"]/*' />
-    public ADLX_RESULT GetPowerTuningChangedHandling(IADLXPowerTuningChangedHandling** ppPowerTuningChangedHandling)
+    public ADLX_RESULT GetPowerTuningChangedHandling([NativeTypeName("adlx::IADLXPowerTuningChangedHandling **")] IADLXPowerTuningChangedHandling** ppPowerTuningChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices*, IADLXPowerTuningChangedHandling**, ADLX_RESULT>)(lpVtbl[3]))((IADLXPowerTuningServices*)Unsafe.AsPointer(ref this), ppPowerTuningChangedHandling);
     }
 
     /// <include file='IADLXPowerTuningServices.xml' path='doc/member[@name="IADLXPowerTuningServices.GetSmartShiftMax"]/*' />
-    public ADLX_RESULT GetSmartShiftMax(IADLXSmartShiftMax** ppSmartShiftMax)
+    public ADLX_RESULT GetSmartShiftMax([NativeTypeName("adlx::IADLXSmartShiftMax **")] IADLXSmartShiftMax** ppSmartShiftMax)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices*, IADLXSmartShiftMax**, ADLX_RESULT>)(lpVtbl[4]))((IADLXPowerTuningServices*)Unsafe.AsPointer(ref this), ppSmartShiftMax);
     }

@@ -35,19 +35,19 @@ public unsafe partial struct IADLXVariableGraphicsMemory
     }
 
     /// <include file='IADLXVariableGraphicsMemory.xml' path='doc/member[@name="IADLXVariableGraphicsMemory.GetDefaultOption"]/*' />
-    public ADLX_RESULT GetDefaultOption(IADLXVariableGraphicsMemoryOption** ppOption)
+    public ADLX_RESULT GetDefaultOption([NativeTypeName("adlx::IADLXVariableGraphicsMemoryOption **")] IADLXVariableGraphicsMemoryOption** ppOption)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXVariableGraphicsMemory*, IADLXVariableGraphicsMemoryOption**, ADLX_RESULT>)(lpVtbl[4]))((IADLXVariableGraphicsMemory*)Unsafe.AsPointer(ref this), ppOption);
     }
 
     /// <include file='IADLXVariableGraphicsMemory.xml' path='doc/member[@name="IADLXVariableGraphicsMemory.GetOption"]/*' />
-    public ADLX_RESULT GetOption(IADLXVariableGraphicsMemoryOption** ppOption)
+    public ADLX_RESULT GetOption([NativeTypeName("adlx::IADLXVariableGraphicsMemoryOption **")] IADLXVariableGraphicsMemoryOption** ppOption)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXVariableGraphicsMemory*, IADLXVariableGraphicsMemoryOption**, ADLX_RESULT>)(lpVtbl[5]))((IADLXVariableGraphicsMemory*)Unsafe.AsPointer(ref this), ppOption);
     }
 
     /// <include file='IADLXVariableGraphicsMemory.xml' path='doc/member[@name="IADLXVariableGraphicsMemory.GetAvailableOptions"]/*' />
-    public ADLX_RESULT GetAvailableOptions(IADLXVariableGraphicsMemoryOptionList** ppOptions)
+    public ADLX_RESULT GetAvailableOptions([NativeTypeName("adlx::IADLXVariableGraphicsMemoryOptionList **")] IADLXVariableGraphicsMemoryOptionList** ppOptions)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXVariableGraphicsMemory*, IADLXVariableGraphicsMemoryOptionList**, ADLX_RESULT>)(lpVtbl[6]))((IADLXVariableGraphicsMemory*)Unsafe.AsPointer(ref this), ppOptions);
     }

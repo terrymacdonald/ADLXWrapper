@@ -57,7 +57,7 @@ public unsafe partial struct IADLXSystemMetricsList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystemMetricsList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXSystemMetricsList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXSystemMetricsList
     }
 
     /// <include file='IADLXSystemMetricsList.xml' path='doc/member[@name="IADLXSystemMetricsList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXSystemMetrics** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXSystemMetrics **")] IADLXSystemMetrics** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystemMetricsList*, uint, IADLXSystemMetrics**, ADLX_RESULT>)(lpVtbl[11]))((IADLXSystemMetricsList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

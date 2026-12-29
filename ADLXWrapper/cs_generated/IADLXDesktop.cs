@@ -59,7 +59,7 @@ public unsafe partial struct IADLXDesktop
     }
 
     /// <include file='IADLXDesktop.xml' path='doc/member[@name="IADLXDesktop.GetDisplays"]/*' />
-    public ADLX_RESULT GetDisplays(IADLXDisplayList** ppDisplays)
+    public ADLX_RESULT GetDisplays([NativeTypeName("adlx::IADLXDisplayList **")] IADLXDisplayList** ppDisplays)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDesktop*, IADLXDisplayList**, ADLX_RESULT>)(lpVtbl[8]))((IADLXDesktop*)Unsafe.AsPointer(ref this), ppDisplays);
     }

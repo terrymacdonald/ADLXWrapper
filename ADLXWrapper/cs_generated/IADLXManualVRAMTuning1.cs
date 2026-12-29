@@ -35,7 +35,7 @@ public unsafe partial struct IADLXManualVRAMTuning1
     }
 
     /// <include file='IADLXManualVRAMTuning1.xml' path='doc/member[@name="IADLXManualVRAMTuning1.GetSupportedMemoryTimingDescriptionList"]/*' />
-    public ADLX_RESULT GetSupportedMemoryTimingDescriptionList(IADLXMemoryTimingDescriptionList** ppDescriptionList)
+    public ADLX_RESULT GetSupportedMemoryTimingDescriptionList([NativeTypeName("adlx::IADLXMemoryTimingDescriptionList **")] IADLXMemoryTimingDescriptionList** ppDescriptionList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualVRAMTuning1*, IADLXMemoryTimingDescriptionList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXManualVRAMTuning1*)Unsafe.AsPointer(ref this), ppDescriptionList);
     }
@@ -59,13 +59,13 @@ public unsafe partial struct IADLXManualVRAMTuning1
     }
 
     /// <include file='IADLXManualVRAMTuning1.xml' path='doc/member[@name="IADLXManualVRAMTuning1.GetVRAMTuningStates"]/*' />
-    public ADLX_RESULT GetVRAMTuningStates(IADLXManualTuningStateList** ppVRAMStates)
+    public ADLX_RESULT GetVRAMTuningStates([NativeTypeName("adlx::IADLXManualTuningStateList **")] IADLXManualTuningStateList** ppVRAMStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualVRAMTuning1*, IADLXManualTuningStateList**, ADLX_RESULT>)(lpVtbl[8]))((IADLXManualVRAMTuning1*)Unsafe.AsPointer(ref this), ppVRAMStates);
     }
 
     /// <include file='IADLXManualVRAMTuning1.xml' path='doc/member[@name="IADLXManualVRAMTuning1.GetEmptyVRAMTuningStates"]/*' />
-    public ADLX_RESULT GetEmptyVRAMTuningStates(IADLXManualTuningStateList** ppVRAMStates)
+    public ADLX_RESULT GetEmptyVRAMTuningStates([NativeTypeName("adlx::IADLXManualTuningStateList **")] IADLXManualTuningStateList** ppVRAMStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualVRAMTuning1*, IADLXManualTuningStateList**, ADLX_RESULT>)(lpVtbl[9]))((IADLXManualVRAMTuning1*)Unsafe.AsPointer(ref this), ppVRAMStates);
     }

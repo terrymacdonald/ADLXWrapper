@@ -36,7 +36,7 @@ public unsafe partial struct IADLXDisplaySettingsChangedEvent
     }
 
     /// <include file='IADLXDisplaySettingsChangedEvent.xml' path='doc/member[@name="IADLXDisplaySettingsChangedEvent.GetDisplay"]/*' />
-    public ADLX_RESULT GetDisplay(IADLXDisplay** ppDisplay)
+    public ADLX_RESULT GetDisplay([NativeTypeName("adlx::IADLXDisplay **")] IADLXDisplay** ppDisplay)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplaySettingsChangedEvent*, IADLXDisplay**, ADLX_RESULT>)(lpVtbl[4]))((IADLXDisplaySettingsChangedEvent*)Unsafe.AsPointer(ref this), ppDisplay);
     }

@@ -57,7 +57,7 @@ public unsafe partial struct IADLXMemoryTimingDescriptionList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXMemoryTimingDescriptionList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXMemoryTimingDescriptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXMemoryTimingDescriptionList
     }
 
     /// <include file='IADLXMemoryTimingDescriptionList.xml' path='doc/member[@name="IADLXMemoryTimingDescriptionList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXMemoryTimingDescription** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXMemoryTimingDescription **")] IADLXMemoryTimingDescription** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXMemoryTimingDescriptionList*, uint, IADLXMemoryTimingDescription**, ADLX_RESULT>)(lpVtbl[11]))((IADLXMemoryTimingDescriptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

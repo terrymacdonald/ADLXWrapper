@@ -19,6 +19,13 @@ All data objects follow the `*Dto` suffix (e.g. `GpuDto`, `DisplayDto`, `GammaDt
 
 ## Display services
 Enumerate displays, query identity, VSR, pixel format, gamma/gamut/3DLUT/custom color, etc.
+
+`DisplayDto` and `ADLXDisplay` expose `IsRefreshRateAvailable`. Check it before using
+`RefreshRate`: ADLX can return a non-finite or non-positive timing value even when
+the query succeeds. The raw value is retained and a native readback warning is sent
+to `System.Diagnostics.Trace`; the display is not discarded and no rate is guessed.
+The computed DTO availability flag is not serialized, preserving the existing JSON shape.
+
 ```csharp
 var displays = sys.EnumerateDisplays();
 foreach (var display in displays)

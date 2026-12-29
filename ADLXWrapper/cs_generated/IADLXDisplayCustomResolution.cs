@@ -35,13 +35,13 @@ public unsafe partial struct IADLXDisplayCustomResolution
     }
 
     /// <include file='IADLXDisplayCustomResolution.xml' path='doc/member[@name="IADLXDisplayCustomResolution.GetResolutionList"]/*' />
-    public ADLX_RESULT GetResolutionList(IADLXDisplayResolutionList** ppResolutionList)
+    public ADLX_RESULT GetResolutionList([NativeTypeName("adlx::IADLXDisplayResolutionList **")] IADLXDisplayResolutionList** ppResolutionList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplayCustomResolution*, IADLXDisplayResolutionList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXDisplayCustomResolution*)Unsafe.AsPointer(ref this), ppResolutionList);
     }
 
     /// <include file='IADLXDisplayCustomResolution.xml' path='doc/member[@name="IADLXDisplayCustomResolution.GetCurrentAppliedResolution"]/*' />
-    public ADLX_RESULT GetCurrentAppliedResolution(IADLXDisplayResolution** ppResolution)
+    public ADLX_RESULT GetCurrentAppliedResolution([NativeTypeName("adlx::IADLXDisplayResolution **")] IADLXDisplayResolution** ppResolution)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplayCustomResolution*, IADLXDisplayResolution**, ADLX_RESULT>)(lpVtbl[5]))((IADLXDisplayCustomResolution*)Unsafe.AsPointer(ref this), ppResolution);
     }

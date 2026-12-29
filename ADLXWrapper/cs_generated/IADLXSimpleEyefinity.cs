@@ -35,7 +35,7 @@ public unsafe partial struct IADLXSimpleEyefinity
     }
 
     /// <include file='IADLXSimpleEyefinity.xml' path='doc/member[@name="IADLXSimpleEyefinity.Create"]/*' />
-    public ADLX_RESULT Create(IADLXEyefinityDesktop** ppEyefinityDesktop)
+    public ADLX_RESULT Create([NativeTypeName("adlx::IADLXEyefinityDesktop **")] IADLXEyefinityDesktop** ppEyefinityDesktop)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSimpleEyefinity*, IADLXEyefinityDesktop**, ADLX_RESULT>)(lpVtbl[4]))((IADLXSimpleEyefinity*)Unsafe.AsPointer(ref this), ppEyefinityDesktop);
     }

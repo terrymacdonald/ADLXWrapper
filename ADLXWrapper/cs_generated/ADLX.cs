@@ -28,57 +28,75 @@ public static unsafe partial class ADLX
     [DllImport("amdadlx64", CallingConvention = CallingConvention.Cdecl, EntryPoint = "?adlx_get_proc_address@@YAPEAXPEAXPEBD@Z", ExactSpelling = true)]
     public static extern void* adlx_get_proc_address([NativeTypeName("adlx_handle")] void* module, [NativeTypeName("const char *")] sbyte* procName);
 
-    [NativeTypeName("#define ADLX_VER_MAJOR 1")]
-    public const int ADLX_VER_MAJOR = 1;
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_VER_MAJOR"]/*' />
+    [NativeTypeName("#define ADLX_VER_MAJOR 2")]
+    public const int ADLX_VER_MAJOR = 2;
 
-    [NativeTypeName("#define ADLX_VER_MINOR 5")]
-    public const int ADLX_VER_MINOR = 5;
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_VER_MINOR"]/*' />
+    [NativeTypeName("#define ADLX_VER_MINOR 0")]
+    public const int ADLX_VER_MINOR = 0;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_VER_RELEASE"]/*' />
     [NativeTypeName("#define ADLX_VER_RELEASE 0")]
     public const int ADLX_VER_RELEASE = 0;
 
-    [NativeTypeName("#define ADLX_VER_BUILD_NUM 124")]
-    public const int ADLX_VER_BUILD_NUM = 124;
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_VER_BUILD_NUM"]/*' />
+    [NativeTypeName("#define ADLX_VER_BUILD_NUM 125")]
+    public const int ADLX_VER_BUILD_NUM = 125;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_FULL_VERSION"]/*' />
     [NativeTypeName("#define ADLX_FULL_VERSION ADLX_MAKE_FULL_VER(ADLX_VER_MAJOR, ADLX_VER_MINOR, ADLX_VER_RELEASE, ADLX_VER_BUILD_NUM)")]
-    public const ulong ADLX_FULL_VERSION = (((ulong)(1) << 48) | ((ulong)(5) << 32) | ((ulong)(0) << 16) | (ulong)(124));
+    public const ulong ADLX_FULL_VERSION = (((ulong)(2) << 48) | ((ulong)(0) << 32) | ((ulong)(0) << 16) | (ulong)(125));
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_VERSION_STR"]/*' />
     [NativeTypeName("#define ADLX_VERSION_STR ADLX_VER_MAJOR")]
-    public const int ADLX_VERSION_STR = 1;
+    public const int ADLX_VERSION_STR = 2;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.MAX_USER_3DLUT_NUM_POINTS"]/*' />
     [NativeTypeName("#define MAX_USER_3DLUT_NUM_POINTS 17")]
     public const int MAX_USER_3DLUT_NUM_POINTS = 17;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_DLL_NAMEW"]/*' />
     [NativeTypeName("#define ADLX_DLL_NAMEW L\"amdadlx64.dll\"")]
     public const string ADLX_DLL_NAMEW = "amdadlx64.dll";
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_DLL_NAMEA"]/*' />
     [NativeTypeName("#define ADLX_DLL_NAMEA \"amdadlx64.dll\"")]
     public static ReadOnlySpan<byte> ADLX_DLL_NAMEA => "amdadlx64.dll"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_DLL_NAME"]/*' />
     [NativeTypeName("#define ADLX_DLL_NAME ADLX_DLL_NAMEA")]
     public static ReadOnlySpan<byte> ADLX_DLL_NAME => "amdadlx64.dll"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_QUERY_FULL_VERSION_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_QUERY_FULL_VERSION_FUNCTION_NAME \"ADLXQueryFullVersion\"")]
     public static ReadOnlySpan<byte> ADLX_QUERY_FULL_VERSION_FUNCTION_NAME => "ADLXQueryFullVersion"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_QUERY_VERSION_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_QUERY_VERSION_FUNCTION_NAME \"ADLXQueryVersion\"")]
     public static ReadOnlySpan<byte> ADLX_QUERY_VERSION_FUNCTION_NAME => "ADLXQueryVersion"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_INIT_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_INIT_FUNCTION_NAME \"ADLXInitialize\"")]
     public static ReadOnlySpan<byte> ADLX_INIT_FUNCTION_NAME => "ADLXInitialize"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME \"ADLXInitializeWithIncompatibleDriver\"")]
     public static ReadOnlySpan<byte> ADLX_INIT_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME => "ADLXInitializeWithIncompatibleDriver"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_INIT2_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_INIT2_FUNCTION_NAME \"ADLXInitialize2\"")]
     public static ReadOnlySpan<byte> ADLX_INIT2_FUNCTION_NAME => "ADLXInitialize2"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME \"ADLXInitializeWithIncompatibleDriver2\"")]
     public static ReadOnlySpan<byte> ADLX_INIT2_WITH_INCOMPATIBLE_DRIVER_FUNCTION_NAME => "ADLXInitializeWithIncompatibleDriver2"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME \"ADLXInitializeWithCallerAdl\"")]
     public static ReadOnlySpan<byte> ADLX_INIT_WITH_CALLER_ADL_FUNCTION_NAME => "ADLXInitializeWithCallerAdl"u8;
 
+    /// <include file='ADLX.xml' path='doc/member[@name="ADLX.ADLX_TERMINATE_FUNCTION_NAME"]/*' />
     [NativeTypeName("#define ADLX_TERMINATE_FUNCTION_NAME \"ADLXTerminate\"")]
     public static ReadOnlySpan<byte> ADLX_TERMINATE_FUNCTION_NAME => "ADLXTerminate"u8;
 }

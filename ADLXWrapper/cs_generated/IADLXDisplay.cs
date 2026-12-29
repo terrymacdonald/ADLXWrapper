@@ -83,7 +83,7 @@ public unsafe partial struct IADLXDisplay
     }
 
     /// <include file='IADLXDisplay.xml' path='doc/member[@name="IADLXDisplay.GetGPU"]/*' />
-    public ADLX_RESULT GetGPU(IADLXGPU** ppGPU)
+    public ADLX_RESULT GetGPU([NativeTypeName("adlx::IADLXGPU **")] IADLXGPU** ppGPU)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplay*, IADLXGPU**, ADLX_RESULT>)(lpVtbl[12]))((IADLXDisplay*)Unsafe.AsPointer(ref this), ppGPU);
     }

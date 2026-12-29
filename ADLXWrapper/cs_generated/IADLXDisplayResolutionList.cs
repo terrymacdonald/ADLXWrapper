@@ -57,7 +57,7 @@ public unsafe partial struct IADLXDisplayResolutionList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplayResolutionList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXDisplayResolutionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXDisplayResolutionList
     }
 
     /// <include file='IADLXDisplayResolutionList.xml' path='doc/member[@name="IADLXDisplayResolutionList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXDisplayResolution** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXDisplayResolution **")] IADLXDisplayResolution** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplayResolutionList*, uint, IADLXDisplayResolution**, ADLX_RESULT>)(lpVtbl[11]))((IADLXDisplayResolutionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

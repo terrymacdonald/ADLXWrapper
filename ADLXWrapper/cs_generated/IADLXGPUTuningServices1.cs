@@ -29,7 +29,7 @@ public unsafe partial struct IADLXGPUTuningServices1
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetGPUTuningChangedHandling" />
-    public ADLX_RESULT GetGPUTuningChangedHandling(IADLXGPUTuningChangedHandling** ppGPUTuningChangedHandling)
+    public ADLX_RESULT GetGPUTuningChangedHandling([NativeTypeName("adlx::IADLXGPUTuningChangedHandling **")] IADLXGPUTuningChangedHandling** ppGPUTuningChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPUTuningChangedHandling**, ADLX_RESULT>)(lpVtbl[3]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), ppGPUTuningChangedHandling);
     }
@@ -83,43 +83,43 @@ public unsafe partial struct IADLXGPUTuningServices1
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetAutoTuning" />
-    public ADLX_RESULT GetAutoTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppAutoTuning)
+    public ADLX_RESULT GetAutoTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppAutoTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[12]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppAutoTuning);
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetPresetTuning" />
-    public ADLX_RESULT GetPresetTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppPresetTuning)
+    public ADLX_RESULT GetPresetTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppPresetTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[13]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppPresetTuning);
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetManualGFXTuning" />
-    public ADLX_RESULT GetManualGFXTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppManualGFXTuning)
+    public ADLX_RESULT GetManualGFXTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppManualGFXTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[14]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppManualGFXTuning);
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetManualVRAMTuning" />
-    public ADLX_RESULT GetManualVRAMTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppManualVRAMTuning)
+    public ADLX_RESULT GetManualVRAMTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppManualVRAMTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[15]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppManualVRAMTuning);
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetManualFanTuning" />
-    public ADLX_RESULT GetManualFanTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppManualFanTuning)
+    public ADLX_RESULT GetManualFanTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppManualFanTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[16]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppManualFanTuning);
     }
 
     /// <inheritdoc cref="IADLXGPUTuningServices.GetManualPowerTuning" />
-    public ADLX_RESULT GetManualPowerTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXInterface** ppManualPowerTuning)
+    public ADLX_RESULT GetManualPowerTuning([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppManualPowerTuning)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXInterface**, ADLX_RESULT>)(lpVtbl[17]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppManualPowerTuning);
     }
 
     /// <include file='IADLXGPUTuningServices1.xml' path='doc/member[@name="IADLXGPUTuningServices1.GetSmartAccessMemory"]/*' />
-    public ADLX_RESULT GetSmartAccessMemory([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXSmartAccessMemory** ppSmartAccessMemory)
+    public ADLX_RESULT GetSmartAccessMemory([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXSmartAccessMemory **")] IADLXSmartAccessMemory** ppSmartAccessMemory)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPUTuningServices1*, IADLXGPU*, IADLXSmartAccessMemory**, ADLX_RESULT>)(lpVtbl[18]))((IADLXGPUTuningServices1*)Unsafe.AsPointer(ref this), pGPU, ppSmartAccessMemory);
     }

@@ -89,61 +89,61 @@ public unsafe partial struct IADLXPerformanceMonitoringServices
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetAllMetricsHistory"]/*' />
-    public ADLX_RESULT GetAllMetricsHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, IADLXAllMetricsList** ppMetricsList)
+    public ADLX_RESULT GetAllMetricsHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, [NativeTypeName("adlx::IADLXAllMetricsList **")] IADLXAllMetricsList** ppMetricsList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, int, int, IADLXAllMetricsList**, ADLX_RESULT>)(lpVtbl[13]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), startMs, stopMs, ppMetricsList);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetGPUMetricsHistory"]/*' />
-    public ADLX_RESULT GetGPUMetricsHistory([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, IADLXGPUMetricsList** ppMetricsList)
+    public ADLX_RESULT GetGPUMetricsHistory([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, [NativeTypeName("adlx::IADLXGPUMetricsList **")] IADLXGPUMetricsList** ppMetricsList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXGPU*, int, int, IADLXGPUMetricsList**, ADLX_RESULT>)(lpVtbl[14]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), pGPU, startMs, stopMs, ppMetricsList);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetSystemMetricsHistory"]/*' />
-    public ADLX_RESULT GetSystemMetricsHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, IADLXSystemMetricsList** ppMetricsList)
+    public ADLX_RESULT GetSystemMetricsHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, [NativeTypeName("adlx::IADLXSystemMetricsList **")] IADLXSystemMetricsList** ppMetricsList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, int, int, IADLXSystemMetricsList**, ADLX_RESULT>)(lpVtbl[15]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), startMs, stopMs, ppMetricsList);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetFPSHistory"]/*' />
-    public ADLX_RESULT GetFPSHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, IADLXFPSList** ppMetricsList)
+    public ADLX_RESULT GetFPSHistory([NativeTypeName("adlx_int")] int startMs, [NativeTypeName("adlx_int")] int stopMs, [NativeTypeName("adlx::IADLXFPSList **")] IADLXFPSList** ppMetricsList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, int, int, IADLXFPSList**, ADLX_RESULT>)(lpVtbl[16]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), startMs, stopMs, ppMetricsList);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetCurrentAllMetrics"]/*' />
-    public ADLX_RESULT GetCurrentAllMetrics(IADLXAllMetrics** ppMetrics)
+    public ADLX_RESULT GetCurrentAllMetrics([NativeTypeName("adlx::IADLXAllMetrics **")] IADLXAllMetrics** ppMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXAllMetrics**, ADLX_RESULT>)(lpVtbl[17]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), ppMetrics);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetCurrentGPUMetrics"]/*' />
-    public ADLX_RESULT GetCurrentGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXGPUMetrics** ppMetrics)
+    public ADLX_RESULT GetCurrentGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXGPUMetrics **")] IADLXGPUMetrics** ppMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXGPU*, IADLXGPUMetrics**, ADLX_RESULT>)(lpVtbl[18]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), pGPU, ppMetrics);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetCurrentSystemMetrics"]/*' />
-    public ADLX_RESULT GetCurrentSystemMetrics(IADLXSystemMetrics** ppMetrics)
+    public ADLX_RESULT GetCurrentSystemMetrics([NativeTypeName("adlx::IADLXSystemMetrics **")] IADLXSystemMetrics** ppMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXSystemMetrics**, ADLX_RESULT>)(lpVtbl[19]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), ppMetrics);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetCurrentFPS"]/*' />
-    public ADLX_RESULT GetCurrentFPS(IADLXFPS** ppMetrics)
+    public ADLX_RESULT GetCurrentFPS([NativeTypeName("adlx::IADLXFPS **")] IADLXFPS** ppMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXFPS**, ADLX_RESULT>)(lpVtbl[20]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), ppMetrics);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetSupportedGPUMetrics"]/*' />
-    public ADLX_RESULT GetSupportedGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXGPUMetricsSupport** ppMetricsSupported)
+    public ADLX_RESULT GetSupportedGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXGPUMetricsSupport **")] IADLXGPUMetricsSupport** ppMetricsSupported)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXGPU*, IADLXGPUMetricsSupport**, ADLX_RESULT>)(lpVtbl[21]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), pGPU, ppMetricsSupported);
     }
 
     /// <include file='IADLXPerformanceMonitoringServices.xml' path='doc/member[@name="IADLXPerformanceMonitoringServices.GetSupportedSystemMetrics"]/*' />
-    public ADLX_RESULT GetSupportedSystemMetrics(IADLXSystemMetricsSupport** ppMetricsSupported)
+    public ADLX_RESULT GetSupportedSystemMetrics([NativeTypeName("adlx::IADLXSystemMetricsSupport **")] IADLXSystemMetricsSupport** ppMetricsSupported)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPerformanceMonitoringServices*, IADLXSystemMetricsSupport**, ADLX_RESULT>)(lpVtbl[22]))((IADLXPerformanceMonitoringServices*)Unsafe.AsPointer(ref this), ppMetricsSupported);
     }

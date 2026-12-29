@@ -57,7 +57,7 @@ public unsafe partial struct IADLXVariableGraphicsMemoryOptionList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXVariableGraphicsMemoryOptionList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXVariableGraphicsMemoryOptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXVariableGraphicsMemoryOptionList
     }
 
     /// <include file='IADLXVariableGraphicsMemoryOptionList.xml' path='doc/member[@name="IADLXVariableGraphicsMemoryOptionList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXVariableGraphicsMemoryOption** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXVariableGraphicsMemoryOption **")] IADLXVariableGraphicsMemoryOption** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXVariableGraphicsMemoryOptionList*, uint, IADLXVariableGraphicsMemoryOption**, ADLX_RESULT>)(lpVtbl[11]))((IADLXVariableGraphicsMemoryOptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

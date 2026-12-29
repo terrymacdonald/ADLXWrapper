@@ -29,7 +29,7 @@ public unsafe partial struct IADLXSystem1
     }
 
     /// <include file='IADLXSystem1.xml' path='doc/member[@name="IADLXSystem1.GetPowerTuningServices"]/*' />
-    public ADLX_RESULT GetPowerTuningServices(IADLXPowerTuningServices** ppPowerTuningServices)
+    public ADLX_RESULT GetPowerTuningServices([NativeTypeName("adlx::IADLXPowerTuningServices **")] IADLXPowerTuningServices** ppPowerTuningServices)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem1*, IADLXPowerTuningServices**, ADLX_RESULT>)(lpVtbl[3]))((IADLXSystem1*)Unsafe.AsPointer(ref this), ppPowerTuningServices);
     }

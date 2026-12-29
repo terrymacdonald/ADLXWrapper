@@ -35,13 +35,13 @@ public unsafe partial struct IADLXManualGraphicsTuning1
     }
 
     /// <include file='IADLXManualGraphicsTuning1.xml' path='doc/member[@name="IADLXManualGraphicsTuning1.GetGPUTuningStates"]/*' />
-    public ADLX_RESULT GetGPUTuningStates(IADLXManualTuningStateList** ppGFXStates)
+    public ADLX_RESULT GetGPUTuningStates([NativeTypeName("adlx::IADLXManualTuningStateList **")] IADLXManualTuningStateList** ppGFXStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualGraphicsTuning1*, IADLXManualTuningStateList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXManualGraphicsTuning1*)Unsafe.AsPointer(ref this), ppGFXStates);
     }
 
     /// <include file='IADLXManualGraphicsTuning1.xml' path='doc/member[@name="IADLXManualGraphicsTuning1.GetEmptyGPUTuningStates"]/*' />
-    public ADLX_RESULT GetEmptyGPUTuningStates(IADLXManualTuningStateList** ppGFXStates)
+    public ADLX_RESULT GetEmptyGPUTuningStates([NativeTypeName("adlx::IADLXManualTuningStateList **")] IADLXManualTuningStateList** ppGFXStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualGraphicsTuning1*, IADLXManualTuningStateList**, ADLX_RESULT>)(lpVtbl[5]))((IADLXManualGraphicsTuning1*)Unsafe.AsPointer(ref this), ppGFXStates);
     }

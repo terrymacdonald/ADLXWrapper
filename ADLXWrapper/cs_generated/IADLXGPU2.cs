@@ -179,7 +179,7 @@ public unsafe partial struct IADLXGPU2
     }
 
     /// <include file='IADLXGPU2.xml' path='doc/member[@name="IADLXGPU2.GetApplications"]/*' />
-    public ADLX_RESULT GetApplications(IADLXApplicationList** ppApplications)
+    public ADLX_RESULT GetApplications([NativeTypeName("adlx::IADLXApplicationList **")] IADLXApplicationList** ppApplications)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPU2*, IADLXApplicationList**, ADLX_RESULT>)(lpVtbl[28]))((IADLXGPU2*)Unsafe.AsPointer(ref this), ppApplications);
     }

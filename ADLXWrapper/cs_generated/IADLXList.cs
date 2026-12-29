@@ -57,7 +57,7 @@ public unsafe partial struct IADLXList
     }
 
     /// <include file='IADLXList.xml' path='doc/member[@name="IADLXList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

@@ -38,9 +38,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="ClangSharp" Version="21.1.8.4" PrivateAssets="all" />
-		<PackageReference Include="ClangSharp.Interop" Version="21.1.8.4" PrivateAssets="all" />
-		<PackageReference Include="ClangSharp.PInvokeGenerator" Version="21.1.8.4" PrivateAssets="all" />
+		<PackageReference Include="ClangSharp" Version="23.1.5" PrivateAssets="all" />
+		<PackageReference Include="ClangSharp.Interop" Version="23.1.5" PrivateAssets="all" />
+		<PackageReference Include="ClangSharp.PInvokeGenerator" Version="23.1.5" PrivateAssets="all" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 		<PackageReference Include="System.Management" Version="8.0.0" />
 	</ItemGroup>

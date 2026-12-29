@@ -8,13 +8,13 @@ public unsafe partial struct IADLMapping
     public void** lpVtbl;
 
     /// <include file='IADLMapping.xml' path='doc/member[@name="IADLMapping.GetADLXGPUFromBdf"]/*' />
-    public ADLX_RESULT GetADLXGPUFromBdf([NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, IADLXGPU** ppGPU)
+    public ADLX_RESULT GetADLXGPUFromBdf([NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, [NativeTypeName("adlx::IADLXGPU **")] IADLXGPU** ppGPU)
     {
         return ((delegate* unmanaged[Stdcall]<IADLMapping*, int, int, int, IADLXGPU**, ADLX_RESULT>)(lpVtbl[0]))((IADLMapping*)Unsafe.AsPointer(ref this), bus, device, function, ppGPU);
     }
 
     /// <include file='IADLMapping.xml' path='doc/member[@name="IADLMapping.GetADLXGPUFromAdlAdapterIndex"]/*' />
-    public ADLX_RESULT GetADLXGPUFromAdlAdapterIndex([NativeTypeName("adlx_int")] int adlAdapterIndex, IADLXGPU** ppGPU)
+    public ADLX_RESULT GetADLXGPUFromAdlAdapterIndex([NativeTypeName("adlx_int")] int adlAdapterIndex, [NativeTypeName("adlx::IADLXGPU **")] IADLXGPU** ppGPU)
     {
         return ((delegate* unmanaged[Stdcall]<IADLMapping*, int, IADLXGPU**, ADLX_RESULT>)(lpVtbl[1]))((IADLMapping*)Unsafe.AsPointer(ref this), adlAdapterIndex, ppGPU);
     }
@@ -32,7 +32,7 @@ public unsafe partial struct IADLMapping
     }
 
     /// <include file='IADLMapping.xml' path='doc/member[@name="IADLMapping.GetADLXDisplayFromADLIds"]/*' />
-    public ADLX_RESULT GetADLXDisplayFromADLIds([NativeTypeName("adlx_int")] int adapterIndex, [NativeTypeName("adlx_int")] int displayIndex, [NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, IADLXDisplay** ppDisplay)
+    public ADLX_RESULT GetADLXDisplayFromADLIds([NativeTypeName("adlx_int")] int adapterIndex, [NativeTypeName("adlx_int")] int displayIndex, [NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, [NativeTypeName("adlx::IADLXDisplay **")] IADLXDisplay** ppDisplay)
     {
         return ((delegate* unmanaged[Stdcall]<IADLMapping*, int, int, int, int, int, IADLXDisplay**, ADLX_RESULT>)(lpVtbl[4]))((IADLMapping*)Unsafe.AsPointer(ref this), adapterIndex, displayIndex, bus, device, function, ppDisplay);
     }
@@ -44,7 +44,7 @@ public unsafe partial struct IADLMapping
     }
 
     /// <include file='IADLMapping.xml' path='doc/member[@name="IADLMapping.GetADLXDesktopFromADLIds"]/*' />
-    public ADLX_RESULT GetADLXDesktopFromADLIds([NativeTypeName("adlx_int")] int adapterIndex, [NativeTypeName("adlx_int")] int VidPnSourceId, [NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, IADLXDesktop** ppDesktop)
+    public ADLX_RESULT GetADLXDesktopFromADLIds([NativeTypeName("adlx_int")] int adapterIndex, [NativeTypeName("adlx_int")] int VidPnSourceId, [NativeTypeName("adlx_int")] int bus, [NativeTypeName("adlx_int")] int device, [NativeTypeName("adlx_int")] int function, [NativeTypeName("adlx::IADLXDesktop **")] IADLXDesktop** ppDesktop)
     {
         return ((delegate* unmanaged[Stdcall]<IADLMapping*, int, int, int, int, int, IADLXDesktop**, ADLX_RESULT>)(lpVtbl[6]))((IADLMapping*)Unsafe.AsPointer(ref this), adapterIndex, VidPnSourceId, bus, device, function, ppDesktop);
     }

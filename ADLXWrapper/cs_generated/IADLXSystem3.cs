@@ -29,25 +29,25 @@ public unsafe partial struct IADLXSystem3
     }
 
     /// <inheritdoc cref="IADLXSystem1.GetPowerTuningServices" />
-    public ADLX_RESULT GetPowerTuningServices(IADLXPowerTuningServices** ppPowerTuningServices)
+    public ADLX_RESULT GetPowerTuningServices([NativeTypeName("adlx::IADLXPowerTuningServices **")] IADLXPowerTuningServices** ppPowerTuningServices)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem3*, IADLXPowerTuningServices**, ADLX_RESULT>)(lpVtbl[3]))((IADLXSystem3*)Unsafe.AsPointer(ref this), ppPowerTuningServices);
     }
 
     /// <inheritdoc cref="IADLXSystem2.GetMultimediaServices" />
-    public ADLX_RESULT GetMultimediaServices(IADLXMultimediaServices** ppMultiMediaServices)
+    public ADLX_RESULT GetMultimediaServices([NativeTypeName("adlx::IADLXMultimediaServices **")] IADLXMultimediaServices** ppMultiMediaServices)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem3*, IADLXMultimediaServices**, ADLX_RESULT>)(lpVtbl[4]))((IADLXSystem3*)Unsafe.AsPointer(ref this), ppMultiMediaServices);
     }
 
     /// <inheritdoc cref="IADLXSystem2.GetGPUAppsListChangedHandling" />
-    public ADLX_RESULT GetGPUAppsListChangedHandling(IADLXGPUAppsListChangedHandling** ppGPUAppsListChangedHandling)
+    public ADLX_RESULT GetGPUAppsListChangedHandling([NativeTypeName("adlx::IADLXGPUAppsListChangedHandling **")] IADLXGPUAppsListChangedHandling** ppGPUAppsListChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem3*, IADLXGPUAppsListChangedHandling**, ADLX_RESULT>)(lpVtbl[5]))((IADLXSystem3*)Unsafe.AsPointer(ref this), ppGPUAppsListChangedHandling);
     }
 
     /// <include file='IADLXSystem3.xml' path='doc/member[@name="IADLXSystem3.GetVariableGraphicsMemory"]/*' />
-    public ADLX_RESULT GetVariableGraphicsMemory(IADLXVariableGraphicsMemory** ppVariableGraphicsMemory)
+    public ADLX_RESULT GetVariableGraphicsMemory([NativeTypeName("adlx::IADLXVariableGraphicsMemory **")] IADLXVariableGraphicsMemory** ppVariableGraphicsMemory)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem3*, IADLXVariableGraphicsMemory**, ADLX_RESULT>)(lpVtbl[6]))((IADLXSystem3*)Unsafe.AsPointer(ref this), ppVariableGraphicsMemory);
     }

@@ -45,6 +45,11 @@ namespace ADLXWrapper
             using var _sync = ADLXSync.EnterRead(); return _identity.NativeResolutionHeight; } }
         public double RefreshRate { get { ThrowIfDisposed();
             using var _sync = ADLXSync.EnterRead(); return _identity.RefreshRate; } }
+        /// <summary>
+        /// Whether <see cref="RefreshRate"/> is finite and positive. The display remains usable when timing is unavailable.
+        /// </summary>
+        public bool IsRefreshRateAvailable { get { ThrowIfDisposed();
+            using var _sync = ADLXSync.EnterRead(); return _identity.IsRefreshRateAvailable; } }
         public uint ManufacturerId { get { ThrowIfDisposed();
             using var _sync = ADLXSync.EnterRead(); return _identity.ManufacturerID; } }
         public uint PixelClock { get { ThrowIfDisposed();

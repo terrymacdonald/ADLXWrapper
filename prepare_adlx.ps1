@@ -137,7 +137,7 @@ Write-Host "=== Installing ClangSharpPInvokeGenerator Nuget Package ===" -Foregr
 
 if ($net10Installed) {
     Write-Host "Running dotnet tool installer" -ForegroundColor Green
-    dotnet tool install --global ClangSharpPInvokeGenerator
+    dotnet tool update --global ClangSharpPInvokeGenerator --version 23.1.5
 } else {
     Write-Host "Skipping ClangSharpPInvokeGenerator installation (requires .NET 10.0 SDK)" -ForegroundColor Yellow
 }

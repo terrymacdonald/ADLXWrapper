@@ -5,6 +5,8 @@
 // Since we pass the include path in the config, we can just list filenames.
 // ClangSharp will merge all these into one "Context", preventing duplicates.
 
+// Define IADLXLog before ISystem.h forward-declares it so ClangSharp computes its size correctly.
+#include "../ADLX/SDK/Include/ILog.h"
 #include "../ADLX/SDK/Include/ADLX.h"
 #include "../ADLX/SDK/Include/ADLXDefines.h"
 #include "../ADLX/SDK/Include/ADLXStructures.h"
@@ -33,7 +35,6 @@
 #include "../ADLX/SDK/Include/IGPUTuning.h"
 #include "../ADLX/SDK/Include/IGPUTuning1.h"
 #include "../ADLX/SDK/Include/II2C.h"
-#include "../ADLX/SDK/Include/ILog.h"
 #include "../ADLX/SDK/Include/IMultiMedia.h"
 #include "../ADLX/SDK/Include/IPerformanceMonitoring.h"
 #include "../ADLX/SDK/Include/IPerformanceMonitoring1.h"

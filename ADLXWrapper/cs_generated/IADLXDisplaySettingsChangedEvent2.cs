@@ -36,7 +36,7 @@ public unsafe partial struct IADLXDisplaySettingsChangedEvent2
     }
 
     /// <inheritdoc cref="IADLXDisplaySettingsChangedEvent.GetDisplay" />
-    public ADLX_RESULT GetDisplay(IADLXDisplay** ppDisplay)
+    public ADLX_RESULT GetDisplay([NativeTypeName("adlx::IADLXDisplay **")] IADLXDisplay** ppDisplay)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDisplaySettingsChangedEvent2*, IADLXDisplay**, ADLX_RESULT>)(lpVtbl[4]))((IADLXDisplaySettingsChangedEvent2*)Unsafe.AsPointer(ref this), ppDisplay);
     }

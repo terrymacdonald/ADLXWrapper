@@ -57,7 +57,7 @@ public unsafe partial struct IADLXFPSList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXFPSList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXFPSList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXFPSList
     }
 
     /// <include file='IADLXFPSList.xml' path='doc/member[@name="IADLXFPSList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXFPS** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXFPS **")] IADLXFPS** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXFPSList*, uint, IADLXFPS**, ADLX_RESULT>)(lpVtbl[11]))((IADLXFPSList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

@@ -35,19 +35,19 @@ public unsafe partial struct IADLXAllMetrics
     }
 
     /// <include file='IADLXAllMetrics.xml' path='doc/member[@name="IADLXAllMetrics.GetSystemMetrics"]/*' />
-    public ADLX_RESULT GetSystemMetrics(IADLXSystemMetrics** ppSystemMetrics)
+    public ADLX_RESULT GetSystemMetrics([NativeTypeName("adlx::IADLXSystemMetrics **")] IADLXSystemMetrics** ppSystemMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXAllMetrics*, IADLXSystemMetrics**, ADLX_RESULT>)(lpVtbl[4]))((IADLXAllMetrics*)Unsafe.AsPointer(ref this), ppSystemMetrics);
     }
 
     /// <include file='IADLXAllMetrics.xml' path='doc/member[@name="IADLXAllMetrics.GetFPS"]/*' />
-    public ADLX_RESULT GetFPS(IADLXFPS** ppFPS)
+    public ADLX_RESULT GetFPS([NativeTypeName("adlx::IADLXFPS **")] IADLXFPS** ppFPS)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXAllMetrics*, IADLXFPS**, ADLX_RESULT>)(lpVtbl[5]))((IADLXAllMetrics*)Unsafe.AsPointer(ref this), ppFPS);
     }
 
     /// <include file='IADLXAllMetrics.xml' path='doc/member[@name="IADLXAllMetrics.GetGPUMetrics"]/*' />
-    public ADLX_RESULT GetGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, IADLXGPUMetrics** ppGPUMetrics)
+    public ADLX_RESULT GetGPUMetrics([NativeTypeName("adlx::IADLXGPU *")] IADLXGPU* pGPU, [NativeTypeName("adlx::IADLXGPUMetrics **")] IADLXGPUMetrics** ppGPUMetrics)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXAllMetrics*, IADLXGPU*, IADLXGPUMetrics**, ADLX_RESULT>)(lpVtbl[6]))((IADLXAllMetrics*)Unsafe.AsPointer(ref this), pGPU, ppGPUMetrics);
     }

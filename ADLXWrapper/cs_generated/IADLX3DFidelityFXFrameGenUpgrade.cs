@@ -29,7 +29,7 @@ public unsafe partial struct IADLX3DFidelityFXFrameGenUpgrade
     }
 
     /// <include file='IADLX3DFidelityFXFrameGenUpgrade.xml' path='doc/member[@name="IADLX3DFidelityFXFrameGenUpgrade.GetAvailableRatios"]/*' />
-    public ADLX_RESULT GetAvailableRatios(IADLX3DFidelityFXFrameGenUpgradeRatioOptionList** ratios)
+    public ADLX_RESULT GetAvailableRatios([NativeTypeName("adlx::IADLX3DFidelityFXFrameGenUpgradeRatioOptionList **")] IADLX3DFidelityFXFrameGenUpgradeRatioOptionList** ratios)
     {
         return ((delegate* unmanaged[Stdcall]<IADLX3DFidelityFXFrameGenUpgrade*, IADLX3DFidelityFXFrameGenUpgradeRatioOptionList**, ADLX_RESULT>)(lpVtbl[3]))((IADLX3DFidelityFXFrameGenUpgrade*)Unsafe.AsPointer(ref this), ratios);
     }

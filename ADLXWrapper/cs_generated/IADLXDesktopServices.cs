@@ -35,19 +35,19 @@ public unsafe partial struct IADLXDesktopServices
     }
 
     /// <include file='IADLXDesktopServices.xml' path='doc/member[@name="IADLXDesktopServices.GetDesktops"]/*' />
-    public ADLX_RESULT GetDesktops(IADLXDesktopList** ppDesktops)
+    public ADLX_RESULT GetDesktops([NativeTypeName("adlx::IADLXDesktopList **")] IADLXDesktopList** ppDesktops)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDesktopServices*, IADLXDesktopList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXDesktopServices*)Unsafe.AsPointer(ref this), ppDesktops);
     }
 
     /// <include file='IADLXDesktopServices.xml' path='doc/member[@name="IADLXDesktopServices.GetDesktopChangedHandling"]/*' />
-    public ADLX_RESULT GetDesktopChangedHandling(IADLXDesktopChangedHandling** ppDesktopChangedHandling)
+    public ADLX_RESULT GetDesktopChangedHandling([NativeTypeName("adlx::IADLXDesktopChangedHandling **")] IADLXDesktopChangedHandling** ppDesktopChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDesktopServices*, IADLXDesktopChangedHandling**, ADLX_RESULT>)(lpVtbl[5]))((IADLXDesktopServices*)Unsafe.AsPointer(ref this), ppDesktopChangedHandling);
     }
 
     /// <include file='IADLXDesktopServices.xml' path='doc/member[@name="IADLXDesktopServices.GetSimpleEyefinity"]/*' />
-    public ADLX_RESULT GetSimpleEyefinity(IADLXSimpleEyefinity** ppSimpleEyefinity)
+    public ADLX_RESULT GetSimpleEyefinity([NativeTypeName("adlx::IADLXSimpleEyefinity **")] IADLXSimpleEyefinity** ppSimpleEyefinity)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXDesktopServices*, IADLXSimpleEyefinity**, ADLX_RESULT>)(lpVtbl[6]))((IADLXDesktopServices*)Unsafe.AsPointer(ref this), ppSimpleEyefinity);
     }

@@ -2434,7 +2434,15 @@ namespace ADLXWrapper
         public string Name { get; init; }
         public int NativeResolutionWidth { get; init; }
         public int NativeResolutionHeight { get; init; }
+        /// <summary>
+        /// Raw ADLX refresh-rate readback. Check <see cref="IsRefreshRateAvailable"/> before using it as a rate.
+        /// </summary>
         public double RefreshRate { get; init; }
+        /// <summary>
+        /// Whether the readback is a finite, positive refresh rate. Unavailable timing does not invalidate display identity.
+        /// </summary>
+        [JsonIgnore]
+        public bool IsRefreshRateAvailable => double.IsFinite(RefreshRate) && RefreshRate > 0;
         public uint ManufacturerID { get; init; }
         public uint PixelClock { get; init; }
         public ADLX_DISPLAY_TYPE Type { get; init; }
@@ -2485,6 +2493,8 @@ namespace ADLXWrapper
             double rr = 0;
             EnsureSuccess(pDisplay->RefreshRate(&rr), "Failed to query display refresh rate");
             RefreshRate = rr;
+            if (!IsRefreshRateAvailable)
+                System.Diagnostics.Trace.TraceWarning($"DisplayDto/DisplayDto: ADLX returned unavailable refresh rate {rr} for display '{Name}'. Retaining the raw value.");
 
             uint mid = 0;
             EnsureSuccess(pDisplay->ManufacturerID(&mid), "Failed to query display manufacturer ID");

@@ -35,7 +35,7 @@ public unsafe partial struct IADLXManualVRAMTuning2_1
     }
 
     /// <inheritdoc cref="IADLXManualVRAMTuning2.GetSupportedMemoryTimingDescriptionList" />
-    public ADLX_RESULT GetSupportedMemoryTimingDescriptionList(IADLXMemoryTimingDescriptionList** ppDescriptionList)
+    public ADLX_RESULT GetSupportedMemoryTimingDescriptionList([NativeTypeName("adlx::IADLXMemoryTimingDescriptionList **")] IADLXMemoryTimingDescriptionList** ppDescriptionList)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualVRAMTuning2_1*, IADLXMemoryTimingDescriptionList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXManualVRAMTuning2_1*)Unsafe.AsPointer(ref this), ppDescriptionList);
     }

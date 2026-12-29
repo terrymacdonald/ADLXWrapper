@@ -29,19 +29,19 @@ public unsafe partial struct IADLXPowerTuningServices1
     }
 
     /// <inheritdoc cref="IADLXPowerTuningServices.GetPowerTuningChangedHandling" />
-    public ADLX_RESULT GetPowerTuningChangedHandling(IADLXPowerTuningChangedHandling** ppPowerTuningChangedHandling)
+    public ADLX_RESULT GetPowerTuningChangedHandling([NativeTypeName("adlx::IADLXPowerTuningChangedHandling **")] IADLXPowerTuningChangedHandling** ppPowerTuningChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices1*, IADLXPowerTuningChangedHandling**, ADLX_RESULT>)(lpVtbl[3]))((IADLXPowerTuningServices1*)Unsafe.AsPointer(ref this), ppPowerTuningChangedHandling);
     }
 
     /// <inheritdoc cref="IADLXPowerTuningServices.GetSmartShiftMax" />
-    public ADLX_RESULT GetSmartShiftMax(IADLXSmartShiftMax** ppSmartShiftMax)
+    public ADLX_RESULT GetSmartShiftMax([NativeTypeName("adlx::IADLXSmartShiftMax **")] IADLXSmartShiftMax** ppSmartShiftMax)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices1*, IADLXSmartShiftMax**, ADLX_RESULT>)(lpVtbl[4]))((IADLXPowerTuningServices1*)Unsafe.AsPointer(ref this), ppSmartShiftMax);
     }
 
     /// <include file='IADLXPowerTuningServices1.xml' path='doc/member[@name="IADLXPowerTuningServices1.GetSmartShiftEco"]/*' />
-    public ADLX_RESULT GetSmartShiftEco(IADLXSmartShiftEco** ppSmartShiftEco)
+    public ADLX_RESULT GetSmartShiftEco([NativeTypeName("adlx::IADLXSmartShiftEco **")] IADLXSmartShiftEco** ppSmartShiftEco)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices1*, IADLXSmartShiftEco**, ADLX_RESULT>)(lpVtbl[5]))((IADLXPowerTuningServices1*)Unsafe.AsPointer(ref this), ppSmartShiftEco);
     }
@@ -53,7 +53,7 @@ public unsafe partial struct IADLXPowerTuningServices1
     }
 
     /// <include file='IADLXPowerTuningServices1.xml' path='doc/member[@name="IADLXPowerTuningServices1.GetGPUConnectGPUs"]/*' />
-    public ADLX_RESULT GetGPUConnectGPUs(IADLXGPU2List** ppGPUs)
+    public ADLX_RESULT GetGPUConnectGPUs([NativeTypeName("adlx::IADLXGPU2List **")] IADLXGPU2List** ppGPUs)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXPowerTuningServices1*, IADLXGPU2List**, ADLX_RESULT>)(lpVtbl[7]))((IADLXPowerTuningServices1*)Unsafe.AsPointer(ref this), ppGPUs);
     }

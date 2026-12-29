@@ -35,13 +35,13 @@ public unsafe partial struct IADLXManualFanTuning1
     }
 
     /// <inheritdoc cref="IADLXManualFanTuning.GetFanTuningStates" />
-    public ADLX_RESULT GetFanTuningStates(IADLXManualFanTuningStateList** ppStates)
+    public ADLX_RESULT GetFanTuningStates([NativeTypeName("adlx::IADLXManualFanTuningStateList **")] IADLXManualFanTuningStateList** ppStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualFanTuning1*, IADLXManualFanTuningStateList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXManualFanTuning1*)Unsafe.AsPointer(ref this), ppStates);
     }
 
     /// <inheritdoc cref="IADLXManualFanTuning.GetEmptyFanTuningStates" />
-    public ADLX_RESULT GetEmptyFanTuningStates(IADLXManualFanTuningStateList** ppStates)
+    public ADLX_RESULT GetEmptyFanTuningStates([NativeTypeName("adlx::IADLXManualFanTuningStateList **")] IADLXManualFanTuningStateList** ppStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualFanTuning1*, IADLXManualFanTuningStateList**, ADLX_RESULT>)(lpVtbl[5]))((IADLXManualFanTuning1*)Unsafe.AsPointer(ref this), ppStates);
     }
@@ -149,7 +149,7 @@ public unsafe partial struct IADLXManualFanTuning1
     }
 
     /// <include file='IADLXManualFanTuning1.xml' path='doc/member[@name="IADLXManualFanTuning1.GetDefaultFanTuningStates"]/*' />
-    public ADLX_RESULT GetDefaultFanTuningStates(IADLXManualFanTuningStateList** ppStates)
+    public ADLX_RESULT GetDefaultFanTuningStates([NativeTypeName("adlx::IADLXManualFanTuningStateList **")] IADLXManualFanTuningStateList** ppStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualFanTuning1*, IADLXManualFanTuningStateList**, ADLX_RESULT>)(lpVtbl[23]))((IADLXManualFanTuning1*)Unsafe.AsPointer(ref this), ppStates);
     }

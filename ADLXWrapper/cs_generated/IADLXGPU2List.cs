@@ -57,7 +57,7 @@ public unsafe partial struct IADLXGPU2List
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPU2List*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXGPU2List*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXGPU2List
     }
 
     /// <include file='IADLXGPU2List.xml' path='doc/member[@name="IADLXGPU2List.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXGPU2** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXGPU2 **")] IADLXGPU2** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXGPU2List*, uint, IADLXGPU2**, ADLX_RESULT>)(lpVtbl[11]))((IADLXGPU2List*)Unsafe.AsPointer(ref this), location, ppItem);
     }

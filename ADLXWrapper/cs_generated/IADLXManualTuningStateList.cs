@@ -57,7 +57,7 @@ public unsafe partial struct IADLXManualTuningStateList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualTuningStateList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLXManualTuningStateList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLXManualTuningStateList
     }
 
     /// <include file='IADLXManualTuningStateList.xml' path='doc/member[@name="IADLXManualTuningStateList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXManualTuningState** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXManualTuningState **")] IADLXManualTuningState** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualTuningStateList*, uint, IADLXManualTuningState**, ADLX_RESULT>)(lpVtbl[11]))((IADLXManualTuningStateList*)Unsafe.AsPointer(ref this), location, ppItem);
     }

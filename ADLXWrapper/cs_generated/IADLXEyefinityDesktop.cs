@@ -35,7 +35,7 @@ public unsafe partial struct IADLXEyefinityDesktop
     }
 
     /// <include file='IADLXEyefinityDesktop.xml' path='doc/member[@name="IADLXEyefinityDesktop.GetDisplay"]/*' />
-    public ADLX_RESULT GetDisplay([NativeTypeName("adlx_uint")] uint row, [NativeTypeName("adlx_uint")] uint col, IADLXDisplay** ppDisplay)
+    public ADLX_RESULT GetDisplay([NativeTypeName("adlx_uint")] uint row, [NativeTypeName("adlx_uint")] uint col, [NativeTypeName("adlx::IADLXDisplay **")] IADLXDisplay** ppDisplay)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXEyefinityDesktop*, uint, uint, IADLXDisplay**, ADLX_RESULT>)(lpVtbl[4]))((IADLXEyefinityDesktop*)Unsafe.AsPointer(ref this), row, col, ppDisplay);
     }

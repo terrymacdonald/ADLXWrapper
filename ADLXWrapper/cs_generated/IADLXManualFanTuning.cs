@@ -35,13 +35,13 @@ public unsafe partial struct IADLXManualFanTuning
     }
 
     /// <include file='IADLXManualFanTuning.xml' path='doc/member[@name="IADLXManualFanTuning.GetFanTuningStates"]/*' />
-    public ADLX_RESULT GetFanTuningStates(IADLXManualFanTuningStateList** ppStates)
+    public ADLX_RESULT GetFanTuningStates([NativeTypeName("adlx::IADLXManualFanTuningStateList **")] IADLXManualFanTuningStateList** ppStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualFanTuning*, IADLXManualFanTuningStateList**, ADLX_RESULT>)(lpVtbl[4]))((IADLXManualFanTuning*)Unsafe.AsPointer(ref this), ppStates);
     }
 
     /// <include file='IADLXManualFanTuning.xml' path='doc/member[@name="IADLXManualFanTuning.GetEmptyFanTuningStates"]/*' />
-    public ADLX_RESULT GetEmptyFanTuningStates(IADLXManualFanTuningStateList** ppStates)
+    public ADLX_RESULT GetEmptyFanTuningStates([NativeTypeName("adlx::IADLXManualFanTuningStateList **")] IADLXManualFanTuningStateList** ppStates)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXManualFanTuning*, IADLXManualFanTuningStateList**, ADLX_RESULT>)(lpVtbl[5]))((IADLXManualFanTuning*)Unsafe.AsPointer(ref this), ppStates);
     }

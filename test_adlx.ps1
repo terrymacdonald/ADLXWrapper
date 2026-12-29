@@ -85,7 +85,6 @@ try {
     Write-Host "Please ensure .NET 10.0 SDK is installed" -ForegroundColor Yellow
     Write-Host "Download from: https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Cyan
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
@@ -111,14 +110,12 @@ try {
         Write-Host ""
         Write-Host "Please install .NET 10.0 SDK from: https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Cyan
         Write-Host ""
-        Read-Host "Press Enter to exit"
         exit 1
     }
 } catch {
     Write-Host ""
     Write-Host "ERROR: Failed to check .NET SDK version: $_" -ForegroundColor Red
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
@@ -131,14 +128,12 @@ $facadeTestProjectPath = Join-Path $scriptRoot "ADLXWrapper.FacadeTests\ADLXWrap
 if (-not (Test-Path $nativeTestProjectPath)) {
     Write-Host "ERROR: Native test project not found at: $nativeTestProjectPath" -ForegroundColor Red
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
 if (-not (Test-Path $facadeTestProjectPath)) {
     Write-Host "ERROR: Facade test project not found at: $facadeTestProjectPath" -ForegroundColor Red
     Write-Host ""
-    Read-Host "Press Enter to exit"
     exit 1
 }
 
@@ -182,7 +177,6 @@ try {
         Write-Host "Facade suite not run; fix Native suite first." -ForegroundColor Gray
         Write-Host ""
         
-        Read-Host "Press Enter to exit..."
         exit 1
     }
 } catch {
@@ -190,7 +184,6 @@ try {
     Write-Host "ERROR: Failed to run unit tests!" -ForegroundColor Red
     Write-Host "Error: $_" -ForegroundColor Yellow
     Write-Host ""
-    Read-Host "Press Enter to exit..."
     exit 1
 }
 
@@ -229,7 +222,6 @@ try {
         Write-Host "Tests automatically skip if hardware/drivers don't support them." -ForegroundColor Cyan
         Write-Host ""
         
-        Read-Host "Press Enter to exit..."
         exit 1
     }
 } catch {
@@ -237,8 +229,6 @@ try {
     Write-Host "ERROR: Failed to run Facade unit tests!" -ForegroundColor Red
     Write-Host "Error: $_" -ForegroundColor Yellow
     Write-Host ""
-    Read-Host "Press Enter to exit..."
     exit 1
 }
 
-Read-Host "Press Enter to exit..."

@@ -29,19 +29,19 @@ public unsafe partial struct IADLXSystem2
     }
 
     /// <inheritdoc cref="IADLXSystem1.GetPowerTuningServices" />
-    public ADLX_RESULT GetPowerTuningServices(IADLXPowerTuningServices** ppPowerTuningServices)
+    public ADLX_RESULT GetPowerTuningServices([NativeTypeName("adlx::IADLXPowerTuningServices **")] IADLXPowerTuningServices** ppPowerTuningServices)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem2*, IADLXPowerTuningServices**, ADLX_RESULT>)(lpVtbl[3]))((IADLXSystem2*)Unsafe.AsPointer(ref this), ppPowerTuningServices);
     }
 
     /// <include file='IADLXSystem2.xml' path='doc/member[@name="IADLXSystem2.GetMultimediaServices"]/*' />
-    public ADLX_RESULT GetMultimediaServices(IADLXMultimediaServices** ppMultiMediaServices)
+    public ADLX_RESULT GetMultimediaServices([NativeTypeName("adlx::IADLXMultimediaServices **")] IADLXMultimediaServices** ppMultiMediaServices)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem2*, IADLXMultimediaServices**, ADLX_RESULT>)(lpVtbl[4]))((IADLXSystem2*)Unsafe.AsPointer(ref this), ppMultiMediaServices);
     }
 
     /// <include file='IADLXSystem2.xml' path='doc/member[@name="IADLXSystem2.GetGPUAppsListChangedHandling"]/*' />
-    public ADLX_RESULT GetGPUAppsListChangedHandling(IADLXGPUAppsListChangedHandling** ppGPUAppsListChangedHandling)
+    public ADLX_RESULT GetGPUAppsListChangedHandling([NativeTypeName("adlx::IADLXGPUAppsListChangedHandling **")] IADLXGPUAppsListChangedHandling** ppGPUAppsListChangedHandling)
     {
         return ((delegate* unmanaged[Stdcall]<IADLXSystem2*, IADLXGPUAppsListChangedHandling**, ADLX_RESULT>)(lpVtbl[5]))((IADLXSystem2*)Unsafe.AsPointer(ref this), ppGPUAppsListChangedHandling);
     }

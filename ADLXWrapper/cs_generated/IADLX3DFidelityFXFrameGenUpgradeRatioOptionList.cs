@@ -57,7 +57,7 @@ public unsafe partial struct IADLX3DFidelityFXFrameGenUpgradeRatioOptionList
     }
 
     /// <inheritdoc cref="IADLXList.At" />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLXInterface** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLXInterface **")] IADLXInterface** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLX3DFidelityFXFrameGenUpgradeRatioOptionList*, uint, IADLXInterface**, ADLX_RESULT>)(lpVtbl[7]))((IADLX3DFidelityFXFrameGenUpgradeRatioOptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
@@ -81,7 +81,7 @@ public unsafe partial struct IADLX3DFidelityFXFrameGenUpgradeRatioOptionList
     }
 
     /// <include file='IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.xml' path='doc/member[@name="IADLX3DFidelityFXFrameGenUpgradeRatioOptionList.At"]/*' />
-    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, IADLX3DFidelityFXFrameGenUpgradeRatioOption** ppItem)
+    public ADLX_RESULT At([NativeTypeName("const adlx_uint")] uint location, [NativeTypeName("adlx::IADLX3DFidelityFXFrameGenUpgradeRatioOption **")] IADLX3DFidelityFXFrameGenUpgradeRatioOption** ppItem)
     {
         return ((delegate* unmanaged[Stdcall]<IADLX3DFidelityFXFrameGenUpgradeRatioOptionList*, uint, IADLX3DFidelityFXFrameGenUpgradeRatioOption**, ADLX_RESULT>)(lpVtbl[11]))((IADLX3DFidelityFXFrameGenUpgradeRatioOptionList*)Unsafe.AsPointer(ref this), location, ppItem);
     }
