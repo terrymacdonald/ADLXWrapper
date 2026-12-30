@@ -6141,6 +6141,38 @@ references:
   isSpec: "True"
   fullName: ADLXWrapper.ADLXSystemServicesHelper.GetVariableGraphicsMemory
   nameWithType: ADLXSystemServicesHelper.GetVariableGraphicsMemory
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  name: TryGetMultimediaServices(out ADLXMultimediaServicesHelper?)
+  href: api/ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetMultimediaServices_ADLXWrapper_ADLXMultimediaServicesHelper__
+  commentId: M:ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  name.vb: TryGetMultimediaServices(ADLXMultimediaServicesHelper)
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(out ADLXWrapper.ADLXMultimediaServicesHelper?)
+  fullName.vb: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper)
+  nameWithType: ADLXSystemServicesHelper.TryGetMultimediaServices(out ADLXMultimediaServicesHelper?)
+  nameWithType.vb: ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXMultimediaServicesHelper)
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices*
+  name: TryGetMultimediaServices
+  href: api/ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetMultimediaServices_
+  commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices
+  isSpec: "True"
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices
+  nameWithType: ADLXSystemServicesHelper.TryGetMultimediaServices
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
+  name: TryGetPowerTuningServices(out ADLXPowerTuningServicesHelper?)
+  href: api/ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetPowerTuningServices_ADLXWrapper_ADLXPowerTuningServicesHelper__
+  commentId: M:ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
+  name.vb: TryGetPowerTuningServices(ADLXPowerTuningServicesHelper)
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(out ADLXWrapper.ADLXPowerTuningServicesHelper?)
+  fullName.vb: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper)
+  nameWithType: ADLXSystemServicesHelper.TryGetPowerTuningServices(out ADLXPowerTuningServicesHelper?)
+  nameWithType.vb: ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXPowerTuningServicesHelper)
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices*
+  name: TryGetPowerTuningServices
+  href: api/ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetPowerTuningServices_
+  commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices
+  isSpec: "True"
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices
+  nameWithType: ADLXSystemServicesHelper.TryGetPowerTuningServices
 - uid: ADLXWrapper.ADLXUtils
   name: ADLXUtils
   href: api/ADLXWrapper.ADLXUtils.html

@@ -47,7 +47,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GpuDto
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1168
+    startLine: 1207
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -79,7 +79,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Name
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1170
+    startLine: 1209
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -108,7 +108,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: VendorId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1171
+    startLine: 1210
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -137,7 +137,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: UniqueId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1172
+    startLine: 1211
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -166,7 +166,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: TotalVRAM
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1173
+    startLine: 1212
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -195,7 +195,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: VRAMType
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1174
+    startLine: 1213
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -224,7 +224,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: IsExternal
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1175
+    startLine: 1214
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -253,7 +253,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: HasDesktops
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1176
+    startLine: 1215
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -282,7 +282,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: DeviceId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1177
+    startLine: 1216
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -311,7 +311,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: PNPString
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1178
+    startLine: 1217
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -340,7 +340,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: DriverPath
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1179
+    startLine: 1218
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -369,7 +369,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GPUType
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1180
+    startLine: 1219
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -398,7 +398,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AsicFamilyType
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1181
+    startLine: 1220
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -427,7 +427,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: PciBusType
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1182
+    startLine: 1221
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -456,7 +456,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: PciBusLaneWidth
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1183
+    startLine: 1222
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -485,7 +485,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: MultiGpuMode
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1184
+    startLine: 1223
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -514,7 +514,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ProductName
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1185
+    startLine: 1224
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -543,7 +543,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: SubSystemId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1186
+    startLine: 1225
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -572,7 +572,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: SubSystemVendorId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1187
+    startLine: 1226
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -601,7 +601,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: RevisionId
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1188
+    startLine: 1227
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -630,7 +630,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: DriverVersion
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1189
+    startLine: 1228
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -659,7 +659,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDSoftwareVersion
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1190
+    startLine: 1229
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -688,7 +688,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDWindowsDriverVersion
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1191
+    startLine: 1230
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -717,7 +717,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDSoftwareEdition
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1192
+    startLine: 1231
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -746,7 +746,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDSoftwareReleaseYear
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1193
+    startLine: 1232
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -775,7 +775,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDSoftwareReleaseMonth
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1194
+    startLine: 1233
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -804,7 +804,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: AMDSoftwareReleaseDay
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1195
+    startLine: 1234
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -833,7 +833,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Luid
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1196
+    startLine: 1235
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -862,7 +862,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: .ctor
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 1198
+    startLine: 1237
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper

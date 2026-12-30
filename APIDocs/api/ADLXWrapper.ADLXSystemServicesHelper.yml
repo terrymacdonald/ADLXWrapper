@@ -21,6 +21,8 @@ items:
   - ADLXWrapper.ADLXSystemServicesHelper.GetPerformanceMonitoringServices
   - ADLXWrapper.ADLXSystemServicesHelper.GetPowerTuningServices
   - ADLXWrapper.ADLXSystemServicesHelper.GetVariableGraphicsMemory
+  - ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  - ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
   langs:
   - csharp
   - vb
@@ -35,7 +37,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: ADLXSystemServicesHelper
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 9
+    startLine: 10
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -73,7 +75,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: .ctor
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 31
+    startLine: 32
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -111,7 +113,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetDisplayServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 128
+    startLine: 129
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -149,7 +151,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetDesktopServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 186
+    startLine: 187
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -187,7 +189,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Get3DSettingsServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 244
+    startLine: 245
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -225,7 +227,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetVariableGraphicsMemory
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 256
+    startLine: 257
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -262,7 +264,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetGPUTuningServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 321
+    startLine: 322
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -300,7 +302,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetPerformanceMonitoringServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 378
+    startLine: 379
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -338,7 +340,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetPowerTuningServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 435
+    startLine: 436
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -358,6 +360,57 @@ items:
   - type: System.ObjectDisposedException
     commentId: T:System.ObjectDisposedException
     description: If the helper has been disposed.
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
+  commentId: M:ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
+  id: TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)
+  parent: ADLXWrapper.ADLXSystemServicesHelper
+  langs:
+  - csharp
+  - vb
+  name: TryGetPowerTuningServices(out ADLXPowerTuningServicesHelper?)
+  nameWithType: ADLXSystemServicesHelper.TryGetPowerTuningServices(out ADLXPowerTuningServicesHelper?)
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(out ADLXWrapper.ADLXPowerTuningServicesHelper?)
+  type: Method
+  source:
+    remote:
+      path: ADLXWrapper/ADLXSystemServicesHelper.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/ADLXWrapper.git
+    id: TryGetPowerTuningServices
+    path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
+    startLine: 450
+  assemblies:
+  - ADLXWrapper
+  namespace: ADLXWrapper
+  summary: Tries to create a managed power tuning helper without throwing when services are unsupported.
+  example: []
+  syntax:
+    content: public bool TryGetPowerTuningServices(out ADLXPowerTuningServicesHelper? helper)
+    parameters:
+    - id: helper
+      type: ADLXWrapper.ADLXPowerTuningServicesHelper
+      description: The helper to dispose when available; null when services are unsupported.
+      attributes:
+      - type: System.Diagnostics.CodeAnalysis.NotNullWhenAttribute
+        ctor: System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.#ctor(System.Boolean)
+        arguments:
+        - type: System.Boolean
+          value: true
+    return:
+      type: System.Boolean
+      description: True when services are available; false only when not supported.
+    content.vb: Public Function TryGetPowerTuningServices(helper As ADLXPowerTuningServicesHelper) As Boolean
+  overload: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices*
+  exceptions:
+  - type: ADLXWrapper.ADLXException
+    commentId: T:ADLXWrapper.ADLXException
+    description: If retrieval fails for a reason other than unsupported services.
+  - type: System.ObjectDisposedException
+    commentId: T:System.ObjectDisposedException
+    description: If the system helper has been disposed.
+  nameWithType.vb: ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXPowerTuningServicesHelper)
+  fullName.vb: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper)
+  name.vb: TryGetPowerTuningServices(ADLXPowerTuningServicesHelper)
 - uid: ADLXWrapper.ADLXSystemServicesHelper.GetMultimediaServices
   commentId: M:ADLXWrapper.ADLXSystemServicesHelper.GetMultimediaServices
   id: GetMultimediaServices
@@ -376,7 +429,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: GetMultimediaServices
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 492
+    startLine: 512
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -396,6 +449,57 @@ items:
   - type: System.ObjectDisposedException
     commentId: T:System.ObjectDisposedException
     description: If the helper has been disposed.
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  commentId: M:ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  id: TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)
+  parent: ADLXWrapper.ADLXSystemServicesHelper
+  langs:
+  - csharp
+  - vb
+  name: TryGetMultimediaServices(out ADLXMultimediaServicesHelper?)
+  nameWithType: ADLXSystemServicesHelper.TryGetMultimediaServices(out ADLXMultimediaServicesHelper?)
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(out ADLXWrapper.ADLXMultimediaServicesHelper?)
+  type: Method
+  source:
+    remote:
+      path: ADLXWrapper/ADLXSystemServicesHelper.cs
+      branch: develop
+      repo: https://github.com/terrymacdonald/ADLXWrapper.git
+    id: TryGetMultimediaServices
+    path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
+    startLine: 526
+  assemblies:
+  - ADLXWrapper
+  namespace: ADLXWrapper
+  summary: Tries to create a managed multimedia helper without throwing when services are unsupported.
+  example: []
+  syntax:
+    content: public bool TryGetMultimediaServices(out ADLXMultimediaServicesHelper? helper)
+    parameters:
+    - id: helper
+      type: ADLXWrapper.ADLXMultimediaServicesHelper
+      description: The helper to dispose when available; null when services are unsupported.
+      attributes:
+      - type: System.Diagnostics.CodeAnalysis.NotNullWhenAttribute
+        ctor: System.Diagnostics.CodeAnalysis.NotNullWhenAttribute.#ctor(System.Boolean)
+        arguments:
+        - type: System.Boolean
+          value: true
+    return:
+      type: System.Boolean
+      description: True when services are available; false only when not supported.
+    content.vb: Public Function TryGetMultimediaServices(helper As ADLXMultimediaServicesHelper) As Boolean
+  overload: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices*
+  exceptions:
+  - type: ADLXWrapper.ADLXException
+    commentId: T:ADLXWrapper.ADLXException
+    description: If retrieval fails for a reason other than unsupported services.
+  - type: System.ObjectDisposedException
+    commentId: T:System.ObjectDisposedException
+    description: If the system helper has been disposed.
+  nameWithType.vb: ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXMultimediaServicesHelper)
+  fullName.vb: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper)
+  name.vb: TryGetMultimediaServices(ADLXMultimediaServicesHelper)
 - uid: ADLXWrapper.ADLXSystemServicesHelper.EnumerateADLXGPUs
   commentId: M:ADLXWrapper.ADLXSystemServicesHelper.EnumerateADLXGPUs
   id: EnumerateADLXGPUs
@@ -414,7 +518,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: EnumerateADLXGPUs
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 557
+    startLine: 596
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -452,7 +556,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: EnumerateDisplays
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 589
+    startLine: 628
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -490,7 +594,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: EnumerateDisplaysInUse
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 646
+    startLine: 685
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -528,7 +632,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: EnumerateDesktops
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 760
+    startLine: 799
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -566,7 +670,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: EnumerateGPUs
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 841
+    startLine: 880
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -604,7 +708,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Dispose
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 897
+    startLine: 936
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -634,7 +738,7 @@ items:
       repo: https://github.com/terrymacdonald/ADLXWrapper.git
     id: Finalize
     path: ../ADLXWrapper/ADLXSystemServicesHelper.cs
-    startLine: 924
+    startLine: 963
   assemblies:
   - ADLXWrapper
   namespace: ADLXWrapper
@@ -1012,6 +1116,12 @@ references:
   name: ADLXPowerTuningServicesHelper
   nameWithType: ADLXPowerTuningServicesHelper
   fullName: ADLXWrapper.ADLXPowerTuningServicesHelper
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices*
+  commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices
+  href: ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetPowerTuningServices_ADLXWrapper_ADLXPowerTuningServicesHelper__
+  name: TryGetPowerTuningServices
+  nameWithType: ADLXSystemServicesHelper.TryGetPowerTuningServices
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices
 - uid: ADLXWrapper.ADLXSystemServicesHelper.GetMultimediaServices*
   commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.GetMultimediaServices
   href: ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_GetMultimediaServices
@@ -1025,6 +1135,12 @@ references:
   name: ADLXMultimediaServicesHelper
   nameWithType: ADLXMultimediaServicesHelper
   fullName: ADLXWrapper.ADLXMultimediaServicesHelper
+- uid: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices*
+  commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices
+  href: ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_TryGetMultimediaServices_ADLXWrapper_ADLXMultimediaServicesHelper__
+  name: TryGetMultimediaServices
+  nameWithType: ADLXSystemServicesHelper.TryGetMultimediaServices
+  fullName: ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices
 - uid: ADLXWrapper.ADLXSystemServicesHelper.EnumerateADLXGPUs*
   commentId: Overload:ADLXWrapper.ADLXSystemServicesHelper.EnumerateADLXGPUs
   href: ADLXWrapper.ADLXSystemServicesHelper.html#ADLXWrapper_ADLXSystemServicesHelper_EnumerateADLXGPUs

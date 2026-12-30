@@ -11,6 +11,7 @@ xUnit facade test suite for the ADLXWrapper helper layer (targets `net10.0`).
 ## Patterns
 - Initialization: use `ADLXApiHelper.Initialize()` and dispose helpers in the reverse order created. Handle `ADLX_ALREADY_INITIALIZED` gracefully if encountered when running suites back-to-back.
 - Services: acquire system services via `GetSystemServices()` and helper entry points (e.g., `EnumerateDisplays`, `EnumerateADLXGPUs`).
+- Optional multimedia and power tuning services: `TryGetMultimediaServices(out helper)` and `TryGetPowerTuningServices(out helper)` return false with a null helper only for `ADLX_NOT_SUPPORTED`. Dispose a returned helper; other failures and use after disposal still throw. The existing `Get` methods retain their throwing behaviour.
 - Assertions: verify helper DTOs (names, IDs, dimensions, VRAM, etc.) are populated; skip when hardware/driver does not support a capability.
 - Parallelization is disabled at the assembly level to avoid clashing ADLX sessions.
 

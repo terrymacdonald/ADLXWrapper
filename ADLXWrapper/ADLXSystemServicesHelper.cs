@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
 using Newtonsoft.Json;
 
 namespace ADLXWrapper
@@ -441,6 +442,25 @@ namespace ADLXWrapper
         }
 
         /// <summary>
+        /// Tries to create a managed power tuning helper without throwing when services are unsupported.
+        /// </summary>
+        /// <param name="helper">The helper to dispose when available; null when services are unsupported.</param>
+        /// <returns>True when services are available; false only when not supported.</returns>
+        /// <exception cref="ADLXException">If retrieval fails for a reason other than unsupported services.</exception>
+        /// <exception cref="ObjectDisposedException">If the system helper has been disposed.</exception>
+        public bool TryGetPowerTuningServices([NotNullWhen(true)] out ADLXPowerTuningServicesHelper? helper)
+        {
+            if (!TryGetPowerTuningServicesNative(out var services))
+            {
+                helper = null;
+                return false;
+            }
+
+            helper = new ADLXPowerTuningServicesHelper(services, addRef: true);
+            return true;
+        }
+
+        /// <summary>
         /// Gets the native multimedia services interface, querying lazily if needed.
         /// </summary>
         /// <returns>Native multimedia services pointer owned by this helper.</returns>
@@ -495,6 +515,25 @@ namespace ADLXWrapper
             ThrowIfDisposed();
             var services = GetMultimediaServicesNative();
             return new ADLXMultimediaServicesHelper(services, addRef: true, system: _system);
+        }
+
+        /// <summary>
+        /// Tries to create a managed multimedia helper without throwing when services are unsupported.
+        /// </summary>
+        /// <param name="helper">The helper to dispose when available; null when services are unsupported.</param>
+        /// <returns>True when services are available; false only when not supported.</returns>
+        /// <exception cref="ADLXException">If retrieval fails for a reason other than unsupported services.</exception>
+        /// <exception cref="ObjectDisposedException">If the system helper has been disposed.</exception>
+        public bool TryGetMultimediaServices([NotNullWhen(true)] out ADLXMultimediaServicesHelper? helper)
+        {
+            if (!TryGetMultimediaServicesNative(out var services))
+            {
+                helper = null;
+                return false;
+            }
+
+            helper = new ADLXMultimediaServicesHelper(services, addRef: true, system: _system);
+            return true;
         }
 
         /// <summary>

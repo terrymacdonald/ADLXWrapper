@@ -431,6 +431,8 @@
   "ADLXWrapper.ADLXSystemServicesHelper.GetPerformanceMonitoringServices": "ADLXWrapper.ADLXSystemServicesHelper.yml",
   "ADLXWrapper.ADLXSystemServicesHelper.GetPowerTuningServices": "ADLXWrapper.ADLXSystemServicesHelper.yml",
   "ADLXWrapper.ADLXSystemServicesHelper.GetVariableGraphicsMemory": "ADLXWrapper.ADLXSystemServicesHelper.yml",
+  "ADLXWrapper.ADLXSystemServicesHelper.TryGetMultimediaServices(ADLXWrapper.ADLXMultimediaServicesHelper@)": "ADLXWrapper.ADLXSystemServicesHelper.yml",
+  "ADLXWrapper.ADLXSystemServicesHelper.TryGetPowerTuningServices(ADLXWrapper.ADLXPowerTuningServicesHelper@)": "ADLXWrapper.ADLXSystemServicesHelper.yml",
   "ADLXWrapper.ADLXUtils": "ADLXWrapper.ADLXUtils.yml",
   "ADLXWrapper.ADLXUtils.AddRefInterface(System.IntPtr)": "ADLXWrapper.ADLXUtils.yml",
   "ADLXWrapper.ADLXUtils.GetGPUDeviceId(System.IntPtr)": "ADLXWrapper.ADLXUtils.yml",

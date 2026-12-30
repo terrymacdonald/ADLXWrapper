@@ -96,6 +96,60 @@ public class ADLXSystemServicesFacadeTests
     }
 
     [SkippableFact]
+    public void System_try_get_multimedia_services_facade()
+    {
+        SkipIfUnavailable();
+        bool available = _fixture.System!.TryGetMultimediaServices(out var helper);
+        using (helper)
+        {
+            if (available)
+                Assert.NotNull(helper);
+            else
+            {
+                Assert.Null(helper);
+                ADLXException exception = Assert.Throws<ADLXException>(() => _fixture.System.GetMultimediaServices());
+                Assert.Equal(ADLX_RESULT.ADLX_NOT_SUPPORTED, exception.Result);
+            }
+        }
+    }
+
+    [SkippableFact]
+    public void System_try_get_power_tuning_services_facade()
+    {
+        SkipIfUnavailable();
+        bool available = _fixture.System!.TryGetPowerTuningServices(out var helper);
+        using (helper)
+        {
+            if (available)
+                Assert.NotNull(helper);
+            else
+            {
+                Assert.Null(helper);
+                ADLXException exception = Assert.Throws<ADLXException>(() => _fixture.System.GetPowerTuningServices());
+                Assert.Equal(ADLX_RESULT.ADLX_NOT_SUPPORTED, exception.Result);
+            }
+        }
+    }
+
+    [SkippableFact]
+    public void System_try_get_multimedia_services_rejects_disposed_helper()
+    {
+        SkipIfUnavailable();
+        var system = _fixture.Api!.GetSystemServices();
+        system.Dispose();
+        Assert.Throws<ObjectDisposedException>(() => system.TryGetMultimediaServices(out _));
+    }
+
+    [SkippableFact]
+    public void System_try_get_power_tuning_services_rejects_disposed_helper()
+    {
+        SkipIfUnavailable();
+        var system = _fixture.Api!.GetSystemServices();
+        system.Dispose();
+        Assert.Throws<ObjectDisposedException>(() => system.TryGetPowerTuningServices(out _));
+    }
+
+    [SkippableFact]
     public void System_get_performance_monitoring_services_facade()
     {
         SkipIfUnavailable();
